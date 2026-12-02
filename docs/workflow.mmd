@@ -1,0 +1,20 @@
+flowchart TD
+    start([Start]) --> planner[Research question planning]
+    planner --> retrieve[Retrieval]
+    retrieve --> facets[Passage-level facet extraction]
+    facets --> eligibility[Evidence eligibility assessment]
+    eligibility --> drafter[Draft from compatible evidence]
+    drafter --> extractor[Claim extraction from eligible evidence]
+    extractor --> relevance[Claim relevance filtering]
+    relevance --> verifier[Claim verification with NLI]
+    verifier --> contradiction[Contradiction analysis]
+    contradiction --> answerability[Independent question answerability]
+    answerability --> citation[Citation checking]
+    citation --> report[Report generation]
+    report --> finish([Finish])
+
+    start -. direct claim mode .-> direct_retrieve[Retrieve evidence for entered claim]
+    direct_retrieve --> direct_verify[Verify entered claim with NLI]
+    direct_verify --> direct_conflict[Contradiction analysis]
+    direct_conflict --> direct_report[Report generation; drafting and citation checks skipped]
+    direct_report --> finish

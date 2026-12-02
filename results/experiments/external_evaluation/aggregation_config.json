@@ -1,0 +1,8 @@
+{
+  "support_threshold": 0.8,
+  "contradiction_threshold": 0.8,
+  "aggregation": "maximum_probability",
+  "conflict_policy": "higher_probability",
+  "retrieval": "TF-IDF",
+  "top_k": 5
+}

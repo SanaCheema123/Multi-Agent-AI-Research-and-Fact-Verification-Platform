@@ -1,0 +1,23 @@
+{
+  "split": "dev",
+  "ranking_unit": "document",
+  "chunk_pool_size": 100,
+  "mrr_scope": "All unique documents in the ranked chunk pool",
+  "embedding_model": "BAAI/bge-m3",
+  "reranker_enabled": false,
+  "reranker_model": null,
+  "total_dev_claims": 300,
+  "claims_without_gold": 112,
+  "eligible_claims": 188,
+  "evaluated_claims": 20,
+  "claims_with_fewer_than_20_retrieved_docs": 0,
+  "hit_counts": {
+    "@5": 17,
+    "@10": 19,
+    "@20": 20
+  },
+  "recall@5": 0.85,
+  "recall@10": 0.95,
+  "recall@20": 1.0,
+  "mrr": 0.8434343434343434
+}

@@ -1,0 +1,2386 @@
+[
+  {
+    "claim_id": 1,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.04274249889567727,
+    "contradiction_score": 0.20631168503314257,
+    "conflict": false
+  },
+  {
+    "claim_id": 3,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.05963364476338029,
+    "contradiction_score": 0.015179029505816288,
+    "conflict": false
+  },
+  {
+    "claim_id": 5,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.25472867488861084,
+    "contradiction_score": 0.011983188625890762,
+    "conflict": false
+  },
+  {
+    "claim_id": 13,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.07476666197180748,
+    "contradiction_score": 0.5417425967752934,
+    "conflict": false
+  },
+  {
+    "claim_id": 36,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.985965758562088,
+    "contradiction_score": 0.22733739763498306,
+    "conflict": false
+  },
+  {
+    "claim_id": 42,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.474016803316772,
+    "contradiction_score": 0.5390814617276192,
+    "conflict": false
+  },
+  {
+    "claim_id": 48,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.009855489828623831,
+    "contradiction_score": 0.016540771117433906,
+    "conflict": false
+  },
+  {
+    "claim_id": 49,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.809846043586731,
+    "contradiction_score": 0.07685562898404896,
+    "conflict": false
+  },
+  {
+    "claim_id": 50,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9991177618503571,
+    "contradiction_score": 0.012426231347490102,
+    "conflict": false
+  },
+  {
+    "claim_id": 51,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.018551207147538662,
+    "contradiction_score": 0.4168279634322971,
+    "conflict": false
+  },
+  {
+    "claim_id": 53,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.07410135306417942,
+    "contradiction_score": 0.372355796629563,
+    "conflict": false
+  },
+  {
+    "claim_id": 54,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.001916415249070269,
+    "contradiction_score": 0.8685934543609619,
+    "conflict": false
+  },
+  {
+    "claim_id": 56,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.7529109418392181,
+    "contradiction_score": 0.3455377898644656,
+    "conflict": false
+  },
+  {
+    "claim_id": 57,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.11706280522048473,
+    "contradiction_score": 0.8262813985347748,
+    "conflict": false
+  },
+  {
+    "claim_id": 70,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9963555037975311,
+    "contradiction_score": 0.12271855538710952,
+    "conflict": false
+  },
+  {
+    "claim_id": 72,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.08848523255437613,
+    "contradiction_score": 0.7251784056425095,
+    "conflict": false
+  },
+  {
+    "claim_id": 75,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9791584312915802,
+    "contradiction_score": 0.06046048691496253,
+    "conflict": false
+  },
+  {
+    "claim_id": 94,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.010479359640157782,
+    "contradiction_score": 0.001712723827949958,
+    "conflict": false
+  },
+  {
+    "claim_id": 99,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5182052254676819,
+    "contradiction_score": 0.006649635790381581,
+    "conflict": false
+  },
+  {
+    "claim_id": 100,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9574949443340302,
+    "contradiction_score": 0.7937530279159546,
+    "conflict": false
+  },
+  {
+    "claim_id": 113,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5256922692060471,
+    "contradiction_score": 0.06479649283573963,
+    "conflict": false
+  },
+  {
+    "claim_id": 115,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.3492142944596708,
+    "contradiction_score": 0.016965519382210914,
+    "conflict": false
+  },
+  {
+    "claim_id": 118,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9993817508220673,
+    "contradiction_score": 0.05548782757250592,
+    "conflict": false
+  },
+  {
+    "claim_id": 124,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5031648343428969,
+    "contradiction_score": 0.37286191433668137,
+    "conflict": false
+  },
+  {
+    "claim_id": 127,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.018978260515723377,
+    "contradiction_score": 0.004182437942290562,
+    "conflict": false
+  },
+  {
+    "claim_id": 128,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.4762694612145424,
+    "contradiction_score": 0.01692468859255314,
+    "conflict": false
+  },
+  {
+    "claim_id": 129,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.029498977964976802,
+    "contradiction_score": 0.9521856606006622,
+    "conflict": false
+  },
+  {
+    "claim_id": 130,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.8809871673583984,
+    "contradiction_score": 0.004624630324542522,
+    "conflict": false
+  },
+  {
+    "claim_id": 132,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5192563571035862,
+    "contradiction_score": 0.016505325911566615,
+    "conflict": false
+  },
+  {
+    "claim_id": 133,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.48251202210667543,
+    "contradiction_score": 0.011688454613249633,
+    "conflict": false
+  },
+  {
+    "claim_id": 137,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9856548309326172,
+    "contradiction_score": 0.138637350872159,
+    "conflict": false
+  },
+  {
+    "claim_id": 141,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9931747913360596,
+    "contradiction_score": 0.011656662019959185,
+    "conflict": false
+  },
+  {
+    "claim_id": 142,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.01981276304286439,
+    "contradiction_score": 0.8426669239997864,
+    "conflict": false
+  },
+  {
+    "claim_id": 143,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.09438090957701206,
+    "contradiction_score": 0.6730660796165466,
+    "conflict": false
+  },
+  {
+    "claim_id": 146,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.1279667615890503,
+    "contradiction_score": 0.8097010254859924,
+    "conflict": false
+  },
+  {
+    "claim_id": 148,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9988892674446106,
+    "contradiction_score": 0.0294305719435215,
+    "conflict": false
+  },
+  {
+    "claim_id": 163,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9669154286384583,
+    "contradiction_score": 0.5277386847883463,
+    "conflict": false
+  },
+  {
+    "claim_id": 171,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.0400325336959213,
+    "contradiction_score": 0.9980350732803345,
+    "conflict": false
+  },
+  {
+    "claim_id": 179,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.997071385383606,
+    "contradiction_score": 0.529660053551197,
+    "conflict": false
+  },
+  {
+    "claim_id": 180,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.11748391576111317,
+    "contradiction_score": 0.999405711889267,
+    "conflict": false
+  },
+  {
+    "claim_id": 183,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.5243393555283546,
+    "contradiction_score": 0.010924970440100878,
+    "conflict": false
+  },
+  {
+    "claim_id": 185,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.024169537238776684,
+    "contradiction_score": 0.9987690150737762,
+    "conflict": false
+  },
+  {
+    "claim_id": 198,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.012024887837469578,
+    "contradiction_score": 0.9075218141078949,
+    "conflict": false
+  },
+  {
+    "claim_id": 208,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.06198879890143871,
+    "contradiction_score": 0.981711357831955,
+    "conflict": false
+  },
+  {
+    "claim_id": 212,
+    "actual": "contradiction",
+    "predicted": "entailment",
+    "support_score": 0.8760414123535156,
+    "contradiction_score": 0.1195066412910819,
+    "conflict": false
+  },
+  {
+    "claim_id": 213,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.8754906058311462,
+    "contradiction_score": 0.9939602017402649,
+    "conflict": true
+  },
+  {
+    "claim_id": 216,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.02740005636587739,
+    "contradiction_score": 0.9989839494228363,
+    "conflict": false
+  },
+  {
+    "claim_id": 217,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9900816679000854,
+    "contradiction_score": 0.12881529796868563,
+    "conflict": false
+  },
+  {
+    "claim_id": 218,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9520736038684845,
+    "contradiction_score": 0.48127374396426603,
+    "conflict": false
+  },
+  {
+    "claim_id": 219,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.5520910769701004,
+    "contradiction_score": 0.9957687854766846,
+    "conflict": false
+  },
+  {
+    "claim_id": 230,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.99034583568573,
+    "contradiction_score": 0.00925153330899775,
+    "conflict": false
+  },
+  {
+    "claim_id": 232,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5026195254176855,
+    "contradiction_score": 0.008965536544565111,
+    "conflict": false
+  },
+  {
+    "claim_id": 233,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.4118709862232208,
+    "contradiction_score": 0.27465667203068733,
+    "conflict": false
+  },
+  {
+    "claim_id": 236,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5370763726532459,
+    "contradiction_score": 0.005864490769454278,
+    "conflict": false
+  },
+  {
+    "claim_id": 237,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9423687756061554,
+    "contradiction_score": 0.11915781116113067,
+    "conflict": false
+  },
+  {
+    "claim_id": 238,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.22762152925133705,
+    "contradiction_score": 0.0011442649702075869,
+    "conflict": false
+  },
+  {
+    "claim_id": 239,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5016789343208075,
+    "contradiction_score": 0.0037487440276890993,
+    "conflict": false
+  },
+  {
+    "claim_id": 248,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9770209491252899,
+    "contradiction_score": 0.5352886095643044,
+    "conflict": false
+  },
+  {
+    "claim_id": 249,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.15941435692366213,
+    "contradiction_score": 0.9986179769039154,
+    "conflict": false
+  },
+  {
+    "claim_id": 261,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9953218102455139,
+    "contradiction_score": 0.021794087311718613,
+    "conflict": false
+  },
+  {
+    "claim_id": 268,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9902008473873138,
+    "contradiction_score": 0.5731985047459602,
+    "conflict": false
+  },
+  {
+    "claim_id": 269,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5865954905748367,
+    "contradiction_score": 0.7148766368627548,
+    "conflict": false
+  },
+  {
+    "claim_id": 274,
+    "actual": "contradiction",
+    "predicted": "entailment",
+    "support_score": 0.9398890137672424,
+    "contradiction_score": 0.5068874368444085,
+    "conflict": false
+  },
+  {
+    "claim_id": 275,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.6727778911590576,
+    "contradiction_score": 0.49083970859646797,
+    "conflict": false
+  },
+  {
+    "claim_id": 279,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.29520739980216604,
+    "contradiction_score": 0.9501228928565979,
+    "conflict": false
+  },
+  {
+    "claim_id": 294,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.0042206325742881745,
+    "contradiction_score": 0.20077940076589584,
+    "conflict": false
+  },
+  {
+    "claim_id": 295,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9908721745014191,
+    "contradiction_score": 0.005145439965417609,
+    "conflict": false
+  },
+  {
+    "claim_id": 298,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9857874512672424,
+    "contradiction_score": 0.638331800699234,
+    "conflict": false
+  },
+  {
+    "claim_id": 300,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9961462616920471,
+    "contradiction_score": 0.11099172837566584,
+    "conflict": false
+  },
+  {
+    "claim_id": 303,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.41291217878460884,
+    "contradiction_score": 0.03844177658902481,
+    "conflict": false
+  },
+  {
+    "claim_id": 312,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.8981846272945404,
+    "contradiction_score": 0.07603631261736155,
+    "conflict": false
+  },
+  {
+    "claim_id": 314,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5633240640163422,
+    "contradiction_score": 0.08284352930786554,
+    "conflict": false
+  },
+  {
+    "claim_id": 324,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.07872254587709904,
+    "contradiction_score": 0.3715619702707045,
+    "conflict": false
+  },
+  {
+    "claim_id": 327,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.988013505935669,
+    "contradiction_score": 0.679508775472641,
+    "conflict": false
+  },
+  {
+    "claim_id": 338,
+    "actual": "contradiction",
+    "predicted": "entailment",
+    "support_score": 0.8266278207302094,
+    "contradiction_score": 0.5187717005610466,
+    "conflict": false
+  },
+  {
+    "claim_id": 343,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.9134178161621094,
+    "contradiction_score": 0.985541045665741,
+    "conflict": true
+  },
+  {
+    "claim_id": 350,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.802834689617157,
+    "contradiction_score": 0.058757830411195755,
+    "conflict": false
+  },
+  {
+    "claim_id": 354,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.10742989111167844,
+    "contradiction_score": 0.9984427094459534,
+    "conflict": false
+  },
+  {
+    "claim_id": 362,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9453155994415283,
+    "contradiction_score": 0.027760722558014095,
+    "conflict": false
+  },
+  {
+    "claim_id": 380,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9968191385269165,
+    "contradiction_score": 0.42467670515179634,
+    "conflict": false
+  },
+  {
+    "claim_id": 384,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5165243167430162,
+    "contradiction_score": 0.17883172165602446,
+    "conflict": false
+  },
+  {
+    "claim_id": 385,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9846928119659424,
+    "contradiction_score": 0.009495910126133822,
+    "conflict": false
+  },
+  {
+    "claim_id": 386,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9646486937999725,
+    "contradiction_score": 0.056852102279663086,
+    "conflict": false
+  },
+  {
+    "claim_id": 388,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.010258710080961464,
+    "contradiction_score": 0.009440781344892457,
+    "conflict": false
+  },
+  {
+    "claim_id": 399,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.8197037875652313,
+    "contradiction_score": 0.09262355044484138,
+    "conflict": false
+  },
+  {
+    "claim_id": 410,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.7384905964136124,
+    "contradiction_score": 0.6025462597608566,
+    "conflict": false
+  },
+  {
+    "claim_id": 411,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.655122384428978,
+    "contradiction_score": 0.5297433044761419,
+    "conflict": false
+  },
+  {
+    "claim_id": 415,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.512503414414823,
+    "contradiction_score": 0.18078155256807804,
+    "conflict": false
+  },
+  {
+    "claim_id": 421,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.008014914696104825,
+    "contradiction_score": 0.009325079969130456,
+    "conflict": false
+  },
+  {
+    "claim_id": 431,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5158801786601543,
+    "contradiction_score": 0.4821099787950516,
+    "conflict": false
+  },
+  {
+    "claim_id": 436,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9916734397411346,
+    "contradiction_score": 0.0184742324599938,
+    "conflict": false
+  },
+  {
+    "claim_id": 437,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.28646019473671913,
+    "contradiction_score": 0.8902545273303986,
+    "conflict": false
+  },
+  {
+    "claim_id": 439,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.16348422318696976,
+    "contradiction_score": 0.2567806113511324,
+    "conflict": false
+  },
+  {
+    "claim_id": 440,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.15996205061674118,
+    "contradiction_score": 0.24562690773746,
+    "conflict": false
+  },
+  {
+    "claim_id": 443,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9982037246227264,
+    "contradiction_score": 0.0006796244488214143,
+    "conflict": false
+  },
+  {
+    "claim_id": 452,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.3042404633015394,
+    "contradiction_score": 0.9973978996276855,
+    "conflict": false
+  },
+  {
+    "claim_id": 475,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.6386238187551498,
+    "contradiction_score": 0.007559641890111379,
+    "conflict": false
+  },
+  {
+    "claim_id": 478,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5111247217282653,
+    "contradiction_score": 0.4339271152857691,
+    "conflict": false
+  },
+  {
+    "claim_id": 491,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.493931865086779,
+    "contradiction_score": 0.13930416479706764,
+    "conflict": false
+  },
+  {
+    "claim_id": 501,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.0840460117906332,
+    "contradiction_score": 0.897091805934906,
+    "conflict": false
+  },
+  {
+    "claim_id": 502,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.09265056694857776,
+    "contradiction_score": 0.5051039233803749,
+    "conflict": false
+  },
+  {
+    "claim_id": 507,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9846459031105042,
+    "contradiction_score": 0.09932117414427921,
+    "conflict": false
+  },
+  {
+    "claim_id": 508,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.17362690716981888,
+    "contradiction_score": 0.34216214157640934,
+    "conflict": false
+  },
+  {
+    "claim_id": 513,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.016344984294846654,
+    "contradiction_score": 0.4927401032182388,
+    "conflict": false
+  },
+  {
+    "claim_id": 514,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.026368318707682192,
+    "contradiction_score": 0.7769688665866852,
+    "conflict": false
+  },
+  {
+    "claim_id": 516,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.010016144740802702,
+    "contradiction_score": 0.9920778274536133,
+    "conflict": false
+  },
+  {
+    "claim_id": 517,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.38950758427381516,
+    "contradiction_score": 0.5350233726203442,
+    "conflict": false
+  },
+  {
+    "claim_id": 521,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.48599328217096627,
+    "contradiction_score": 0.4998784842900932,
+    "conflict": false
+  },
+  {
+    "claim_id": 525,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.7567539215087891,
+    "contradiction_score": 0.30622105160728097,
+    "conflict": false
+  },
+  {
+    "claim_id": 527,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.030083055142313242,
+    "contradiction_score": 0.015873486321652308,
+    "conflict": false
+  },
+  {
+    "claim_id": 528,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9908221960067749,
+    "contradiction_score": 0.01352706005127402,
+    "conflict": false
+  },
+  {
+    "claim_id": 532,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.07435977864224697,
+    "contradiction_score": 0.3836606312543154,
+    "conflict": false
+  },
+  {
+    "claim_id": 533,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.06539471143332776,
+    "contradiction_score": 0.0020367098040878773,
+    "conflict": false
+  },
+  {
+    "claim_id": 535,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.3580712638795376,
+    "contradiction_score": 0.004091052251169458,
+    "conflict": false
+  },
+  {
+    "claim_id": 536,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.23218887540861033,
+    "contradiction_score": 0.08941607433371246,
+    "conflict": false
+  },
+  {
+    "claim_id": 539,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9916429221630096,
+    "contradiction_score": 0.13029935554368421,
+    "conflict": false
+  },
+  {
+    "claim_id": 540,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9323961138725281,
+    "contradiction_score": 0.007220518571557477,
+    "conflict": false
+  },
+  {
+    "claim_id": 544,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.32137447968125343,
+    "contradiction_score": 0.11686376482248306,
+    "conflict": false
+  },
+  {
+    "claim_id": 549,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9983336925506592,
+    "contradiction_score": 0.009727953060064465,
+    "conflict": false
+  },
+  {
+    "claim_id": 551,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.3727920970413834,
+    "contradiction_score": 0.620464138686657,
+    "conflict": false
+  },
+  {
+    "claim_id": 552,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5061113392002881,
+    "contradiction_score": 0.38614005176350474,
+    "conflict": false
+  },
+  {
+    "claim_id": 554,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5682294741272926,
+    "contradiction_score": 0.03382602019701153,
+    "conflict": false
+  },
+  {
+    "claim_id": 560,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9953344464302063,
+    "contradiction_score": 0.008718625642359257,
+    "conflict": false
+  },
+  {
+    "claim_id": 569,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9937184453010559,
+    "contradiction_score": 0.012434149743057787,
+    "conflict": false
+  },
+  {
+    "claim_id": 575,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.029577422195870895,
+    "contradiction_score": 0.004422763173351996,
+    "conflict": false
+  },
+  {
+    "claim_id": 577,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.6682143062353134,
+    "contradiction_score": 0.02902032993733883,
+    "conflict": false
+  },
+  {
+    "claim_id": 578,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.11699112504720688,
+    "contradiction_score": 0.9888797700405121,
+    "conflict": false
+  },
+  {
+    "claim_id": 587,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.011926227292860858,
+    "contradiction_score": 0.4671537012618501,
+    "conflict": false
+  },
+  {
+    "claim_id": 589,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.04516966064693406,
+    "contradiction_score": 0.7756069898605347,
+    "conflict": false
+  },
+  {
+    "claim_id": 593,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.08871638437267393,
+    "contradiction_score": 0.8784074187278748,
+    "conflict": false
+  },
+  {
+    "claim_id": 597,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9960223734378815,
+    "contradiction_score": 0.5021728395950049,
+    "conflict": false
+  },
+  {
+    "claim_id": 598,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.942801296710968,
+    "contradiction_score": 0.9783062040805817,
+    "conflict": true
+  },
+  {
+    "claim_id": 613,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9993089735507965,
+    "contradiction_score": 0.006497866605059244,
+    "conflict": false
+  },
+  {
+    "claim_id": 619,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.057450105137832,
+    "contradiction_score": 0.44190785218961537,
+    "conflict": false
+  },
+  {
+    "claim_id": 623,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.6147214397788048,
+    "contradiction_score": 0.47015309566631913,
+    "conflict": false
+  },
+  {
+    "claim_id": 628,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.03337303502485156,
+    "contradiction_score": 0.0005697500273527112,
+    "conflict": false
+  },
+  {
+    "claim_id": 636,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.8291861414909363,
+    "contradiction_score": 0.3534376658499241,
+    "conflict": false
+  },
+  {
+    "claim_id": 637,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.0010079631538246758,
+    "contradiction_score": 0.00471856608055532,
+    "conflict": false
+  },
+  {
+    "claim_id": 641,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9940279126167297,
+    "contradiction_score": 0.0009427410113858059,
+    "conflict": false
+  },
+  {
+    "claim_id": 644,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.4878386724740267,
+    "contradiction_score": 0.7239151746034622,
+    "conflict": false
+  },
+  {
+    "claim_id": 649,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.006247171450013411,
+    "contradiction_score": 0.9428732693195343,
+    "conflict": false
+  },
+  {
+    "claim_id": 659,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.014846273130387999,
+    "contradiction_score": 0.0011379677598597482,
+    "conflict": false
+  },
+  {
+    "claim_id": 660,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.030473591112240683,
+    "contradiction_score": 0.002056198223726824,
+    "conflict": false
+  },
+  {
+    "claim_id": 674,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.0007285954015969764,
+    "contradiction_score": 0.9996835887432098,
+    "conflict": false
+  },
+  {
+    "claim_id": 684,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.007108463061740622,
+    "contradiction_score": 0.9666924774646759,
+    "conflict": false
+  },
+  {
+    "claim_id": 690,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9915351569652557,
+    "contradiction_score": 0.06947695277631283,
+    "conflict": false
+  },
+  {
+    "claim_id": 691,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.03533271142805461,
+    "contradiction_score": 0.9489226043224335,
+    "conflict": false
+  },
+  {
+    "claim_id": 692,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.5061924494802952,
+    "contradiction_score": 0.4248984334990382,
+    "conflict": false
+  },
+  {
+    "claim_id": 693,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9821502566337585,
+    "contradiction_score": 0.02557808707933873,
+    "conflict": false
+  },
+  {
+    "claim_id": 700,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.3710360440018121,
+    "contradiction_score": 0.02781691067139036,
+    "conflict": false
+  },
+  {
+    "claim_id": 702,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.26119226006267127,
+    "contradiction_score": 0.08448272678651847,
+    "conflict": false
+  },
+  {
+    "claim_id": 715,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.0047956067755876575,
+    "contradiction_score": 0.0029347418385441415,
+    "conflict": false
+  },
+  {
+    "claim_id": 716,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.27393730808398686,
+    "contradiction_score": 0.00664592126122443,
+    "conflict": false
+  },
+  {
+    "claim_id": 718,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.09481080994009972,
+    "contradiction_score": 0.7927535176277161,
+    "conflict": false
+  },
+  {
+    "claim_id": 721,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9972680509090424,
+    "contradiction_score": 0.008568817835111986,
+    "conflict": false
+  },
+  {
+    "claim_id": 723,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9869917631149292,
+    "contradiction_score": 0.006137588177807629,
+    "conflict": false
+  },
+  {
+    "claim_id": 727,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.5032653235830367,
+    "contradiction_score": 0.8293256163597107,
+    "conflict": false
+  },
+  {
+    "claim_id": 728,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.4676336687989533,
+    "contradiction_score": 0.5553481206297874,
+    "conflict": false
+  },
+  {
+    "claim_id": 729,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.995087057352066,
+    "contradiction_score": 0.1924271760508418,
+    "conflict": false
+  },
+  {
+    "claim_id": 742,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9181136190891266,
+    "contradiction_score": 0.48190938076004386,
+    "conflict": false
+  },
+  {
+    "claim_id": 743,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.5339534729719162,
+    "contradiction_score": 0.42396697122603655,
+    "conflict": false
+  },
+  {
+    "claim_id": 744,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9984721541404724,
+    "contradiction_score": 0.030349945998750627,
+    "conflict": false
+  },
+  {
+    "claim_id": 756,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5764350518584251,
+    "contradiction_score": 0.005166758365703572,
+    "conflict": false
+  },
+  {
+    "claim_id": 759,
+    "actual": "contradiction",
+    "predicted": "entailment",
+    "support_score": 0.9642340540885925,
+    "contradiction_score": 0.040250026853755116,
+    "conflict": false
+  },
+  {
+    "claim_id": 768,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5269583761692047,
+    "contradiction_score": 0.013257354497909546,
+    "conflict": false
+  },
+  {
+    "claim_id": 770,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.4263017065823078,
+    "contradiction_score": 0.5543768927454948,
+    "conflict": false
+  },
+  {
+    "claim_id": 775,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9655855298042297,
+    "contradiction_score": 0.027999139616440516,
+    "conflict": false
+  },
+  {
+    "claim_id": 781,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.9336038827896118,
+    "contradiction_score": 0.9970474243164062,
+    "conflict": true
+  },
+  {
+    "claim_id": 783,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.8964786529541016,
+    "contradiction_score": 0.9869216084480286,
+    "conflict": true
+  },
+  {
+    "claim_id": 784,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9975548386573792,
+    "contradiction_score": 0.005790960320155136,
+    "conflict": false
+  },
+  {
+    "claim_id": 785,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.06829971456318162,
+    "contradiction_score": 0.1605222737416625,
+    "conflict": false
+  },
+  {
+    "claim_id": 793,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.08641212369548157,
+    "contradiction_score": 0.9995019435882568,
+    "conflict": false
+  },
+  {
+    "claim_id": 800,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9217385649681091,
+    "contradiction_score": 0.04112305864691734,
+    "conflict": false
+  },
+  {
+    "claim_id": 805,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9988375902175903,
+    "contradiction_score": 0.05909056728705764,
+    "conflict": false
+  },
+  {
+    "claim_id": 808,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.47872527688741684,
+    "contradiction_score": 0.978523313999176,
+    "conflict": false
+  },
+  {
+    "claim_id": 811,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.15073167794616893,
+    "contradiction_score": 0.930872768163681,
+    "conflict": false
+  },
+  {
+    "claim_id": 814,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.08662035223096609,
+    "contradiction_score": 0.00571452824442531,
+    "conflict": false
+  },
+  {
+    "claim_id": 820,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.005714550497941673,
+    "contradiction_score": 0.01586174331168877,
+    "conflict": false
+  },
+  {
+    "claim_id": 821,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.027958038728684187,
+    "contradiction_score": 0.028586591593921185,
+    "conflict": false
+  },
+  {
+    "claim_id": 823,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.7926370203495026,
+    "contradiction_score": 0.045056454933728673,
+    "conflict": false
+  },
+  {
+    "claim_id": 830,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.4382045632228255,
+    "contradiction_score": 0.3917581234127283,
+    "conflict": false
+  },
+  {
+    "claim_id": 831,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.3861027853563428,
+    "contradiction_score": 0.34301392175257206,
+    "conflict": false
+  },
+  {
+    "claim_id": 832,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.8671417534351349,
+    "contradiction_score": 0.1250509511155542,
+    "conflict": false
+  },
+  {
+    "claim_id": 834,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.33339771803002805,
+    "contradiction_score": 0.3169765239144908,
+    "conflict": false
+  },
+  {
+    "claim_id": 837,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.3117913156747818,
+    "contradiction_score": 0.015285353372746613,
+    "conflict": false
+  },
+  {
+    "claim_id": 839,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9982815086841583,
+    "contradiction_score": 0.03483270495780744,
+    "conflict": false
+  },
+  {
+    "claim_id": 845,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9938206076622009,
+    "contradiction_score": 0.13529903567541623,
+    "conflict": false
+  },
+  {
+    "claim_id": 847,
+    "actual": "contradiction",
+    "predicted": "entailment",
+    "support_score": 0.8095639646053314,
+    "contradiction_score": 0.1254000961780548,
+    "conflict": false
+  },
+  {
+    "claim_id": 852,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.019574995152652264,
+    "contradiction_score": 0.10065258701797575,
+    "conflict": false
+  },
+  {
+    "claim_id": 859,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.5432829894125462,
+    "contradiction_score": 0.08033121738117188,
+    "conflict": false
+  },
+  {
+    "claim_id": 873,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.0010896266940108035,
+    "contradiction_score": 0.9941076040267944,
+    "conflict": false
+  },
+  {
+    "claim_id": 879,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.3435012921690941,
+    "contradiction_score": 0.47561534866690636,
+    "conflict": false
+  },
+  {
+    "claim_id": 880,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9918130934238434,
+    "contradiction_score": 0.029170363590310444,
+    "conflict": false
+  },
+  {
+    "claim_id": 882,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.10767463158117607,
+    "contradiction_score": 0.9979252517223358,
+    "conflict": false
+  },
+  {
+    "claim_id": 887,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.05428466363810003,
+    "contradiction_score": 0.006184785850564367,
+    "conflict": false
+  },
+  {
+    "claim_id": 903,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.16084311483427882,
+    "contradiction_score": 0.9935861527919769,
+    "conflict": false
+  },
+  {
+    "claim_id": 904,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9793519675731659,
+    "contradiction_score": 0.01718607666407479,
+    "conflict": false
+  },
+  {
+    "claim_id": 907,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5009238297352567,
+    "contradiction_score": 0.04687759093940258,
+    "conflict": false
+  },
+  {
+    "claim_id": 911,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9425448477268219,
+    "contradiction_score": 0.16257094219326973,
+    "conflict": false
+  },
+  {
+    "claim_id": 913,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.3886784884962253,
+    "contradiction_score": 0.5706626698374748,
+    "conflict": false
+  },
+  {
+    "claim_id": 914,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9985074996948242,
+    "contradiction_score": 0.006689792489851243,
+    "conflict": false
+  },
+  {
+    "claim_id": 921,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.48119640117511153,
+    "contradiction_score": 0.510912069119513,
+    "conflict": false
+  },
+  {
+    "claim_id": 922,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.0011651359673123807,
+    "contradiction_score": 0.9995450675487518,
+    "conflict": false
+  },
+  {
+    "claim_id": 936,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9782261848449707,
+    "contradiction_score": 0.008414507610723376,
+    "conflict": false
+  },
+  {
+    "claim_id": 956,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.7786531150341034,
+    "contradiction_score": 0.7426782697439194,
+    "conflict": false
+  },
+  {
+    "claim_id": 957,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9954324662685394,
+    "contradiction_score": 0.007385737102595158,
+    "conflict": false
+  },
+  {
+    "claim_id": 960,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.0021647626999765635,
+    "contradiction_score": 0.508136598393321,
+    "conflict": false
+  },
+  {
+    "claim_id": 967,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.8091144263744354,
+    "contradiction_score": 0.033219863660633564,
+    "conflict": false
+  },
+  {
+    "claim_id": 971,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.6921168118715286,
+    "contradiction_score": 0.5292704179883003,
+    "conflict": false
+  },
+  {
+    "claim_id": 975,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.7506964206695557,
+    "contradiction_score": 0.9467843174934387,
+    "conflict": false
+  },
+  {
+    "claim_id": 982,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5100213959813118,
+    "contradiction_score": 0.0030588224890379934,
+    "conflict": false
+  },
+  {
+    "claim_id": 985,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.12545930966734886,
+    "contradiction_score": 0.43208878859877586,
+    "conflict": false
+  },
+  {
+    "claim_id": 993,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.31217561662197113,
+    "contradiction_score": 0.02568995486944914,
+    "conflict": false
+  },
+  {
+    "claim_id": 1012,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9979522526264191,
+    "contradiction_score": 0.839831680059433,
+    "conflict": true
+  },
+  {
+    "claim_id": 1014,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.7287003397941589,
+    "contradiction_score": 0.04326817800756544,
+    "conflict": false
+  },
+  {
+    "claim_id": 1019,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5473458357155323,
+    "contradiction_score": 0.013453595238388516,
+    "conflict": false
+  },
+  {
+    "claim_id": 1020,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5008137505501509,
+    "contradiction_score": 0.04184565017931163,
+    "conflict": false
+  },
+  {
+    "claim_id": 1021,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.3607784016057849,
+    "contradiction_score": 0.5094932280480862,
+    "conflict": false
+  },
+  {
+    "claim_id": 1024,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.4912740861182101,
+    "contradiction_score": 0.006670244736596942,
+    "conflict": false
+  },
+  {
+    "claim_id": 1029,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.9839231967926025,
+    "contradiction_score": 0.9968739449977875,
+    "conflict": true
+  },
+  {
+    "claim_id": 1041,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.02569677820429206,
+    "contradiction_score": 0.9441042542457581,
+    "conflict": false
+  },
+  {
+    "claim_id": 1049,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.04961458636535099,
+    "contradiction_score": 0.8638913631439209,
+    "conflict": false
+  },
+  {
+    "claim_id": 1062,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9563668072223663,
+    "contradiction_score": 0.02089099260047078,
+    "conflict": false
+  },
+  {
+    "claim_id": 1086,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9948175847530365,
+    "contradiction_score": 0.3633202016353607,
+    "conflict": false
+  },
+  {
+    "claim_id": 1088,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.6372921764850616,
+    "contradiction_score": 0.2634498584084213,
+    "conflict": false
+  },
+  {
+    "claim_id": 1089,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9826963841915131,
+    "contradiction_score": 0.008172644676960772,
+    "conflict": false
+  },
+  {
+    "claim_id": 1099,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9976550936698914,
+    "contradiction_score": 0.5116469413042068,
+    "conflict": false
+  },
+  {
+    "claim_id": 1100,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.9288584589958191,
+    "contradiction_score": 0.9995951652526855,
+    "conflict": true
+  },
+  {
+    "claim_id": 1104,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9680483341217041,
+    "contradiction_score": 0.7829152345657349,
+    "conflict": false
+  },
+  {
+    "claim_id": 1107,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9884933233261108,
+    "contradiction_score": 0.015704877332609612,
+    "conflict": false
+  },
+  {
+    "claim_id": 1110,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.1500137709081173,
+    "contradiction_score": 0.5053912298753858,
+    "conflict": false
+  },
+  {
+    "claim_id": 1121,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9283243119716644,
+    "contradiction_score": 0.021755911875516176,
+    "conflict": false
+  },
+  {
+    "claim_id": 1130,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.24821492191404104,
+    "contradiction_score": 0.9982995986938477,
+    "conflict": false
+  },
+  {
+    "claim_id": 1132,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9552839398384094,
+    "contradiction_score": 0.04715961034526117,
+    "conflict": false
+  },
+  {
+    "claim_id": 1137,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.03691422153497115,
+    "contradiction_score": 0.02609339835908031,
+    "conflict": false
+  },
+  {
+    "claim_id": 1140,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.08496688486775383,
+    "contradiction_score": 0.5176599435508251,
+    "conflict": false
+  },
+  {
+    "claim_id": 1144,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.3357792934111785,
+    "contradiction_score": 0.95517697930336,
+    "conflict": false
+  },
+  {
+    "claim_id": 1146,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9672714173793793,
+    "contradiction_score": 0.023563436465337873,
+    "conflict": false
+  },
+  {
+    "claim_id": 1150,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.639746367931366,
+    "contradiction_score": 0.20086293818530976,
+    "conflict": false
+  },
+  {
+    "claim_id": 1163,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.04306294210255146,
+    "contradiction_score": 0.9054858386516571,
+    "conflict": false
+  },
+  {
+    "claim_id": 1175,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9912348091602325,
+    "contradiction_score": 0.7678559422492981,
+    "conflict": false
+  },
+  {
+    "claim_id": 1179,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9869236648082733,
+    "contradiction_score": 0.6623834073543549,
+    "conflict": false
+  },
+  {
+    "claim_id": 1180,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.996473640203476,
+    "contradiction_score": 0.6150601729750633,
+    "conflict": false
+  },
+  {
+    "claim_id": 1185,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5812170654535294,
+    "contradiction_score": 0.003123470873106271,
+    "conflict": false
+  },
+  {
+    "claim_id": 1187,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.7549991607666016,
+    "contradiction_score": 0.2598930411040783,
+    "conflict": false
+  },
+  {
+    "claim_id": 1191,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.0036345890039228834,
+    "contradiction_score": 0.0008870260662661167,
+    "conflict": false
+  },
+  {
+    "claim_id": 1194,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.4815744301304221,
+    "contradiction_score": 0.0046486213686876,
+    "conflict": false
+  },
+  {
+    "claim_id": 1196,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.010257818881655112,
+    "contradiction_score": 0.009135099013292347,
+    "conflict": false
+  },
+  {
+    "claim_id": 1197,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.052909087389707565,
+    "contradiction_score": 0.023432868194504408,
+    "conflict": false
+  },
+  {
+    "claim_id": 1199,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.032844975401530974,
+    "contradiction_score": 0.4459610765334219,
+    "conflict": false
+  },
+  {
+    "claim_id": 1200,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9098414778709412,
+    "contradiction_score": 0.013613326475024223,
+    "conflict": false
+  },
+  {
+    "claim_id": 1202,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5999143198132515,
+    "contradiction_score": 0.47453537583351135,
+    "conflict": false
+  },
+  {
+    "claim_id": 1204,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.8653998970985413,
+    "contradiction_score": 0.052941375452064676,
+    "conflict": false
+  },
+  {
+    "claim_id": 1207,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.4494297578930855,
+    "contradiction_score": 0.056383286602795124,
+    "conflict": false
+  },
+  {
+    "claim_id": 1213,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.927745133638382,
+    "contradiction_score": 0.002405201921646949,
+    "conflict": false
+  },
+  {
+    "claim_id": 1216,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.6769746392965317,
+    "contradiction_score": 0.29222306243900675,
+    "conflict": false
+  },
+  {
+    "claim_id": 1221,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.5010718805715442,
+    "contradiction_score": 0.007223427877761424,
+    "conflict": false
+  },
+  {
+    "claim_id": 1225,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.6319214403629303,
+    "contradiction_score": 0.014728098147315904,
+    "conflict": false
+  },
+  {
+    "claim_id": 1226,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.7987869679927826,
+    "contradiction_score": 0.0013979585855850019,
+    "conflict": false
+  },
+  {
+    "claim_id": 1232,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.556448195129633,
+    "contradiction_score": 0.9988414347171783,
+    "conflict": false
+  },
+  {
+    "claim_id": 1241,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9615539312362671,
+    "contradiction_score": 0.031868164194747806,
+    "conflict": false
+  },
+  {
+    "claim_id": 1245,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.02726864860233036,
+    "contradiction_score": 0.004958811216056347,
+    "conflict": false
+  },
+  {
+    "claim_id": 1259,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9838397800922394,
+    "contradiction_score": 0.4933417751453817,
+    "conflict": false
+  },
+  {
+    "claim_id": 1262,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9943890273571014,
+    "contradiction_score": 0.003182438242220087,
+    "conflict": false
+  },
+  {
+    "claim_id": 1266,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.41832900047302246,
+    "contradiction_score": 0.9982126951217651,
+    "conflict": false
+  },
+  {
+    "claim_id": 1270,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.0698813945055008,
+    "contradiction_score": 0.9979038536548615,
+    "conflict": false
+  },
+  {
+    "claim_id": 1271,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.7540513575077057,
+    "contradiction_score": 0.035708179224457126,
+    "conflict": false
+  },
+  {
+    "claim_id": 1272,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.19731558577768737,
+    "contradiction_score": 0.06760949144518236,
+    "conflict": false
+  },
+  {
+    "claim_id": 1273,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9960532486438751,
+    "contradiction_score": 0.009571812628564658,
+    "conflict": false
+  },
+  {
+    "claim_id": 1274,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.5633237063884735,
+    "contradiction_score": 0.4714678151649423,
+    "conflict": false
+  },
+  {
+    "claim_id": 1278,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.0015096668503247201,
+    "contradiction_score": 0.0014132184733171016,
+    "conflict": false
+  },
+  {
+    "claim_id": 1279,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.5042757000774145,
+    "contradiction_score": 0.00611758013110375,
+    "conflict": false
+  },
+  {
+    "claim_id": 1280,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.6026123538613319,
+    "contradiction_score": 0.034309756723814644,
+    "conflict": false
+  },
+  {
+    "claim_id": 1281,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.997249573469162,
+    "contradiction_score": 0.004875500286289025,
+    "conflict": false
+  },
+  {
+    "claim_id": 1282,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.049284284468740225,
+    "contradiction_score": 0.4234834145754576,
+    "conflict": false
+  },
+  {
+    "claim_id": 1290,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.008907044539228082,
+    "contradiction_score": 0.9841335713863373,
+    "conflict": false
+  },
+  {
+    "claim_id": 1298,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.7269262969493866,
+    "contradiction_score": 0.5656358301639557,
+    "conflict": false
+  },
+  {
+    "claim_id": 1303,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.01576047099661082,
+    "contradiction_score": 0.21985347714507952,
+    "conflict": false
+  },
+  {
+    "claim_id": 1316,
+    "actual": "neutral",
+    "predicted": "entailment",
+    "support_score": 0.9110251367092133,
+    "contradiction_score": 0.2380240667553153,
+    "conflict": false
+  },
+  {
+    "claim_id": 1319,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9971246719360352,
+    "contradiction_score": 0.037197794765233994,
+    "conflict": false
+  },
+  {
+    "claim_id": 1320,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.07082255621207878,
+    "contradiction_score": 0.9973131120204926,
+    "conflict": false
+  },
+  {
+    "claim_id": 1332,
+    "actual": "neutral",
+    "predicted": "contradiction",
+    "support_score": 0.0466204930562526,
+    "contradiction_score": 0.9349772334098816,
+    "conflict": false
+  },
+  {
+    "claim_id": 1335,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.47563966491725296,
+    "contradiction_score": 0.15064414776861668,
+    "conflict": false
+  },
+  {
+    "claim_id": 1336,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.4780749259516597,
+    "contradiction_score": 0.5222078189253807,
+    "conflict": false
+  },
+  {
+    "claim_id": 1337,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.1687536554527469,
+    "contradiction_score": 0.027923175352043472,
+    "conflict": false
+  },
+  {
+    "claim_id": 1339,
+    "actual": "contradiction",
+    "predicted": "contradiction",
+    "support_score": 0.46456392109394073,
+    "contradiction_score": 0.9970992803573608,
+    "conflict": false
+  },
+  {
+    "claim_id": 1344,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.6922433078289032,
+    "contradiction_score": 0.731470912694931,
+    "conflict": false
+  },
+  {
+    "claim_id": 1352,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.8229085206985474,
+    "contradiction_score": 0.06457023110124283,
+    "conflict": false
+  },
+  {
+    "claim_id": 1359,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.05768893963249866,
+    "contradiction_score": 0.7984001040458679,
+    "conflict": false
+  },
+  {
+    "claim_id": 1362,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.1757856085896492,
+    "contradiction_score": 0.018554188776761293,
+    "conflict": false
+  },
+  {
+    "claim_id": 1363,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.025725588748173323,
+    "contradiction_score": 0.0029420203009067336,
+    "conflict": false
+  },
+  {
+    "claim_id": 1368,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.507787074893713,
+    "contradiction_score": 0.09843717934563756,
+    "conflict": false
+  },
+  {
+    "claim_id": 1370,
+    "actual": "contradiction",
+    "predicted": "neutral",
+    "support_score": 0.016605304743279703,
+    "contradiction_score": 0.7087640911340714,
+    "conflict": false
+  },
+  {
+    "claim_id": 1379,
+    "actual": "entailment",
+    "predicted": "entailment",
+    "support_score": 0.9836871027946472,
+    "contradiction_score": 0.2695636685239151,
+    "conflict": false
+  },
+  {
+    "claim_id": 1382,
+    "actual": "contradiction",
+    "predicted": "entailment",
+    "support_score": 0.8622797131538391,
+    "contradiction_score": 0.04706034663831815,
+    "conflict": false
+  },
+  {
+    "claim_id": 1385,
+    "actual": "entailment",
+    "predicted": "contradiction",
+    "support_score": 0.03071751701645553,
+    "contradiction_score": 0.9657725989818573,
+    "conflict": false
+  },
+  {
+    "claim_id": 1389,
+    "actual": "entailment",
+    "predicted": "neutral",
+    "support_score": 0.6223378032445908,
+    "contradiction_score": 0.18432804010808468,
+    "conflict": false
+  },
+  {
+    "claim_id": 1395,
+    "actual": "neutral",
+    "predicted": "neutral",
+    "support_score": 0.3347939539235085,
+    "contradiction_score": 0.04357825030456297,
+    "conflict": false
+  }
+]

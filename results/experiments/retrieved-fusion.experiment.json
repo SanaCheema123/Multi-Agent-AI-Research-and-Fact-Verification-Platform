@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "name": "Retrieved evidence / Dual-model fusion",
+  "model": "Dual-model fusion",
+  "dataset": "SciFact",
+  "split": "External development claims",
+  "condition": "fusion",
+  "retrieval": "TF-IDF",
+  "aggregation": "maximum_probability",
+  "source_files": [
+    "external_evaluation/dual_model_fusion_predictions.json",
+    "external_evaluation/dual_model_fusion_config.json",
+    "external_evaluation/retrieval_results_top5.json"
+  ],
+  "n": 298,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.587248322147651,
+  "macro_f1": 0.5775842779390277,
+  "macro_labels": null,
+  "matrix": [
+    [
+      68,
+      45,
+      11
+    ],
+    [
+      22,
+      76,
+      12
+    ],
+    [
+      6,
+      27,
+      31
+    ]
+  ],
+  "predictions": "normalized/retrieved-fusion.csv",
+  "epochs": [],
+  "hit_at_5": 0.8031914893617021,
+  "mrr_at_5": 0.6476063829787233
+}

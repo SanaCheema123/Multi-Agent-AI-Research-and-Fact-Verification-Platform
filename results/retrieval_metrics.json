@@ -1,0 +1,23 @@
+{
+  "split": "dev",
+  "ranking_unit": "document",
+  "chunk_pool_size": 100,
+  "mrr_scope": "All unique documents in the ranked chunk pool",
+  "embedding_model": "BAAI/bge-m3",
+  "reranker_enabled": true,
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "total_dev_claims": 300,
+  "claims_without_gold": 112,
+  "eligible_claims": 188,
+  "evaluated_claims": 20,
+  "claims_with_fewer_than_20_retrieved_docs": 0,
+  "hit_counts": {
+    "@5": 19,
+    "@10": 20,
+    "@20": 20
+  },
+  "recall@5": 0.95,
+  "recall@10": 1.0,
+  "recall@20": 1.0,
+  "mrr": 0.8604166666666668
+}

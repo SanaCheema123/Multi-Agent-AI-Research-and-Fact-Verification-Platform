@@ -1,0 +1,7 @@
+{
+  "pretrained_weight": 0.5,
+  "finetuned_weight": 0.5,
+  "threshold": 0.8,
+  "aggregation": "maximum_probability",
+  "conflict_policy": "higher_probability"
+}

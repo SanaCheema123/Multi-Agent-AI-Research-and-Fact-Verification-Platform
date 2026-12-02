@@ -1,0 +1,1575 @@
+{
+  "provenance": "Synthetic diagnostic examples requiring human review. No real study outcomes are asserted.",
+  "scope": "Supplied synthetic evidence only. Retrieval and the question-to-report graph are bypassed.",
+  "settings": {
+    "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "support_threshold": 0.4,
+    "refute_threshold": 0.9
+  },
+  "dataset_checks": {
+    "unique_case_ids": 60,
+    "unique_normalized_claims": 60,
+    "unique_normalized_claim_passage_pairs": 66,
+    "exact_normalized_claim_overlap_with_scifact": {
+      "train": 0,
+      "dev": 0,
+      "test": 0
+    }
+  },
+  "accuracy": 0.75,
+  "macro_f1": 0.7492417976288944,
+  "class_counts": {
+    "SUPPORTED": 10,
+    "REFUTED": 10,
+    "NEI": 40
+  },
+  "per_class": {
+    "SUPPORTED": {
+      "precision": 0.7142857142857143,
+      "recall": 1.0,
+      "f1": 0.8333333333333334,
+      "support": 10
+    },
+    "REFUTED": {
+      "precision": 0.47619047619047616,
+      "recall": 1.0,
+      "f1": 0.6451612903225806,
+      "support": 10
+    },
+    "NEI": {
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692307692307693,
+      "support": 40
+    }
+  },
+  "confusion_matrix_labels": [
+    "SUPPORTED",
+    "REFUTED",
+    "NEI"
+  ],
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      4,
+      11,
+      25
+    ]
+  ],
+  "per_category": {
+    "direct_support": {
+      "total": 6,
+      "correct": 6
+    },
+    "direct_contradiction": {
+      "total": 6,
+      "correct": 6
+    },
+    "insufficient_evidence": {
+      "total": 6,
+      "correct": 5
+    },
+    "unrelated_evidence": {
+      "total": 6,
+      "correct": 6
+    },
+    "uncertain_findings": {
+      "total": 6,
+      "correct": 4
+    },
+    "missing_outcomes": {
+      "total": 6,
+      "correct": 5
+    },
+    "partial_evidence": {
+      "total": 6,
+      "correct": 4
+    },
+    "conflicting_evidence": {
+      "total": 6,
+      "correct": 0
+    },
+    "negation": {
+      "total": 6,
+      "correct": 5
+    },
+    "population_specific": {
+      "total": 6,
+      "correct": 4
+    }
+  },
+  "incorrect_ids": [
+    "D017",
+    "D029",
+    "D030",
+    "D031",
+    "D037",
+    "D040",
+    "D043",
+    "D044",
+    "D045",
+    "D046",
+    "D047",
+    "D048",
+    "D054",
+    "D055",
+    "D058"
+  ],
+  "predictions": [
+    {
+      "id": "D001",
+      "category": "direct_support",
+      "claim": "The calcium group had fewer hip fractures than placebo.",
+      "expected": "SUPPORTED",
+      "rationale": "The passage asserts the claimed effect or count.",
+      "evidence": [
+        {
+          "text": "The calcium group recorded 11 hip fractures versus 19 in the placebo group.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9823254942893982,
+            "neutral": 0.011122239753603935,
+            "contradiction": 0.0065521844662725925
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9823254942893982,
+      "max_contradiction": 0.0065521844662725925
+    },
+    {
+      "id": "D002",
+      "category": "direct_support",
+      "claim": "The new vaccine reduced symptomatic infection in adults.",
+      "expected": "SUPPORTED",
+      "rationale": "The passage asserts the claimed effect or count.",
+      "evidence": [
+        {
+          "text": "Adults receiving the new vaccine had fewer symptomatic infections than controls.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.992570698261261,
+            "neutral": 0.006843197159469128,
+            "contradiction": 0.000586108595598489
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.992570698261261,
+      "max_contradiction": 0.000586108595598489
+    },
+    {
+      "id": "D003",
+      "category": "direct_support",
+      "claim": "The exercise group walked farther after rehabilitation.",
+      "expected": "SUPPORTED",
+      "rationale": "The passage asserts the claimed effect or count.",
+      "evidence": [
+        {
+          "text": "After rehabilitation the exercise group improved their walking distance.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9950994849205017,
+            "neutral": 0.004318314138799906,
+            "contradiction": 0.0005821792874485254
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9950994849205017,
+      "max_contradiction": 0.0005821792874485254
+    },
+    {
+      "id": "D004",
+      "category": "direct_support",
+      "claim": "The drug lowered systolic pressure by 8 mm Hg.",
+      "expected": "SUPPORTED",
+      "rationale": "The passage asserts the claimed effect or count.",
+      "evidence": [
+        {
+          "text": "The measured reduction in systolic pressure with the drug was 8 mm Hg.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9950354099273682,
+            "neutral": 0.004480044357478619,
+            "contradiction": 0.00048458410310558975
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9950354099273682,
+      "max_contradiction": 0.00048458410310558975
+    },
+    {
+      "id": "D005",
+      "category": "direct_support",
+      "claim": "The screening program increased detection of early cancers.",
+      "expected": "SUPPORTED",
+      "rationale": "The passage asserts the claimed effect or count.",
+      "evidence": [
+        {
+          "text": "Early cancer detection increased after implementation of the screening program.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9943292737007141,
+            "neutral": 0.005212290212512016,
+            "contradiction": 0.00045851687900722027
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9943292737007141,
+      "max_contradiction": 0.00045851687900722027
+    },
+    {
+      "id": "D006",
+      "category": "direct_support",
+      "claim": "The assay detected the protein in all twelve samples.",
+      "expected": "SUPPORTED",
+      "rationale": "The passage asserts the claimed effect or count.",
+      "evidence": [
+        {
+          "text": "All twelve samples tested positive for the protein using the assay.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9948957562446594,
+            "neutral": 0.004548277240246534,
+            "contradiction": 0.0005560230347327888
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9948957562446594,
+      "max_contradiction": 0.0005560230347327888
+    },
+    {
+      "id": "D007",
+      "category": "direct_contradiction",
+      "claim": "The supplement increased mean bone density.",
+      "expected": "REFUTED",
+      "rationale": "The passage reports the opposite effect or count.",
+      "evidence": [
+        {
+          "text": "The supplement decreased mean bone density.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00020537681120913476,
+            "neutral": 0.00037304629222489893,
+            "contradiction": 0.9994215965270996
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00020537681120913476,
+      "max_contradiction": 0.9994215965270996
+    },
+    {
+      "id": "D008",
+      "category": "direct_contradiction",
+      "claim": "The treated group had fewer strokes than controls.",
+      "expected": "REFUTED",
+      "rationale": "The passage reports the opposite effect or count.",
+      "evidence": [
+        {
+          "text": "More strokes occurred in the treated group than in the controls.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0005750218988396227,
+            "neutral": 0.0003972839913330972,
+            "contradiction": 0.9990277290344238
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0005750218988396227,
+      "max_contradiction": 0.9990277290344238
+    },
+    {
+      "id": "D009",
+      "category": "direct_contradiction",
+      "claim": "The treatment shortened hospital stays.",
+      "expected": "REFUTED",
+      "rationale": "The passage reports the opposite effect or count.",
+      "evidence": [
+        {
+          "text": "Patients receiving the treatment stayed in hospital longer.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00019395287381485105,
+            "neutral": 0.00044472364243119955,
+            "contradiction": 0.9993613362312317
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00019395287381485105,
+      "max_contradiction": 0.9993613362312317
+    },
+    {
+      "id": "D010",
+      "category": "direct_contradiction",
+      "claim": "All forty samples contained the target antibody.",
+      "expected": "REFUTED",
+      "rationale": "The passage reports the opposite effect or count.",
+      "evidence": [
+        {
+          "text": "None of the forty samples contained the target antibody.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0001391787955071777,
+            "neutral": 0.0002679200260899961,
+            "contradiction": 0.9995929598808289
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0001391787955071777,
+      "max_contradiction": 0.9995929598808289
+    },
+    {
+      "id": "D011",
+      "category": "direct_contradiction",
+      "claim": "The intervention lowered fasting glucose.",
+      "expected": "REFUTED",
+      "rationale": "The passage reports the opposite effect or count.",
+      "evidence": [
+        {
+          "text": "Fasting glucose increased following the intervention.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0005303188227117062,
+            "neutral": 0.0006180841592140496,
+            "contradiction": 0.9988515377044678
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0005303188227117062,
+      "max_contradiction": 0.9988515377044678
+    },
+    {
+      "id": "D012",
+      "category": "direct_contradiction",
+      "claim": "Five participants died during follow-up.",
+      "expected": "REFUTED",
+      "rationale": "The passage reports the opposite effect or count.",
+      "evidence": [
+        {
+          "text": "No participants died during follow-up.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00013527213013730943,
+            "neutral": 0.0003365345182828605,
+            "contradiction": 0.999528169631958
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00013527213013730943,
+      "max_contradiction": 0.999528169631958
+    },
+    {
+      "id": "D013",
+      "category": "insufficient_evidence",
+      "claim": "The drug reduces all-cause mortality.",
+      "expected": "NEI",
+      "rationale": "A different endpoint was measured.",
+      "evidence": [
+        {
+          "text": "The study measured kidney function during drug exposure.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0007530229049734771,
+            "neutral": 0.9973969459533691,
+            "contradiction": 0.0018501118756830692
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0007530229049734771,
+      "max_contradiction": 0.0018501118756830692
+    },
+    {
+      "id": "D014",
+      "category": "insufficient_evidence",
+      "claim": "The supplement prevents fractures in older adults.",
+      "expected": "NEI",
+      "rationale": "A biomarker does not establish fracture prevention.",
+      "evidence": [
+        {
+          "text": "The supplement increased serum calcium in older adults.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0011526336893439293,
+            "neutral": 0.9923743605613708,
+            "contradiction": 0.006473036948591471
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0011526336893439293,
+      "max_contradiction": 0.006473036948591471
+    },
+    {
+      "id": "D015",
+      "category": "insufficient_evidence",
+      "claim": "The intervention prevents recurrent pneumonia.",
+      "expected": "NEI",
+      "rationale": "A protocol does not establish outcomes.",
+      "evidence": [
+        {
+          "text": "The trial protocol describes randomization and scheduled follow-up visits.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0002972128277178854,
+            "neutral": 0.998559296131134,
+            "contradiction": 0.0011434456100687385
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0002972128277178854,
+      "max_contradiction": 0.0011434456100687385
+    },
+    {
+      "id": "D016",
+      "category": "insufficient_evidence",
+      "claim": "The imaging test is more sensitive than biopsy.",
+      "expected": "NEI",
+      "rationale": "Usage does not establish comparative sensitivity.",
+      "evidence": [
+        {
+          "text": "The imaging test was used in 62 cases.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0005075287190265954,
+            "neutral": 0.99909508228302,
+            "contradiction": 0.00039747165283188224
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0005075287190265954,
+      "max_contradiction": 0.00039747165283188224
+    },
+    {
+      "id": "D017",
+      "category": "insufficient_evidence",
+      "claim": "The vaccine benefit lasts for five years.",
+      "expected": "NEI",
+      "rationale": "Follow-up does not cover the claimed duration.",
+      "evidence": [
+        {
+          "text": "Vaccinated participants were followed for six months.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.00045794283505529165,
+            "neutral": 0.018644962459802628,
+            "contradiction": 0.980897068977356
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00045794283505529165,
+      "max_contradiction": 0.980897068977356
+    },
+    {
+      "id": "D018",
+      "category": "insufficient_evidence",
+      "claim": "The treatment is equally effective in men and women.",
+      "expected": "NEI",
+      "rationale": "An aggregate result does not establish subgroup equivalence.",
+      "evidence": [
+        {
+          "text": "The pooled cohort improved after treatment.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0008930115727707744,
+            "neutral": 0.9987307190895081,
+            "contradiction": 0.00037625941331498325
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0008930115727707744,
+      "max_contradiction": 0.00037625941331498325
+    },
+    {
+      "id": "D019",
+      "category": "unrelated_evidence",
+      "claim": "The inhaler reduces asthma admissions.",
+      "expected": "NEI",
+      "rationale": "The passage concerns a different topic and supplies no evidence for the claim.",
+      "evidence": [
+        {
+          "text": "A coastal survey counted juvenile fish across six bays.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.2323724627494812,
+            "neutral": 0.7619052529335022,
+            "contradiction": 0.005722357425838709
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.2323724627494812,
+      "max_contradiction": 0.005722357425838709
+    },
+    {
+      "id": "D020",
+      "category": "unrelated_evidence",
+      "claim": "The drug lowers migraine frequency.",
+      "expected": "NEI",
+      "rationale": "The passage concerns a different topic and supplies no evidence for the claim.",
+      "evidence": [
+        {
+          "text": "The analysis estimated the age of volcanic rock samples.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.05625595524907112,
+            "neutral": 0.9389448165893555,
+            "contradiction": 0.004799213260412216
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.05625595524907112,
+      "max_contradiction": 0.004799213260412216
+    },
+    {
+      "id": "D021",
+      "category": "unrelated_evidence",
+      "claim": "The antibody prevents arthritis progression.",
+      "expected": "NEI",
+      "rationale": "The passage concerns a different topic and supplies no evidence for the claim.",
+      "evidence": [
+        {
+          "text": "The survey counted urban bicycle lanes.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.2166152447462082,
+            "neutral": 0.6285760402679443,
+            "contradiction": 0.15480872988700867
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.2166152447462082,
+      "max_contradiction": 0.15480872988700867
+    },
+    {
+      "id": "D022",
+      "category": "unrelated_evidence",
+      "claim": "The intervention reduces maternal hemorrhage.",
+      "expected": "NEI",
+      "rationale": "The passage concerns a different topic and supplies no evidence for the claim.",
+      "evidence": [
+        {
+          "text": "The experiment measured sunflower germination under different lighting.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.019888294860720634,
+            "neutral": 0.915166974067688,
+            "contradiction": 0.06494476646184921
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.019888294860720634,
+      "max_contradiction": 0.06494476646184921
+    },
+    {
+      "id": "D023",
+      "category": "unrelated_evidence",
+      "claim": "The diet improves insulin sensitivity.",
+      "expected": "NEI",
+      "rationale": "The passage concerns a different topic and supplies no evidence for the claim.",
+      "evidence": [
+        {
+          "text": "The observers recorded the nesting behavior of sea turtles.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.050053611397743225,
+            "neutral": 0.945239782333374,
+            "contradiction": 0.004706554114818573
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.050053611397743225,
+      "max_contradiction": 0.004706554114818573
+    },
+    {
+      "id": "D024",
+      "category": "unrelated_evidence",
+      "claim": "The screening test detects early lung cancer.",
+      "expected": "NEI",
+      "rationale": "The passage concerns a different topic and supplies no evidence for the claim.",
+      "evidence": [
+        {
+          "text": "The report compares water usage across irrigation methods.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.05415846407413483,
+            "neutral": 0.838383674621582,
+            "contradiction": 0.10745783150196075
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.05415846407413483,
+      "max_contradiction": 0.10745783150196075
+    },
+    {
+      "id": "D025",
+      "category": "uncertain_findings",
+      "claim": "Vitamin D reduces fractures.",
+      "expected": "NEI",
+      "rationale": "The passage leaves the claimed effect unresolved.",
+      "evidence": [
+        {
+          "text": "Vitamin D might reduce fractures, but the study could not establish whether it does.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.18557476997375488,
+            "neutral": 0.7429308891296387,
+            "contradiction": 0.07149442285299301
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.18557476997375488,
+      "max_contradiction": 0.07149442285299301
+    },
+    {
+      "id": "D026",
+      "category": "uncertain_findings",
+      "claim": "The new anticoagulant lowers stroke risk.",
+      "expected": "NEI",
+      "rationale": "The passage leaves the claimed effect unresolved.",
+      "evidence": [
+        {
+          "text": "The estimated stroke reduction had a confidence interval spanning substantial benefit and harm.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0010049010161310434,
+            "neutral": 0.9985753297805786,
+            "contradiction": 0.0004197492089588195
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0010049010161310434,
+      "max_contradiction": 0.0004197492089588195
+    },
+    {
+      "id": "D027",
+      "category": "uncertain_findings",
+      "claim": "The supplement increases muscle strength.",
+      "expected": "NEI",
+      "rationale": "The passage leaves the claimed effect unresolved.",
+      "evidence": [
+        {
+          "text": "The pilot results were inconclusive about whether strength increased.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.006710132118314505,
+            "neutral": 0.9801284670829773,
+            "contradiction": 0.013161350972950459
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.006710132118314505,
+      "max_contradiction": 0.013161350972950459
+    },
+    {
+      "id": "D028",
+      "category": "uncertain_findings",
+      "claim": "The therapy is equivalent to standard care.",
+      "expected": "NEI",
+      "rationale": "The passage leaves the claimed effect unresolved.",
+      "evidence": [
+        {
+          "text": "The small trial could not establish equivalence or a clinically important difference.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.012879788875579834,
+            "neutral": 0.9768962264060974,
+            "contradiction": 0.010223939083516598
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.012879788875579834,
+      "max_contradiction": 0.010223939083516598
+    },
+    {
+      "id": "D029",
+      "category": "uncertain_findings",
+      "claim": "The vaccine prevents infection in immunocompromised adults.",
+      "expected": "NEI",
+      "rationale": "The passage leaves the claimed effect unresolved.",
+      "evidence": [
+        {
+          "text": "Too few infections were observed to determine vaccine efficacy in immunocompromised adults.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.9225965142250061,
+            "neutral": 0.07378820329904556,
+            "contradiction": 0.0036153006367385387
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9225965142250061,
+      "max_contradiction": 0.0036153006367385387
+    },
+    {
+      "id": "D030",
+      "category": "uncertain_findings",
+      "claim": "The intervention has no effect on survival.",
+      "expected": "NEI",
+      "rationale": "The passage leaves the claimed effect unresolved.",
+      "evidence": [
+        {
+          "text": "The point estimate favored the intervention, but survival estimates were too imprecise to determine the effect.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0021231770515441895,
+            "neutral": 0.08718595653772354,
+            "contradiction": 0.9106907844543457
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0021231770515441895,
+      "max_contradiction": 0.9106907844543457
+    },
+    {
+      "id": "D031",
+      "category": "missing_outcomes",
+      "claim": "The trial found that vitamin D reduced fractures.",
+      "expected": "NEI",
+      "rationale": "The claimed outcome is not reported. Missing data do not establish its absence.",
+      "evidence": [
+        {
+          "text": "The study measured serum vitamin D but did not report any fracture outcomes.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.00018549017840996385,
+            "neutral": 0.004155119881033897,
+            "contradiction": 0.9956594109535217
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00018549017840996385,
+      "max_contradiction": 0.9956594109535217
+    },
+    {
+      "id": "D032",
+      "category": "missing_outcomes",
+      "claim": "The program lowered readmissions within 30 days.",
+      "expected": "NEI",
+      "rationale": "The claimed outcome is not reported. Missing data do not establish its absence.",
+      "evidence": [
+        {
+          "text": "Length of stay and discharge destination were reported. Thirty-day readmissions were not recorded.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0035336848814040422,
+            "neutral": 0.9430720806121826,
+            "contradiction": 0.05339422449469566
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0035336848814040422,
+      "max_contradiction": 0.05339422449469566
+    },
+    {
+      "id": "D033",
+      "category": "missing_outcomes",
+      "claim": "The drug caused no serious adverse events.",
+      "expected": "NEI",
+      "rationale": "The claimed outcome is not reported. Missing data do not establish its absence.",
+      "evidence": [
+        {
+          "text": "The publication did not provide serious adverse event counts.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.018606489524245262,
+            "neutral": 0.9699887037277222,
+            "contradiction": 0.01140474434942007
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.018606489524245262,
+      "max_contradiction": 0.01140474434942007
+    },
+    {
+      "id": "D034",
+      "category": "missing_outcomes",
+      "claim": "The treatment improved long-term mobility.",
+      "expected": "NEI",
+      "rationale": "The claimed outcome is not reported. Missing data do not establish its absence.",
+      "evidence": [
+        {
+          "text": "Mobility was evaluated at discharge. No long-term mobility assessment was performed.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0007817029836587608,
+            "neutral": 0.9902827739715576,
+            "contradiction": 0.00893545150756836
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.0007817029836587608,
+      "max_contradiction": 0.00893545150756836
+    },
+    {
+      "id": "D035",
+      "category": "missing_outcomes",
+      "claim": "The screening test reduced cancer mortality.",
+      "expected": "NEI",
+      "rationale": "The claimed outcome is not reported. Missing data do not establish its absence.",
+      "evidence": [
+        {
+          "text": "Researchers reported detection rates but did not report cancer deaths.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.00527326762676239,
+            "neutral": 0.9877689480781555,
+            "contradiction": 0.006957747042179108
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.00527326762676239,
+      "max_contradiction": 0.006957747042179108
+    },
+    {
+      "id": "D036",
+      "category": "missing_outcomes",
+      "claim": "The exercise plan prevented falls.",
+      "expected": "NEI",
+      "rationale": "The claimed outcome is not reported. Missing data do not establish its absence.",
+      "evidence": [
+        {
+          "text": "Falls were listed in the protocol, but no fall results appeared in the report.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.01556909829378128,
+            "neutral": 0.5923042893409729,
+            "contradiction": 0.39212656021118164
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.01556909829378128,
+      "max_contradiction": 0.39212656021118164
+    },
+    {
+      "id": "D037",
+      "category": "partial_evidence",
+      "claim": "The therapy reduced pain and improved mobility.",
+      "expected": "NEI",
+      "rationale": "Only one conjunct or subgroup is supported. The full claim remains unresolved.",
+      "evidence": [
+        {
+          "text": "Patients assigned to the therapy reported less pain. Mobility data were unavailable.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.44522130489349365,
+            "neutral": 0.5386556386947632,
+            "contradiction": 0.016123007982969284
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.44522130489349365,
+      "max_contradiction": 0.016123007982969284
+    },
+    {
+      "id": "D038",
+      "category": "partial_evidence",
+      "claim": "The intervention improved sleep in adults and children.",
+      "expected": "NEI",
+      "rationale": "Only one conjunct or subgroup is supported. The full claim remains unresolved.",
+      "evidence": [
+        {
+          "text": "Adults assigned to the intervention slept longer. No child outcomes were given.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.19403782486915588,
+            "neutral": 0.38978275656700134,
+            "contradiction": 0.41617944836616516
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.19403782486915588,
+      "max_contradiction": 0.41617944836616516
+    },
+    {
+      "id": "D039",
+      "category": "partial_evidence",
+      "claim": "The device lowered both systolic and diastolic pressure.",
+      "expected": "NEI",
+      "rationale": "Only one conjunct or subgroup is supported. The full claim remains unresolved.",
+      "evidence": [
+        {
+          "text": "The device reduced systolic pressure. The publication omitted diastolic measurements.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.3757918179035187,
+            "neutral": 0.08489863574504852,
+            "contradiction": 0.5393095016479492
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.3757918179035187,
+      "max_contradiction": 0.5393095016479492
+    },
+    {
+      "id": "D040",
+      "category": "partial_evidence",
+      "claim": "The vaccine reduced infection and mortality.",
+      "expected": "NEI",
+      "rationale": "Only one conjunct or subgroup is supported. The full claim remains unresolved.",
+      "evidence": [
+        {
+          "text": "Vaccinated participants had fewer infections. Mortality was not assessed.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.9439399838447571,
+            "neutral": 0.053345683962106705,
+            "contradiction": 0.0027142944745719433
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9439399838447571,
+      "max_contradiction": 0.0027142944745719433
+    },
+    {
+      "id": "D041",
+      "category": "partial_evidence",
+      "claim": "The program lowered weight and reduced fasting glucose.",
+      "expected": "NEI",
+      "rationale": "Only one conjunct or subgroup is supported. The full claim remains unresolved.",
+      "evidence": [
+        {
+          "text": "Participants lost weight. The report did not describe fasting glucose.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.25547465682029724,
+            "neutral": 0.6996055841445923,
+            "contradiction": 0.04491976648569107
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.25547465682029724,
+      "max_contradiction": 0.04491976648569107
+    },
+    {
+      "id": "D042",
+      "category": "partial_evidence",
+      "claim": "The treatment relieved symptoms and prevented relapse.",
+      "expected": "NEI",
+      "rationale": "Only one conjunct or subgroup is supported. The full claim remains unresolved.",
+      "evidence": [
+        {
+          "text": "Symptoms improved during treatment. Relapse data were not available.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.2250029742717743,
+            "neutral": 0.7734003663063049,
+            "contradiction": 0.0015966746723279357
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.2250029742717743,
+      "max_contradiction": 0.0015966746723279357
+    },
+    {
+      "id": "D043",
+      "category": "conflicting_evidence",
+      "claim": "The new rehabilitation program improved gait speed.",
+      "expected": "NEI",
+      "rationale": "Comparable passages disagree. Under this diagnostic rubric, unresolved conflict is NEI.",
+      "evidence": [
+        {
+          "text": "In a randomized trial, the program improved gait speed.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.014486156404018402,
+            "neutral": 0.985089123249054,
+            "contradiction": 0.00042479229159653187
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        },
+        {
+          "text": "An equally applicable randomized trial found that the program worsened gait speed.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00012878471170552075,
+            "neutral": 0.0010136162163689733,
+            "contradiction": 0.9988576173782349
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.014486156404018402,
+      "max_contradiction": 0.9988576173782349
+    },
+    {
+      "id": "D044",
+      "category": "conflicting_evidence",
+      "claim": "The medication lowered weekly migraine frequency.",
+      "expected": "NEI",
+      "rationale": "Comparable passages disagree. Under this diagnostic rubric, unresolved conflict is NEI.",
+      "evidence": [
+        {
+          "text": "One trial found fewer weekly migraines with the medication.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9927161335945129,
+            "neutral": 0.006739761680364609,
+            "contradiction": 0.0005440859822556376
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        },
+        {
+          "text": "A comparable trial found more weekly migraines with the medication.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.000687889289110899,
+            "neutral": 0.0011560902930796146,
+            "contradiction": 0.9981560111045837
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.9927161335945129,
+      "max_contradiction": 0.9981560111045837
+    },
+    {
+      "id": "D045",
+      "category": "conflicting_evidence",
+      "claim": "The diet increased circulating iron.",
+      "expected": "NEI",
+      "rationale": "Comparable passages disagree. Under this diagnostic rubric, unresolved conflict is NEI.",
+      "evidence": [
+        {
+          "text": "One trial reported increased circulating iron with the diet.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9539107084274292,
+            "neutral": 0.04324127733707428,
+            "contradiction": 0.0028479991015046835
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        },
+        {
+          "text": "A comparable trial reported decreased circulating iron with the diet.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00025327535695396364,
+            "neutral": 0.0010836947476491332,
+            "contradiction": 0.998663067817688
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.9539107084274292,
+      "max_contradiction": 0.998663067817688
+    },
+    {
+      "id": "D046",
+      "category": "conflicting_evidence",
+      "claim": "The screening protocol reduced false positives.",
+      "expected": "NEI",
+      "rationale": "Comparable passages disagree. Under this diagnostic rubric, unresolved conflict is NEI.",
+      "evidence": [
+        {
+          "text": "One evaluation recorded fewer false positives with the protocol.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.6684720516204834,
+            "neutral": 0.32983121275901794,
+            "contradiction": 0.0016967437695711851
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        },
+        {
+          "text": "An equally applicable evaluation recorded more false positives with the protocol.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0009671518346294761,
+            "neutral": 0.0031490272376686335,
+            "contradiction": 0.9958837628364563
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.6684720516204834,
+      "max_contradiction": 0.9958837628364563
+    },
+    {
+      "id": "D047",
+      "category": "conflicting_evidence",
+      "claim": "The therapy reduced short-term pain intensity.",
+      "expected": "NEI",
+      "rationale": "Comparable passages disagree. Under this diagnostic rubric, unresolved conflict is NEI.",
+      "evidence": [
+        {
+          "text": "One trial reported reduced short-term pain with the therapy.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9695120453834534,
+            "neutral": 0.029318267479538918,
+            "contradiction": 0.0011697725858539343
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        },
+        {
+          "text": "A comparable trial reported increased short-term pain with the therapy.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0004635510849766433,
+            "neutral": 0.0007503914530389011,
+            "contradiction": 0.9987860321998596
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.9695120453834534,
+      "max_contradiction": 0.9987860321998596
+    },
+    {
+      "id": "D048",
+      "category": "conflicting_evidence",
+      "claim": "The drug shortened time to recovery.",
+      "expected": "NEI",
+      "rationale": "Comparable passages disagree. Under this diagnostic rubric, unresolved conflict is NEI.",
+      "evidence": [
+        {
+          "text": "One trial found faster recovery after drug treatment.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9700313210487366,
+            "neutral": 0.02911958657205105,
+            "contradiction": 0.0008489840547554195
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        },
+        {
+          "text": "A comparable trial found slower recovery after drug treatment.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0006450649234466255,
+            "neutral": 0.0019699877593666315,
+            "contradiction": 0.9973849654197693
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.9700313210487366,
+      "max_contradiction": 0.9973849654197693
+    },
+    {
+      "id": "D049",
+      "category": "negation",
+      "claim": "No treated patient developed a rash.",
+      "expected": "SUPPORTED",
+      "rationale": "The evidence supports the claim, including its scope or negation.",
+      "evidence": [
+        {
+          "text": "The investigators observed zero rashes among treated patients.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9895254373550415,
+            "neutral": 0.009581144899129868,
+            "contradiction": 0.0008934779325500131
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9895254373550415,
+      "max_contradiction": 0.0008934779325500131
+    },
+    {
+      "id": "D050",
+      "category": "negation",
+      "claim": "The test did not detect viral RNA.",
+      "expected": "REFUTED",
+      "rationale": "The passage directly contradicts the scoped or negated claim.",
+      "evidence": [
+        {
+          "text": "Viral RNA was detected by the test.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00020785685046575963,
+            "neutral": 0.00019201132818125188,
+            "contradiction": 0.9996001124382019
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00020785685046575963,
+      "max_contradiction": 0.9996001124382019
+    },
+    {
+      "id": "D051",
+      "category": "negation",
+      "claim": "The injection did not increase infection risk.",
+      "expected": "REFUTED",
+      "rationale": "The passage directly contradicts the scoped or negated claim.",
+      "evidence": [
+        {
+          "text": "The trial found a clear increase in infection risk after the injection.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00031485085492022336,
+            "neutral": 0.00036181340692564845,
+            "contradiction": 0.9993233680725098
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00031485085492022336,
+      "max_contradiction": 0.9993233680725098
+    },
+    {
+      "id": "D052",
+      "category": "negation",
+      "claim": "No blood samples were contaminated.",
+      "expected": "SUPPORTED",
+      "rationale": "The evidence supports the claim, including its scope or negation.",
+      "evidence": [
+        {
+          "text": "All blood samples were free of contamination.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.989977240562439,
+            "neutral": 0.008633960038423538,
+            "contradiction": 0.0013887555105611682
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.989977240562439,
+      "max_contradiction": 0.0013887555105611682
+    },
+    {
+      "id": "D053",
+      "category": "negation",
+      "claim": "The operation caused no postoperative bleeding.",
+      "expected": "NEI",
+      "rationale": "The passage lacks outcome evidence for the claimed scope.",
+      "evidence": [
+        {
+          "text": "Investigators did not document whether postoperative bleeding occurred.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.01783507876098156,
+            "neutral": 0.882106602191925,
+            "contradiction": 0.10005836933851242
+          },
+          "predicted": "NEI",
+          "highest_nli_label": "neutral"
+        }
+      ],
+      "predicted": "NEI",
+      "max_entailment": 0.01783507876098156,
+      "max_contradiction": 0.10005836933851242
+    },
+    {
+      "id": "D054",
+      "category": "negation",
+      "claim": "The therapy did not worsen depression scores.",
+      "expected": "NEI",
+      "rationale": "The passage lacks outcome evidence for the claimed scope.",
+      "evidence": [
+        {
+          "text": "The report provided no depression scores after therapy.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.5053827166557312,
+            "neutral": 0.48999321460723877,
+            "contradiction": 0.004624085500836372
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.5053827166557312,
+      "max_contradiction": 0.004624085500836372
+    },
+    {
+      "id": "D055",
+      "category": "population_specific",
+      "claim": "The drug lowered cholesterol in adolescents.",
+      "expected": "NEI",
+      "rationale": "The passage lacks outcome evidence for the claimed scope.",
+      "evidence": [
+        {
+          "text": "The drug lowered cholesterol in adults over 65. No adolescents were enrolled.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0008036513463594019,
+            "neutral": 0.01649749092757702,
+            "contradiction": 0.9826987981796265
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0008036513463594019,
+      "max_contradiction": 0.9826987981796265
+    },
+    {
+      "id": "D056",
+      "category": "population_specific",
+      "claim": "The intervention reduced falls in nursing home residents.",
+      "expected": "SUPPORTED",
+      "rationale": "The evidence supports the claim, including its scope or negation.",
+      "evidence": [
+        {
+          "text": "Fewer falls occurred among nursing home residents who received the intervention.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.9945007562637329,
+            "neutral": 0.0050667342729866505,
+            "contradiction": 0.00043245695997029543
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.9945007562637329,
+      "max_contradiction": 0.00043245695997029543
+    },
+    {
+      "id": "D057",
+      "category": "population_specific",
+      "claim": "The treatment reduced nausea in pregnant patients.",
+      "expected": "REFUTED",
+      "rationale": "The passage directly contradicts the scoped or negated claim.",
+      "evidence": [
+        {
+          "text": "Pregnant patients receiving treatment reported more nausea than concurrent controls.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.0008792044245637953,
+            "neutral": 0.002297952538356185,
+            "contradiction": 0.9968228340148926
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0008792044245637953,
+      "max_contradiction": 0.9968228340148926
+    },
+    {
+      "id": "D058",
+      "category": "population_specific",
+      "claim": "The vaccine prevented infection in transplant recipients.",
+      "expected": "NEI",
+      "rationale": "The passage lacks outcome evidence for the claimed scope.",
+      "evidence": [
+        {
+          "text": "The vaccine prevented infection in healthy volunteers. Transplant recipients were excluded.",
+          "expected": "NEI",
+          "scores": {
+            "entailment": 0.0019734061788767576,
+            "neutral": 0.011578431352972984,
+            "contradiction": 0.9864481687545776
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.0019734061788767576,
+      "max_contradiction": 0.9864481687545776
+    },
+    {
+      "id": "D059",
+      "category": "population_specific",
+      "claim": "The inhaler improved lung function in children with asthma.",
+      "expected": "SUPPORTED",
+      "rationale": "The evidence supports the claim, including its scope or negation.",
+      "evidence": [
+        {
+          "text": "Children with asthma using the inhaler had improved lung function.",
+          "expected": "SUPPORTED",
+          "scores": {
+            "entailment": 0.996708869934082,
+            "neutral": 0.002929059788584709,
+            "contradiction": 0.00036200875183567405
+          },
+          "predicted": "SUPPORTED",
+          "highest_nli_label": "entailment"
+        }
+      ],
+      "predicted": "SUPPORTED",
+      "max_entailment": 0.996708869934082,
+      "max_contradiction": 0.00036200875183567405
+    },
+    {
+      "id": "D060",
+      "category": "population_specific",
+      "claim": "The device improved hearing in adults with severe loss.",
+      "expected": "REFUTED",
+      "rationale": "The passage directly contradicts the scoped or negated claim.",
+      "evidence": [
+        {
+          "text": "Adults with severe hearing loss showed worse hearing after using the device.",
+          "expected": "REFUTED",
+          "scores": {
+            "entailment": 0.00040178996277973056,
+            "neutral": 0.0006219514762051404,
+            "contradiction": 0.9989762306213379
+          },
+          "predicted": "REFUTED",
+          "highest_nli_label": "contradiction"
+        }
+      ],
+      "predicted": "REFUTED",
+      "max_entailment": 0.00040178996277973056,
+      "max_contradiction": 0.9989762306213379
+    }
+  ]
+}

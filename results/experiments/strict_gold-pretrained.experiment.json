@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "name": "Strict subset / Pretrained",
+  "model": "Pretrained",
+  "dataset": "SciFact",
+  "split": "External development pairs",
+  "condition": "strict_gold",
+  "retrieval": "None / supplied evidence",
+  "aggregation": "Pair classification",
+  "source_files": [
+    "external_evaluation/pretrained_predictions.json",
+    "external_evaluation/external_model_comparison.csv"
+  ],
+  "n": 138,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.41304347826086957,
+  "macro_f1": 0.5876623376623377,
+  "macro_labels": [
+    "SUPPORTED",
+    "REFUTED"
+  ],
+  "matrix": [
+    [
+      31,
+      56,
+      5
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      19,
+      26
+    ]
+  ],
+  "predictions": "normalized/strict_gold-pretrained.csv",
+  "epochs": [],
+  "hit_at_5": null,
+  "mrr_at_5": null
+}

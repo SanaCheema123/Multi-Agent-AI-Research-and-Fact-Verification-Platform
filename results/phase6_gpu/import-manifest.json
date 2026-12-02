@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "archive": "phase6_gpu_evaluation_results.zip",
+  "archive_sha256": "6598359e9fe3e9c38d9d23135e36e0c77c3ec72ba7009d5caf2e930a34932228",
+  "files": {
+    "SHA256SUMS": {
+      "bytes": 164,
+      "sha256": "a10506c3d694a562266c8707a08a6ebf3d60850d6911c0579b933fb45f1e838a"
+    },
+    "phase6_gpu_results.json": {
+      "bytes": 586369,
+      "sha256": "1f5b51874dd89896c9ac249822ee28d512d5719f4e5fdb9888f6cbd203d094ce"
+    },
+    "run.log": {
+      "bytes": 900,
+      "sha256": "4f93816817f7d3b16eb1425e975c7b34d6ab8e2cb31541247805495c3bc5d85c"
+    }
+  }
+}

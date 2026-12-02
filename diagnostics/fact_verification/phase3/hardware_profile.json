@@ -1,0 +1,18 @@
+{
+  "scope": "Separate Windows CPU development replay; isolated NLI probe process, no retrieval, UI, or hosted model",
+  "memory_api": "GetProcessMemoryInfo",
+  "settings": {
+    "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "support_threshold": 0.4,
+    "refute_threshold": 0.9
+  },
+  "performance": {
+    "additional_nli_calls": 66,
+    "additional_calls_per_claim": 1.1,
+    "cold_first_probe_seconds": 7.515265200054273,
+    "warm_mean_probe_seconds": 0.21519693843662166,
+    "total_probe_seconds": 21.50306619843468,
+    "rss_bytes": 1341657088,
+    "peak_working_set_bytes": 1341657088
+  }
+}

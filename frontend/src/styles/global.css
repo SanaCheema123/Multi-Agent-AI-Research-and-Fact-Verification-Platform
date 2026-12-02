@@ -1,0 +1,77 @@
+:root {
+  font-family: 'DM Sans', Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #f1f5f9;
+  background: #0b1120;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --bg: #0b1120;
+  --nav: #111827;
+  --card: #172235;
+  --surface: #1e293b;
+  --surface-raised: #202e43;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --faint: #718198;
+  --border: #334155;
+  --accent: #14b8a6;
+  --accent-bright: #2dd4bf;
+  --green: #22c55e;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --blue: #60a5fa;
+  --violet: #a78bfa;
+  --shadow: 0 12px 34px rgba(0, 0, 0, .16);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { min-width: 320px; margin: 0; background: var(--bg); color: var(--text); }
+button, input, textarea, select { font: inherit; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 2px; }
+button:disabled { cursor: wait !important; opacity: .75; }
+::selection { color: #071716; background: #5eead4; }
+
+.app-shell { min-height: 100vh; background: radial-gradient(ellipse at 52% -22%, rgba(20, 184, 166, .06), transparent 44%), var(--bg); }
+.main-content { padding: 27px 34px 0; }
+.content-wrap { max-width: 1500px; margin: 0 auto; }
+.app-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 2px 25px; margin-top: 28px; color: var(--faint); font-size: 11px; border-top: 1px solid rgba(51, 65, 85, .55); }
+.app-footer > span { display: inline-flex; align-items: center; gap: 7px; }
+.app-footer i { color: #4c5c71; font-style: normal; }
+.footer-brand-mark { display: inline-grid; place-items: center; color: var(--accent); }
+.footer-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--amber); }
+.density-compact .main-content { padding-top: 18px; }
+.density-compact .panel { padding: 18px; }
+.page-transition { animation: page-in .18s ease-out; }
+
+.app-shell[data-theme="light"] {
+  --bg: #f3f6fa; --nav: #fff; --card: #fff; --surface: #f3f6fa; --surface-raised: #e8eef4;
+  --text: #172235; --muted: #57677d; --faint: #77869a; --border: #d6dee8; --shadow: 0 10px 30px rgba(24, 39, 59, .08);
+  background: var(--bg); color: var(--text);
+}
+.app-shell[data-theme="light"] .app-header { background: rgba(255, 255, 255, .97); box-shadow: 0 2px 12px rgba(17, 24, 39, .06); }
+.app-shell[data-theme="light"] .nav-item { color: #5d6d82; }
+.app-shell[data-theme="light"] .nav-item:hover { color: #172235; }
+.app-shell[data-theme="light"] .profile-copy b, .app-shell[data-theme="light"] .brand-copy strong { color: #172235; }
+.app-shell[data-theme="light"] .brand-copy small { color: #64748b; }
+.app-shell[data-theme="light"] .global-search, .app-shell[data-theme="light"] .toolbar-search,
+.app-shell[data-theme="light"] select, .app-shell[data-theme="light"] textarea,
+.app-shell[data-theme="light"] .toolbar-select, .app-shell[data-theme="light"] .segmented-control { background: #f7f9fc; }
+.app-shell[data-theme="light"] .global-search input, .app-shell[data-theme="light"] .toolbar-search input,
+.app-shell[data-theme="light"] .toolbar-select select, .app-shell[data-theme="light"] .segmented-control button { color: #334155; }
+.app-shell[data-theme="light"] .question-input { color: #172235; border-color: #cbd5e1; }
+.app-shell[data-theme="light"] .project-row, .app-shell[data-theme="light"] .claim-row,
+.app-shell[data-theme="light"] .conflict-card, .app-shell[data-theme="light"] .data-table td { border-color: #e0e6ee; }
+.app-shell[data-theme="light"] .facet-cell, .app-shell[data-theme="light"] .claim-rationale,
+.app-shell[data-theme="light"] .comparison-side, .app-shell[data-theme="light"] .setting-row .segmented-control { background: #f3f6fa; }
+.app-shell[data-theme="light"] .evidence-card-body { background: #f8fafc; }
+.app-shell[data-theme="light"] .modal, .app-shell[data-theme="light"] .popover { background: #fff; }
+
+@media (max-width: 900px) {
+  .main-content { padding: 22px 22px 0; }
+  .app-footer { flex-wrap: wrap; }
+}
+@media (max-width: 600px) {
+  .main-content { padding: 18px 15px 0; }
+  .app-footer { align-items: flex-start; flex-direction: column; gap: 8px; }
+}

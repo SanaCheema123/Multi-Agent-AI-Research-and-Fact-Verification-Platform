@@ -1,0 +1,9 @@
+Model,Subset,Samples,Accuracy (%),Macro-F1 (%),Neutral predictions
+Pretrained,All gold pairs,338,46.45,63.31,165
+Pretrained,Non-shared documents,139,41.73,59.18,75
+Pretrained,Non-flagged claims,243,43.62,60.88,124
+Pretrained,Strict subset,138,41.3,58.77,75
+Fine-tuned,All gold pairs,338,91.42,91.35,3
+Fine-tuned,Non-shared documents,139,92.81,92.87,2
+Fine-tuned,Non-flagged claims,243,91.77,91.66,3
+Fine-tuned,Strict subset,138,92.75,92.77,2

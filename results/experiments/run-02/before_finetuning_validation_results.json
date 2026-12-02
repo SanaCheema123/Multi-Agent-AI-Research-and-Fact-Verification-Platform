@@ -1,0 +1,18 @@
+{
+    "test_accuracy": 0.5461538461538461,
+    "test_contradiction_f1": 0.7142857142857143,
+    "test_contradiction_precision": 0.8,
+    "test_contradiction_recall": 0.6451612903225806,
+    "test_entailment_f1": 0.46994535519125685,
+    "test_entailment_precision": 0.9347826086956522,
+    "test_entailment_recall": 0.31386861313868614,
+    "test_loss": 1.7595454454421997,
+    "test_macro_f1": 0.5695585046404719,
+    "test_model_preparation_time": 0.0039,
+    "test_neutral_f1": 0.5244444444444445,
+    "test_neutral_precision": 0.3597560975609756,
+    "test_neutral_recall": 0.9672131147540983,
+    "test_runtime": 4.9524,
+    "test_samples_per_second": 52.499,
+    "test_steps_per_second": 26.25
+}

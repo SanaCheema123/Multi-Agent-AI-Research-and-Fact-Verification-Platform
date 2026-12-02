@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "name": "Internal validation / Pretrained",
+  "model": "Pretrained",
+  "dataset": "SciFact",
+  "split": "Internal validation pairs",
+  "condition": "internal_validation",
+  "retrieval": "None / supplied evidence",
+  "aggregation": "Pair classification",
+  "source_files": [
+    "run-02/before_finetuning_validation_results.json",
+    "run-02/before_finetuning_confusion_matrix.json",
+    "run-02/run_manifest.json",
+    "run-02/best_validation_details.json"
+  ],
+  "n": 260,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.5461538461538461,
+  "macro_f1": 0.5695585046404719,
+  "macro_labels": null,
+  "matrix": [
+    [
+      43,
+      85,
+      9
+    ],
+    [
+      1,
+      59,
+      1
+    ],
+    [
+      2,
+      20,
+      40
+    ]
+  ],
+  "predictions": null,
+  "epochs": [],
+  "hit_at_5": null,
+  "mrr_at_5": null
+}

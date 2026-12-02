@@ -1,0 +1,4542 @@
+{
+  "status": "awaiting_human_review",
+  "provenance": "120 newly generated synthetic candidates, organized in 40 related scenario groups (every three consecutive cases). Labels, scope, and comparability are provisional. Keep each scenario group together in any split.",
+  "cases": [
+    {
+      "id": "V001",
+      "category": "qualified_support",
+      "claim": "In industrial brine, the reported day-14 point estimate for chloride rejection under ceramic membranes was 72, compared with 55 under a polymer membrane.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "industrial brine",
+        "intervention": "ceramic membranes",
+        "comparator": "a polymer membrane",
+        "outcome": "chloride rejection",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "chloride rejection"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V001-1",
+          "text": "The day-14 estimate for industrial brine was 72 with ceramic membranes versus 55 with a polymer membrane; the uncertainty interval was wide for chloride rejection.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "industrial brine",
+            "intervention": "ceramic membranes",
+            "comparator": "a polymer membrane",
+            "outcome": "chloride rejection",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V002",
+      "category": "qualified_refutation",
+      "claim": "In industrial brine, day-14 chloride rejection under ceramic membranes was reported as 79, compared with 55 under a polymer membrane.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "industrial brine",
+        "intervention": "ceramic membranes",
+        "comparator": "a polymer membrane",
+        "outcome": "chloride rejection",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "chloride rejection"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V002-1",
+          "text": "At day 14, industrial brine receiving ceramic membranes recorded chloride rejection of 72; the a polymer membrane comparison recorded 55 on the same scale. The estimate is imprecise, but 79 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "industrial brine",
+            "intervention": "ceramic membranes",
+            "comparator": "a polymer membrane",
+            "outcome": "chloride rejection",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V003",
+      "category": "missing_outcome",
+      "claim": "Relative to a polymer membrane, ceramic membranes produced a confirmed change in pore diameter by day 14 in industrial brine.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed outcome differs. The claimed outcome is absent.",
+      "claim_scope": {
+        "population": "industrial brine",
+        "intervention": "ceramic membranes",
+        "comparator": "a polymer membrane",
+        "outcome": "pore diameter",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "pore diameter"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V003-1",
+          "text": "At day 14, industrial brine receiving ceramic membranes recorded chloride rejection of 72; the a polymer membrane comparison recorded 55 on the same scale. No measurements for pore diameter were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "industrial brine",
+            "intervention": "ceramic membranes",
+            "comparator": "a polymer membrane",
+            "outcome": "chloride rejection",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V004",
+      "category": "negated_support",
+      "claim": "In greenhouse basil, day-14 leaf dry mass under algal digestate did not equal the value 10 under the comparison with standard fertilizer.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "greenhouse basil",
+        "intervention": "algal digestate",
+        "comparator": "standard fertilizer",
+        "outcome": "leaf dry mass",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "leaf dry mass"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V004-1",
+          "text": "At day 14, greenhouse basil receiving algal digestate recorded leaf dry mass of 18; the standard fertilizer comparison recorded 12 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "greenhouse basil",
+            "intervention": "algal digestate",
+            "comparator": "standard fertilizer",
+            "outcome": "leaf dry mass",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V005",
+      "category": "negated_refutation",
+      "claim": "In greenhouse basil, algal digestate did not produce a day-14 leaf dry mass value of 18 relative to the standard fertilizer arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "greenhouse basil",
+        "intervention": "algal digestate",
+        "comparator": "standard fertilizer",
+        "outcome": "leaf dry mass",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "leaf dry mass"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V005-1",
+          "text": "At day 14, greenhouse basil receiving algal digestate recorded leaf dry mass of 18; the standard fertilizer comparison recorded 12 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "greenhouse basil",
+            "intervention": "algal digestate",
+            "comparator": "standard fertilizer",
+            "outcome": "leaf dry mass",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V006",
+      "category": "population_mismatch",
+      "claim": "Relative to standard fertilizer, algal digestate produced a confirmed change in root respiration by day 14 in greenhouse basil.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed sample does not match the target population.",
+      "claim_scope": {
+        "population": "greenhouse basil",
+        "intervention": "algal digestate",
+        "comparator": "standard fertilizer",
+        "outcome": "root respiration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "root respiration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V006-1",
+          "text": "An analysis of laboratory proxy specimens found a change in root respiration at day 14 under algal digestate relative to standard fertilizer; greenhouse basil were outside its sample.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "laboratory proxy specimens",
+            "intervention": "algal digestate",
+            "comparator": "standard fertilizer",
+            "outcome": "root respiration",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "root respiration"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V007",
+      "category": "direct_support",
+      "claim": "At day 14, recording booths using acoustic curtains had echo duration of 0.4, compared with 0.7 under bare walls.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "recording booths",
+        "intervention": "acoustic curtains",
+        "comparator": "bare walls",
+        "outcome": "echo duration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "echo duration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V007-1",
+          "text": "At day 14, recording booths receiving acoustic curtains recorded echo duration of 0.4; the bare walls comparison recorded 0.7 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "recording booths",
+            "intervention": "acoustic curtains",
+            "comparator": "bare walls",
+            "outcome": "echo duration",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V008",
+      "category": "direct_refutation",
+      "claim": "In recording booths, day-14 echo duration under acoustic curtains was reported as 0.9, compared with 0.7 under bare walls.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "recording booths",
+        "intervention": "acoustic curtains",
+        "comparator": "bare walls",
+        "outcome": "echo duration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "echo duration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V008-1",
+          "text": "At day 14, recording booths receiving acoustic curtains recorded echo duration of 0.4; the bare walls comparison recorded 0.7 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "recording booths",
+            "intervention": "acoustic curtains",
+            "comparator": "bare walls",
+            "outcome": "echo duration",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V009",
+      "category": "timeframe_mismatch",
+      "claim": "Relative to bare walls, acoustic curtains produced a confirmed change in speech intelligibility by day 14 in recording booths.",
+      "proposed_verdict": "NEI",
+      "rationale": "The early observation does not establish the day-14 outcome.",
+      "claim_scope": {
+        "population": "recording booths",
+        "intervention": "acoustic curtains",
+        "comparator": "bare walls",
+        "outcome": "speech intelligibility",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "speech intelligibility"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V009-1",
+          "text": "At day 2 in recording booths, speech intelligibility changed under acoustic curtains relative to bare walls. Testing ended at day 2.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "recording booths",
+            "intervention": "acoustic curtains",
+            "comparator": "bare walls",
+            "outcome": "speech intelligibility",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "speech intelligibility"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V010",
+      "category": "direct_support",
+      "claim": "At day 14, marine steel coupons using cerium coating had pitting depth of 30, compared with 45 under untreated steel.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "marine steel coupons",
+        "intervention": "cerium coating",
+        "comparator": "untreated steel",
+        "outcome": "pitting depth",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "pitting depth"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V010-1",
+          "text": "At day 14, marine steel coupons receiving cerium coating recorded pitting depth of 30; the untreated steel comparison recorded 45 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "marine steel coupons",
+            "intervention": "cerium coating",
+            "comparator": "untreated steel",
+            "outcome": "pitting depth",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V011",
+      "category": "direct_refutation",
+      "claim": "In marine steel coupons, day-14 pitting depth under cerium coating was reported as 60, compared with 45 under untreated steel.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "marine steel coupons",
+        "intervention": "cerium coating",
+        "comparator": "untreated steel",
+        "outcome": "pitting depth",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "pitting depth"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V011-1",
+          "text": "At day 14, marine steel coupons receiving cerium coating recorded pitting depth of 30; the untreated steel comparison recorded 45 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "marine steel coupons",
+            "intervention": "cerium coating",
+            "comparator": "untreated steel",
+            "outcome": "pitting depth",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V012",
+      "category": "intervention_mismatch",
+      "claim": "Relative to untreated steel, cerium coating produced a confirmed change in coating adhesion by day 14 in marine steel coupons.",
+      "proposed_verdict": "NEI",
+      "rationale": "The evidence concerns another intervention.",
+      "claim_scope": {
+        "population": "marine steel coupons",
+        "intervention": "cerium coating",
+        "comparator": "untreated steel",
+        "outcome": "coating adhesion",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "coating adhesion"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V012-1",
+          "text": "At day 14 in marine steel coupons, thermal conditioning changed coating adhesion versus untreated steel. cerium coating was not applied.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "marine steel coupons",
+            "intervention": "thermal conditioning",
+            "comparator": "untreated steel",
+            "outcome": "coating adhesion",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "coating adhesion"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V013",
+      "category": "qualified_support",
+      "claim": "In indoor lettuce, the reported day-14 point estimate for marketable yield under pulsed lighting was 42, compared with 32 under steady lighting.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "indoor lettuce",
+        "intervention": "pulsed lighting",
+        "comparator": "steady lighting",
+        "outcome": "marketable yield",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "marketable yield"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V013-1",
+          "text": "The day-14 estimate for indoor lettuce was 42 with pulsed lighting versus 32 with steady lighting; the uncertainty interval was wide for marketable yield.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "indoor lettuce",
+            "intervention": "pulsed lighting",
+            "comparator": "steady lighting",
+            "outcome": "marketable yield",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V014",
+      "category": "qualified_refutation",
+      "claim": "In indoor lettuce, day-14 marketable yield under pulsed lighting was reported as 27, compared with 32 under steady lighting.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "indoor lettuce",
+        "intervention": "pulsed lighting",
+        "comparator": "steady lighting",
+        "outcome": "marketable yield",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "marketable yield"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V014-1",
+          "text": "At day 14, indoor lettuce receiving pulsed lighting recorded marketable yield of 42; the steady lighting comparison recorded 32 on the same scale. The estimate is imprecise, but 27 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "indoor lettuce",
+            "intervention": "pulsed lighting",
+            "comparator": "steady lighting",
+            "outcome": "marketable yield",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V015",
+      "category": "comparator_mismatch",
+      "claim": "Relative to steady lighting, pulsed lighting produced a confirmed change in leaf nitrate by day 14 in indoor lettuce.",
+      "proposed_verdict": "NEI",
+      "rationale": "Effect against a different comparator does not answer the stated comparison.",
+      "claim_scope": {
+        "population": "indoor lettuce",
+        "intervention": "pulsed lighting",
+        "comparator": "steady lighting",
+        "outcome": "leaf nitrate",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "leaf nitrate"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V015-1",
+          "text": "At day 14 in indoor lettuce, leaf nitrate differed between pulsed lighting and a historical untreated group. There was no steady lighting arm.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "indoor lettuce",
+            "intervention": "pulsed lighting",
+            "comparator": "historical untreated group",
+            "outcome": "leaf nitrate",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "leaf nitrate"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V016",
+      "category": "negated_support",
+      "claim": "In small wind turbines, day-14 cut-in speed under turbine vane redesign did not equal the value 6 under the comparison with standard vanes.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "small wind turbines",
+        "intervention": "turbine vane redesign",
+        "comparator": "standard vanes",
+        "outcome": "cut-in speed",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "cut-in speed"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V016-1",
+          "text": "At day 14, small wind turbines receiving turbine vane redesign recorded cut-in speed of 3; the standard vanes comparison recorded 5 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "small wind turbines",
+            "intervention": "turbine vane redesign",
+            "comparator": "standard vanes",
+            "outcome": "cut-in speed",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V017",
+      "category": "negated_refutation",
+      "claim": "In small wind turbines, turbine vane redesign did not produce a day-14 cut-in speed value of 3 relative to the standard vanes arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "small wind turbines",
+        "intervention": "turbine vane redesign",
+        "comparator": "standard vanes",
+        "outcome": "cut-in speed",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "cut-in speed"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V017-1",
+          "text": "At day 14, small wind turbines receiving turbine vane redesign recorded cut-in speed of 3; the standard vanes comparison recorded 5 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "small wind turbines",
+            "intervention": "turbine vane redesign",
+            "comparator": "standard vanes",
+            "outcome": "cut-in speed",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V018",
+      "category": "uncertainty",
+      "claim": "Relative to standard vanes, turbine vane redesign produced a confirmed change in blade fatigue by day 14 in small wind turbines.",
+      "proposed_verdict": "NEI",
+      "rationale": "The passage explicitly leaves the effect unresolved.",
+      "claim_scope": {
+        "population": "small wind turbines",
+        "intervention": "turbine vane redesign",
+        "comparator": "standard vanes",
+        "outcome": "blade fatigue",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "blade fatigue"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V018-1",
+          "text": "For small wind turbines, day-14 blade fatigue estimates for turbine vane redesign versus standard vanes were too imprecise to establish a change.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "small wind turbines",
+            "intervention": "turbine vane redesign",
+            "comparator": "standard vanes",
+            "outcome": "blade fatigue",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "blade fatigue"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V019",
+      "category": "direct_support",
+      "claim": "At day 14, printed circuits using graphene ink had sheet resistance of 12, compared with 20 under silver ink.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "printed circuits",
+        "intervention": "graphene ink",
+        "comparator": "silver ink",
+        "outcome": "sheet resistance",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sheet resistance"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V019-1",
+          "text": "At day 14, printed circuits receiving graphene ink recorded sheet resistance of 12; the silver ink comparison recorded 20 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "printed circuits",
+            "intervention": "graphene ink",
+            "comparator": "silver ink",
+            "outcome": "sheet resistance",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V020",
+      "category": "direct_refutation",
+      "claim": "In printed circuits, day-14 sheet resistance under graphene ink was reported as 24, compared with 20 under silver ink.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "printed circuits",
+        "intervention": "graphene ink",
+        "comparator": "silver ink",
+        "outcome": "sheet resistance",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sheet resistance"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V020-1",
+          "text": "At day 14, printed circuits receiving graphene ink recorded sheet resistance of 12; the silver ink comparison recorded 20 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "printed circuits",
+            "intervention": "graphene ink",
+            "comparator": "silver ink",
+            "outcome": "sheet resistance",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V021",
+      "category": "compound",
+      "claim": "In printed circuits, graphene ink decreased sheet resistance and altered substrate deformation compared with silver ink at day 14.",
+      "proposed_verdict": "NEI",
+      "rationale": "The primary endpoint is covered, while the second required conjunct is unestablished.",
+      "claim_scope": {
+        "population": "printed circuits",
+        "intervention": "graphene ink",
+        "comparator": "silver ink",
+        "outcome": "sheet resistance",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sheet resistance",
+          "substrate deformation"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V021-1",
+          "text": "At day 14, printed circuits receiving graphene ink recorded sheet resistance of 12; the silver ink comparison recorded 20 on the same scale.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "printed circuits",
+            "intervention": "graphene ink",
+            "comparator": "silver ink",
+            "outcome": "sheet resistance",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V021-2",
+          "text": "Technicians recorded substrate deformation before exposure in printed circuits; no day-14 values were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "printed circuits",
+            "outcome": "substrate deformation",
+            "timeframe": "before exposure"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V021-1",
+            "V021-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V022",
+      "category": "direct_support",
+      "claim": "At day 14, stormwater basins using wood-chip filter had sediment removal of 82, compared with 65 under gravel filtration.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "stormwater basins",
+        "intervention": "wood-chip filter",
+        "comparator": "gravel filtration",
+        "outcome": "sediment removal",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sediment removal"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V022-1",
+          "text": "At day 14, stormwater basins receiving wood-chip filter recorded sediment removal of 82; the gravel filtration comparison recorded 65 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "stormwater basins",
+            "intervention": "wood-chip filter",
+            "comparator": "gravel filtration",
+            "outcome": "sediment removal",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V023",
+      "category": "direct_refutation",
+      "claim": "In stormwater basins, day-14 sediment removal under wood-chip filter was reported as 61, compared with 65 under gravel filtration.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "stormwater basins",
+        "intervention": "wood-chip filter",
+        "comparator": "gravel filtration",
+        "outcome": "sediment removal",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sediment removal"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V023-1",
+          "text": "At day 14, stormwater basins receiving wood-chip filter recorded sediment removal of 82; the gravel filtration comparison recorded 65 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "stormwater basins",
+            "intervention": "wood-chip filter",
+            "comparator": "gravel filtration",
+            "outcome": "sediment removal",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V024",
+      "category": "comparable_conflict",
+      "claim": "Under the matched day-14 protocol, wood-chip filter consistently increased sediment removal in stormwater basins relative to gravel filtration.",
+      "proposed_verdict": "NEI",
+      "rationale": "Matched replicate directions disagree. Operational case rule treats unresolved opposing evidence as NEI.",
+      "claim_scope": {
+        "population": "stormwater basins",
+        "intervention": "wood-chip filter",
+        "comparator": "gravel filtration",
+        "outcome": "sediment removal",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sediment removal"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V024-1",
+          "text": "Matched protocol, first replicate: At day 14, stormwater basins receiving wood-chip filter recorded sediment removal of 82; the gravel filtration comparison recorded 65 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "stormwater basins",
+            "intervention": "wood-chip filter",
+            "comparator": "gravel filtration",
+            "outcome": "sediment removal",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V024-2",
+          "text": "Matched protocol, second replicate: At day 14, stormwater basins receiving wood-chip filter recorded sediment removal of 61; the gravel filtration comparison recorded 65 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "stormwater basins",
+            "intervention": "wood-chip filter",
+            "comparator": "gravel filtration",
+            "outcome": "sediment removal",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V024-1",
+            "V024-2"
+          ],
+          "proposed_relation": "comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V025",
+      "category": "qualified_support",
+      "claim": "In unoccupied test rooms, the reported day-14 point estimate for peak temperature under phase change panels was 24, compared with 29 under bare ceilings.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "unoccupied test rooms",
+        "intervention": "phase change panels",
+        "comparator": "bare ceilings",
+        "outcome": "peak temperature",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "peak temperature"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V025-1",
+          "text": "The day-14 estimate for unoccupied test rooms was 24 with phase change panels versus 29 with bare ceilings; the uncertainty interval was wide for peak temperature.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "unoccupied test rooms",
+            "intervention": "phase change panels",
+            "comparator": "bare ceilings",
+            "outcome": "peak temperature",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V026",
+      "category": "qualified_refutation",
+      "claim": "In unoccupied test rooms, day-14 peak temperature under phase change panels was reported as 31, compared with 29 under bare ceilings.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "unoccupied test rooms",
+        "intervention": "phase change panels",
+        "comparator": "bare ceilings",
+        "outcome": "peak temperature",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "peak temperature"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V026-1",
+          "text": "At day 14, unoccupied test rooms receiving phase change panels recorded peak temperature of 24; the bare ceilings comparison recorded 29 on the same scale. The estimate is imprecise, but 31 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "unoccupied test rooms",
+            "intervention": "phase change panels",
+            "comparator": "bare ceilings",
+            "outcome": "peak temperature",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V027",
+      "category": "non_comparable_opposition",
+      "claim": "Relative to bare ceilings, phase change panels produced a confirmed change in nighttime heat loss by day 14 in unoccupied test rooms.",
+      "proposed_verdict": "NEI",
+      "rationale": "The opposing trends describe different times and neither measures day 14.",
+      "claim_scope": {
+        "population": "unoccupied test rooms",
+        "intervention": "phase change panels",
+        "comparator": "bare ceilings",
+        "outcome": "nighttime heat loss",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "nighttime heat loss"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V027-1",
+          "text": "At day 2 in unoccupied test rooms, nighttime heat loss increased under phase change panels versus bare ceilings.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "unoccupied test rooms",
+            "intervention": "phase change panels",
+            "comparator": "bare ceilings",
+            "outcome": "nighttime heat loss",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "nighttime heat loss"
+            ]
+          }
+        },
+        {
+          "id": "V027-2",
+          "text": "At day 30 in unoccupied test rooms, nighttime heat loss decreased under phase change panels versus bare ceilings.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "unoccupied test rooms",
+            "intervention": "phase change panels",
+            "comparator": "bare ceilings",
+            "outcome": "nighttime heat loss",
+            "timeframe": "day 30",
+            "polarity": "positive",
+            "required_components": [
+              "nighttime heat loss"
+            ]
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V027-1",
+            "V027-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V028",
+      "category": "negated_support",
+      "claim": "In recycled plastic sheets, day-14 bond strength under nitrogen plasma did not equal the value 4 under the comparison with untreated plastic.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "recycled plastic sheets",
+        "intervention": "nitrogen plasma",
+        "comparator": "untreated plastic",
+        "outcome": "bond strength",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "bond strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V028-1",
+          "text": "At day 14, recycled plastic sheets receiving nitrogen plasma recorded bond strength of 9; the untreated plastic comparison recorded 5 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "recycled plastic sheets",
+            "intervention": "nitrogen plasma",
+            "comparator": "untreated plastic",
+            "outcome": "bond strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V029",
+      "category": "negated_refutation",
+      "claim": "In recycled plastic sheets, nitrogen plasma did not produce a day-14 bond strength value of 9 relative to the untreated plastic arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "recycled plastic sheets",
+        "intervention": "nitrogen plasma",
+        "comparator": "untreated plastic",
+        "outcome": "bond strength",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "bond strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V029-1",
+          "text": "At day 14, recycled plastic sheets receiving nitrogen plasma recorded bond strength of 9; the untreated plastic comparison recorded 5 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "recycled plastic sheets",
+            "intervention": "nitrogen plasma",
+            "comparator": "untreated plastic",
+            "outcome": "bond strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V030",
+      "category": "irrelevant",
+      "claim": "Relative to untreated plastic, nitrogen plasma produced a confirmed change in water permeability by day 14 in recycled plastic sheets.",
+      "proposed_verdict": "NEI",
+      "rationale": "The other study does not address any material part of the claim.",
+      "claim_scope": {
+        "population": "recycled plastic sheets",
+        "intervention": "nitrogen plasma",
+        "comparator": "untreated plastic",
+        "outcome": "water permeability",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "water permeability"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V030-1",
+          "text": "A separate field report counted 22 nesting birds along a river transect.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "nesting birds",
+            "outcome": "bird count"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V031",
+      "category": "direct_support",
+      "claim": "At day 14, construction plots using silt fences had sediment export of 17, compared with 25 under open plots.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "construction plots",
+        "intervention": "silt fences",
+        "comparator": "open plots",
+        "outcome": "sediment export",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sediment export"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V031-1",
+          "text": "At day 14, construction plots receiving silt fences recorded sediment export of 17; the open plots comparison recorded 25 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "construction plots",
+            "intervention": "silt fences",
+            "comparator": "open plots",
+            "outcome": "sediment export",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V032",
+      "category": "direct_refutation",
+      "claim": "In construction plots, day-14 sediment export under silt fences was reported as 33, compared with 25 under open plots.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "construction plots",
+        "intervention": "silt fences",
+        "comparator": "open plots",
+        "outcome": "sediment export",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sediment export"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V032-1",
+          "text": "At day 14, construction plots receiving silt fences recorded sediment export of 17; the open plots comparison recorded 25 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "construction plots",
+            "intervention": "silt fences",
+            "comparator": "open plots",
+            "outcome": "sediment export",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V033",
+      "category": "missing_outcome",
+      "claim": "Relative to open plots, silt fences produced a confirmed change in runoff acidity by day 14 in construction plots.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed outcome differs. The claimed outcome is absent.",
+      "claim_scope": {
+        "population": "construction plots",
+        "intervention": "silt fences",
+        "comparator": "open plots",
+        "outcome": "runoff acidity",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "runoff acidity"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V033-1",
+          "text": "At day 14, construction plots receiving silt fences recorded sediment export of 17; the open plots comparison recorded 25 on the same scale. No measurements for runoff acidity were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "construction plots",
+            "intervention": "silt fences",
+            "comparator": "open plots",
+            "outcome": "sediment export",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V034",
+      "category": "direct_support",
+      "claim": "At day 14, fermentation tanks using rotating mixers had oxygen transfer of 36, compared with 27 under fixed mixers.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "fermentation tanks",
+        "intervention": "rotating mixers",
+        "comparator": "fixed mixers",
+        "outcome": "oxygen transfer",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "oxygen transfer"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V034-1",
+          "text": "At day 14, fermentation tanks receiving rotating mixers recorded oxygen transfer of 36; the fixed mixers comparison recorded 27 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "fermentation tanks",
+            "intervention": "rotating mixers",
+            "comparator": "fixed mixers",
+            "outcome": "oxygen transfer",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V035",
+      "category": "direct_refutation",
+      "claim": "In fermentation tanks, day-14 oxygen transfer under rotating mixers was reported as 21, compared with 27 under fixed mixers.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "fermentation tanks",
+        "intervention": "rotating mixers",
+        "comparator": "fixed mixers",
+        "outcome": "oxygen transfer",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "oxygen transfer"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V035-1",
+          "text": "At day 14, fermentation tanks receiving rotating mixers recorded oxygen transfer of 36; the fixed mixers comparison recorded 27 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "fermentation tanks",
+            "intervention": "rotating mixers",
+            "comparator": "fixed mixers",
+            "outcome": "oxygen transfer",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V036",
+      "category": "population_mismatch",
+      "claim": "Relative to fixed mixers, rotating mixers produced a confirmed change in product purity by day 14 in fermentation tanks.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed sample does not match the target population.",
+      "claim_scope": {
+        "population": "fermentation tanks",
+        "intervention": "rotating mixers",
+        "comparator": "fixed mixers",
+        "outcome": "product purity",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "product purity"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V036-1",
+          "text": "An analysis of laboratory proxy specimens found a change in product purity at day 14 under rotating mixers relative to fixed mixers; fermentation tanks were outside its sample.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "laboratory proxy specimens",
+            "intervention": "rotating mixers",
+            "comparator": "fixed mixers",
+            "outcome": "product purity",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "product purity"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V037",
+      "category": "qualified_support",
+      "claim": "In desert greenhouses, the reported day-14 point estimate for midday irradiance under solar reflector film was 580, compared with 670 under clear glazing.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "desert greenhouses",
+        "intervention": "solar reflector film",
+        "comparator": "clear glazing",
+        "outcome": "midday irradiance",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "midday irradiance"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V037-1",
+          "text": "The day-14 estimate for desert greenhouses was 580 with solar reflector film versus 670 with clear glazing; the uncertainty interval was wide for midday irradiance.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "desert greenhouses",
+            "intervention": "solar reflector film",
+            "comparator": "clear glazing",
+            "outcome": "midday irradiance",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V038",
+      "category": "qualified_refutation",
+      "claim": "In desert greenhouses, day-14 midday irradiance under solar reflector film was reported as 710, compared with 670 under clear glazing.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "desert greenhouses",
+        "intervention": "solar reflector film",
+        "comparator": "clear glazing",
+        "outcome": "midday irradiance",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "midday irradiance"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V038-1",
+          "text": "At day 14, desert greenhouses receiving solar reflector film recorded midday irradiance of 580; the clear glazing comparison recorded 670 on the same scale. The estimate is imprecise, but 710 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "desert greenhouses",
+            "intervention": "solar reflector film",
+            "comparator": "clear glazing",
+            "outcome": "midday irradiance",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V039",
+      "category": "timeframe_mismatch",
+      "claim": "Relative to clear glazing, solar reflector film produced a confirmed change in nighttime humidity by day 14 in desert greenhouses.",
+      "proposed_verdict": "NEI",
+      "rationale": "The early observation does not establish the day-14 outcome.",
+      "claim_scope": {
+        "population": "desert greenhouses",
+        "intervention": "solar reflector film",
+        "comparator": "clear glazing",
+        "outcome": "nighttime humidity",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "nighttime humidity"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V039-1",
+          "text": "At day 2 in desert greenhouses, nighttime humidity changed under solar reflector film relative to clear glazing. Testing ended at day 2.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "desert greenhouses",
+            "intervention": "solar reflector film",
+            "comparator": "clear glazing",
+            "outcome": "nighttime humidity",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "nighttime humidity"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V040",
+      "category": "negated_support",
+      "claim": "In concrete beams, day-14 flexural strength under fiber mesh reinforcement did not equal the value 4 under the comparison with unreinforced beams.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "concrete beams",
+        "intervention": "fiber mesh reinforcement",
+        "comparator": "unreinforced beams",
+        "outcome": "flexural strength",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "flexural strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V040-1",
+          "text": "At day 14, concrete beams receiving fiber mesh reinforcement recorded flexural strength of 8; the unreinforced beams comparison recorded 5 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "concrete beams",
+            "intervention": "fiber mesh reinforcement",
+            "comparator": "unreinforced beams",
+            "outcome": "flexural strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V041",
+      "category": "negated_refutation",
+      "claim": "In concrete beams, fiber mesh reinforcement did not produce a day-14 flexural strength value of 8 relative to the unreinforced beams arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "concrete beams",
+        "intervention": "fiber mesh reinforcement",
+        "comparator": "unreinforced beams",
+        "outcome": "flexural strength",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "flexural strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V041-1",
+          "text": "At day 14, concrete beams receiving fiber mesh reinforcement recorded flexural strength of 8; the unreinforced beams comparison recorded 5 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "concrete beams",
+            "intervention": "fiber mesh reinforcement",
+            "comparator": "unreinforced beams",
+            "outcome": "flexural strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V042",
+      "category": "intervention_mismatch",
+      "claim": "Relative to unreinforced beams, fiber mesh reinforcement produced a confirmed change in chloride penetration by day 14 in concrete beams.",
+      "proposed_verdict": "NEI",
+      "rationale": "The evidence concerns another intervention.",
+      "claim_scope": {
+        "population": "concrete beams",
+        "intervention": "fiber mesh reinforcement",
+        "comparator": "unreinforced beams",
+        "outcome": "chloride penetration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "chloride penetration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V042-1",
+          "text": "At day 14 in concrete beams, thermal conditioning changed chloride penetration versus unreinforced beams. fiber mesh reinforcement was not applied.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "concrete beams",
+            "intervention": "thermal conditioning",
+            "comparator": "unreinforced beams",
+            "outcome": "chloride penetration",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "chloride penetration"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V043",
+      "category": "direct_support",
+      "claim": "At day 14, crushed electronic waste using magnetic sorting had copper recovery of 76, compared with 60 under manual sorting.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "crushed electronic waste",
+        "intervention": "magnetic sorting",
+        "comparator": "manual sorting",
+        "outcome": "copper recovery",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "copper recovery"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V043-1",
+          "text": "At day 14, crushed electronic waste receiving magnetic sorting recorded copper recovery of 76; the manual sorting comparison recorded 60 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "crushed electronic waste",
+            "intervention": "magnetic sorting",
+            "comparator": "manual sorting",
+            "outcome": "copper recovery",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V044",
+      "category": "direct_refutation",
+      "claim": "In crushed electronic waste, day-14 copper recovery under magnetic sorting was reported as 54, compared with 60 under manual sorting.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "crushed electronic waste",
+        "intervention": "magnetic sorting",
+        "comparator": "manual sorting",
+        "outcome": "copper recovery",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "copper recovery"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V044-1",
+          "text": "At day 14, crushed electronic waste receiving magnetic sorting recorded copper recovery of 76; the manual sorting comparison recorded 60 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "crushed electronic waste",
+            "intervention": "magnetic sorting",
+            "comparator": "manual sorting",
+            "outcome": "copper recovery",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V045",
+      "category": "comparator_mismatch",
+      "claim": "Relative to manual sorting, magnetic sorting produced a confirmed change in gold recovery by day 14 in crushed electronic waste.",
+      "proposed_verdict": "NEI",
+      "rationale": "Effect against a different comparator does not answer the stated comparison.",
+      "claim_scope": {
+        "population": "crushed electronic waste",
+        "intervention": "magnetic sorting",
+        "comparator": "manual sorting",
+        "outcome": "gold recovery",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "gold recovery"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V045-1",
+          "text": "At day 14 in crushed electronic waste, gold recovery differed between magnetic sorting and a historical untreated group. There was no manual sorting arm.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "crushed electronic waste",
+            "intervention": "magnetic sorting",
+            "comparator": "historical untreated group",
+            "outcome": "gold recovery",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "gold recovery"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V046",
+      "category": "direct_support",
+      "claim": "At day 14, rail junctions using vibration damping pads had peak acceleration of 14, compared with 21 under rigid mounts.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "rail junctions",
+        "intervention": "vibration damping pads",
+        "comparator": "rigid mounts",
+        "outcome": "peak acceleration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "peak acceleration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V046-1",
+          "text": "At day 14, rail junctions receiving vibration damping pads recorded peak acceleration of 14; the rigid mounts comparison recorded 21 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "rail junctions",
+            "intervention": "vibration damping pads",
+            "comparator": "rigid mounts",
+            "outcome": "peak acceleration",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V047",
+      "category": "direct_refutation",
+      "claim": "In rail junctions, day-14 peak acceleration under vibration damping pads was reported as 25, compared with 21 under rigid mounts.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "rail junctions",
+        "intervention": "vibration damping pads",
+        "comparator": "rigid mounts",
+        "outcome": "peak acceleration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "peak acceleration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V047-1",
+          "text": "At day 14, rail junctions receiving vibration damping pads recorded peak acceleration of 14; the rigid mounts comparison recorded 21 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "rail junctions",
+            "intervention": "vibration damping pads",
+            "comparator": "rigid mounts",
+            "outcome": "peak acceleration",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V048",
+      "category": "uncertainty",
+      "claim": "Relative to rigid mounts, vibration damping pads produced a confirmed change in track alignment by day 14 in rail junctions.",
+      "proposed_verdict": "NEI",
+      "rationale": "The passage explicitly leaves the effect unresolved.",
+      "claim_scope": {
+        "population": "rail junctions",
+        "intervention": "vibration damping pads",
+        "comparator": "rigid mounts",
+        "outcome": "track alignment",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "track alignment"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V048-1",
+          "text": "For rail junctions, day-14 track alignment estimates for vibration damping pads versus rigid mounts were too imprecise to establish a change.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "rail junctions",
+            "intervention": "vibration damping pads",
+            "comparator": "rigid mounts",
+            "outcome": "track alignment",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "track alignment"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V049",
+      "category": "qualified_support",
+      "claim": "In liquid heat exchangers, the reported day-14 point estimate for heat transfer rate under staggered fins was 49, compared with 36 under straight fins.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "liquid heat exchangers",
+        "intervention": "staggered fins",
+        "comparator": "straight fins",
+        "outcome": "heat transfer rate",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "heat transfer rate"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V049-1",
+          "text": "The day-14 estimate for liquid heat exchangers was 49 with staggered fins versus 36 with straight fins; the uncertainty interval was wide for heat transfer rate.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "liquid heat exchangers",
+            "intervention": "staggered fins",
+            "comparator": "straight fins",
+            "outcome": "heat transfer rate",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V050",
+      "category": "qualified_refutation",
+      "claim": "In liquid heat exchangers, day-14 heat transfer rate under staggered fins was reported as 31, compared with 36 under straight fins.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "liquid heat exchangers",
+        "intervention": "staggered fins",
+        "comparator": "straight fins",
+        "outcome": "heat transfer rate",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "heat transfer rate"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V050-1",
+          "text": "At day 14, liquid heat exchangers receiving staggered fins recorded heat transfer rate of 49; the straight fins comparison recorded 36 on the same scale. The estimate is imprecise, but 31 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "liquid heat exchangers",
+            "intervention": "staggered fins",
+            "comparator": "straight fins",
+            "outcome": "heat transfer rate",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V051",
+      "category": "compound",
+      "claim": "In liquid heat exchangers, staggered fins increased heat transfer rate and altered pressure loss compared with straight fins at day 14.",
+      "proposed_verdict": "NEI",
+      "rationale": "The primary endpoint is covered, while the second required conjunct is unestablished.",
+      "claim_scope": {
+        "population": "liquid heat exchangers",
+        "intervention": "staggered fins",
+        "comparator": "straight fins",
+        "outcome": "heat transfer rate",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "heat transfer rate",
+          "pressure loss"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V051-1",
+          "text": "At day 14, liquid heat exchangers receiving staggered fins recorded heat transfer rate of 49; the straight fins comparison recorded 36 on the same scale.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "liquid heat exchangers",
+            "intervention": "staggered fins",
+            "comparator": "straight fins",
+            "outcome": "heat transfer rate",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V051-2",
+          "text": "Technicians recorded pressure loss before exposure in liquid heat exchangers; no day-14 values were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "liquid heat exchangers",
+            "outcome": "pressure loss",
+            "timeframe": "before exposure"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V051-1",
+            "V051-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V052",
+      "category": "negated_support",
+      "claim": "In urban courtyards, day-14 surface temperature under bamboo shading did not equal the value 44 under the comparison with unshaded paving.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "urban courtyards",
+        "intervention": "bamboo shading",
+        "comparator": "unshaded paving",
+        "outcome": "surface temperature",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "surface temperature"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V052-1",
+          "text": "At day 14, urban courtyards receiving bamboo shading recorded surface temperature of 33; the unshaded paving comparison recorded 41 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "urban courtyards",
+            "intervention": "bamboo shading",
+            "comparator": "unshaded paving",
+            "outcome": "surface temperature",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V053",
+      "category": "negated_refutation",
+      "claim": "In urban courtyards, bamboo shading did not produce a day-14 surface temperature value of 33 relative to the unshaded paving arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "urban courtyards",
+        "intervention": "bamboo shading",
+        "comparator": "unshaded paving",
+        "outcome": "surface temperature",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "surface temperature"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V053-1",
+          "text": "At day 14, urban courtyards receiving bamboo shading recorded surface temperature of 33; the unshaded paving comparison recorded 41 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "urban courtyards",
+            "intervention": "bamboo shading",
+            "comparator": "unshaded paving",
+            "outcome": "surface temperature",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V054",
+      "category": "comparable_conflict",
+      "claim": "Under the matched day-14 protocol, bamboo shading consistently decreased surface temperature in urban courtyards relative to unshaded paving.",
+      "proposed_verdict": "NEI",
+      "rationale": "Matched replicate directions disagree. Operational case rule treats unresolved opposing evidence as NEI.",
+      "claim_scope": {
+        "population": "urban courtyards",
+        "intervention": "bamboo shading",
+        "comparator": "unshaded paving",
+        "outcome": "surface temperature",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "surface temperature"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V054-1",
+          "text": "Matched protocol, first replicate: At day 14, urban courtyards receiving bamboo shading recorded surface temperature of 33; the unshaded paving comparison recorded 41 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "urban courtyards",
+            "intervention": "bamboo shading",
+            "comparator": "unshaded paving",
+            "outcome": "surface temperature",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V054-2",
+          "text": "Matched protocol, second replicate: At day 14, urban courtyards receiving bamboo shading recorded surface temperature of 44; the unshaded paving comparison recorded 41 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "urban courtyards",
+            "intervention": "bamboo shading",
+            "comparator": "unshaded paving",
+            "outcome": "surface temperature",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V054-1",
+            "V054-2"
+          ],
+          "proposed_relation": "comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V055",
+      "category": "direct_support",
+      "claim": "At day 14, perovskite cells using polymer encapsulation had retained efficiency of 91, compared with 64 under unsealed cells.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "perovskite cells",
+        "intervention": "polymer encapsulation",
+        "comparator": "unsealed cells",
+        "outcome": "retained efficiency",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "retained efficiency"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V055-1",
+          "text": "At day 14, perovskite cells receiving polymer encapsulation recorded retained efficiency of 91; the unsealed cells comparison recorded 64 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "perovskite cells",
+            "intervention": "polymer encapsulation",
+            "comparator": "unsealed cells",
+            "outcome": "retained efficiency",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V056",
+      "category": "direct_refutation",
+      "claim": "In perovskite cells, day-14 retained efficiency under polymer encapsulation was reported as 52, compared with 64 under unsealed cells.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "perovskite cells",
+        "intervention": "polymer encapsulation",
+        "comparator": "unsealed cells",
+        "outcome": "retained efficiency",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "retained efficiency"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V056-1",
+          "text": "At day 14, perovskite cells receiving polymer encapsulation recorded retained efficiency of 91; the unsealed cells comparison recorded 64 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "perovskite cells",
+            "intervention": "polymer encapsulation",
+            "comparator": "unsealed cells",
+            "outcome": "retained efficiency",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V057",
+      "category": "non_comparable_opposition",
+      "claim": "Relative to unsealed cells, polymer encapsulation produced a confirmed change in lead release by day 14 in perovskite cells.",
+      "proposed_verdict": "NEI",
+      "rationale": "The opposing trends describe different times and neither measures day 14.",
+      "claim_scope": {
+        "population": "perovskite cells",
+        "intervention": "polymer encapsulation",
+        "comparator": "unsealed cells",
+        "outcome": "lead release",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "lead release"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V057-1",
+          "text": "At day 2 in perovskite cells, lead release increased under polymer encapsulation versus unsealed cells.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "perovskite cells",
+            "intervention": "polymer encapsulation",
+            "comparator": "unsealed cells",
+            "outcome": "lead release",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "lead release"
+            ]
+          }
+        },
+        {
+          "id": "V057-2",
+          "text": "At day 30 in perovskite cells, lead release decreased under polymer encapsulation versus unsealed cells.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "perovskite cells",
+            "intervention": "polymer encapsulation",
+            "comparator": "unsealed cells",
+            "outcome": "lead release",
+            "timeframe": "day 30",
+            "polarity": "positive",
+            "required_components": [
+              "lead release"
+            ]
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V057-1",
+            "V057-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V058",
+      "category": "direct_support",
+      "claim": "At day 14, sandy orchard soils using biochar amendment had soil water retention of 28, compared with 22 under unamended soil.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "sandy orchard soils",
+        "intervention": "biochar amendment",
+        "comparator": "unamended soil",
+        "outcome": "soil water retention",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "soil water retention"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V058-1",
+          "text": "At day 14, sandy orchard soils receiving biochar amendment recorded soil water retention of 28; the unamended soil comparison recorded 22 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "sandy orchard soils",
+            "intervention": "biochar amendment",
+            "comparator": "unamended soil",
+            "outcome": "soil water retention",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V059",
+      "category": "direct_refutation",
+      "claim": "In sandy orchard soils, day-14 soil water retention under biochar amendment was reported as 18, compared with 22 under unamended soil.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "sandy orchard soils",
+        "intervention": "biochar amendment",
+        "comparator": "unamended soil",
+        "outcome": "soil water retention",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "soil water retention"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V059-1",
+          "text": "At day 14, sandy orchard soils receiving biochar amendment recorded soil water retention of 28; the unamended soil comparison recorded 22 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "sandy orchard soils",
+            "intervention": "biochar amendment",
+            "comparator": "unamended soil",
+            "outcome": "soil water retention",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V060",
+      "category": "irrelevant",
+      "claim": "Relative to unamended soil, biochar amendment produced a confirmed change in fruit sugar by day 14 in sandy orchard soils.",
+      "proposed_verdict": "NEI",
+      "rationale": "The other study does not address any material part of the claim.",
+      "claim_scope": {
+        "population": "sandy orchard soils",
+        "intervention": "biochar amendment",
+        "comparator": "unamended soil",
+        "outcome": "fruit sugar",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "fruit sugar"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V060-1",
+          "text": "A separate field report counted 32 nesting birds along a river transect.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "nesting birds",
+            "outcome": "bird count"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V061",
+      "category": "qualified_support",
+      "claim": "In warehouse air outlets, the reported day-14 point estimate for peak air speed under diffusion sleeves was 2, compared with 4 under bare outlets.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "warehouse air outlets",
+        "intervention": "diffusion sleeves",
+        "comparator": "bare outlets",
+        "outcome": "peak air speed",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "peak air speed"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V061-1",
+          "text": "The day-14 estimate for warehouse air outlets was 2 with diffusion sleeves versus 4 with bare outlets; the uncertainty interval was wide for peak air speed.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "warehouse air outlets",
+            "intervention": "diffusion sleeves",
+            "comparator": "bare outlets",
+            "outcome": "peak air speed",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V062",
+      "category": "qualified_refutation",
+      "claim": "In warehouse air outlets, day-14 peak air speed under diffusion sleeves was reported as 5, compared with 4 under bare outlets.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "warehouse air outlets",
+        "intervention": "diffusion sleeves",
+        "comparator": "bare outlets",
+        "outcome": "peak air speed",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "peak air speed"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V062-1",
+          "text": "At day 14, warehouse air outlets receiving diffusion sleeves recorded peak air speed of 2; the bare outlets comparison recorded 4 on the same scale. The estimate is imprecise, but 5 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "warehouse air outlets",
+            "intervention": "diffusion sleeves",
+            "comparator": "bare outlets",
+            "outcome": "peak air speed",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V063",
+      "category": "missing_outcome",
+      "claim": "Relative to bare outlets, diffusion sleeves produced a confirmed change in particulate concentration by day 14 in warehouse air outlets.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed outcome differs. The claimed outcome is absent.",
+      "claim_scope": {
+        "population": "warehouse air outlets",
+        "intervention": "diffusion sleeves",
+        "comparator": "bare outlets",
+        "outcome": "particulate concentration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "particulate concentration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V063-1",
+          "text": "At day 14, warehouse air outlets receiving diffusion sleeves recorded peak air speed of 2; the bare outlets comparison recorded 4 on the same scale. No measurements for particulate concentration were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "warehouse air outlets",
+            "intervention": "diffusion sleeves",
+            "comparator": "bare outlets",
+            "outcome": "peak air speed",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V064",
+      "category": "negated_support",
+      "claim": "In aluminum specimens, day-14 yield strength under cryogenic cycling did not equal the value 170 under the comparison with room-temperature treatment.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "aluminum specimens",
+        "intervention": "cryogenic cycling",
+        "comparator": "room-temperature treatment",
+        "outcome": "yield strength",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "yield strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V064-1",
+          "text": "At day 14, aluminum specimens receiving cryogenic cycling recorded yield strength of 210; the room-temperature treatment comparison recorded 190 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "aluminum specimens",
+            "intervention": "cryogenic cycling",
+            "comparator": "room-temperature treatment",
+            "outcome": "yield strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V065",
+      "category": "negated_refutation",
+      "claim": "In aluminum specimens, cryogenic cycling did not produce a day-14 yield strength value of 210 relative to the room-temperature treatment arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "aluminum specimens",
+        "intervention": "cryogenic cycling",
+        "comparator": "room-temperature treatment",
+        "outcome": "yield strength",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "yield strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V065-1",
+          "text": "At day 14, aluminum specimens receiving cryogenic cycling recorded yield strength of 210; the room-temperature treatment comparison recorded 190 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "aluminum specimens",
+            "intervention": "cryogenic cycling",
+            "comparator": "room-temperature treatment",
+            "outcome": "yield strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V066",
+      "category": "population_mismatch",
+      "claim": "Relative to room-temperature treatment, cryogenic cycling produced a confirmed change in elongation by day 14 in aluminum specimens.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed sample does not match the target population.",
+      "claim_scope": {
+        "population": "aluminum specimens",
+        "intervention": "cryogenic cycling",
+        "comparator": "room-temperature treatment",
+        "outcome": "elongation",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "elongation"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V066-1",
+          "text": "An analysis of laboratory proxy specimens found a change in elongation at day 14 under cryogenic cycling relative to room-temperature treatment; aluminum specimens were outside its sample.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "laboratory proxy specimens",
+            "intervention": "cryogenic cycling",
+            "comparator": "room-temperature treatment",
+            "outcome": "elongation",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "elongation"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V067",
+      "category": "direct_support",
+      "claim": "At day 14, timber blocks using wood ash coating had ignition delay of 42, compared with 29 under untreated timber.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "timber blocks",
+        "intervention": "wood ash coating",
+        "comparator": "untreated timber",
+        "outcome": "ignition delay",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "ignition delay"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V067-1",
+          "text": "At day 14, timber blocks receiving wood ash coating recorded ignition delay of 42; the untreated timber comparison recorded 29 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "timber blocks",
+            "intervention": "wood ash coating",
+            "comparator": "untreated timber",
+            "outcome": "ignition delay",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V068",
+      "category": "direct_refutation",
+      "claim": "In timber blocks, day-14 ignition delay under wood ash coating was reported as 24, compared with 29 under untreated timber.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "timber blocks",
+        "intervention": "wood ash coating",
+        "comparator": "untreated timber",
+        "outcome": "ignition delay",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "ignition delay"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V068-1",
+          "text": "At day 14, timber blocks receiving wood ash coating recorded ignition delay of 42; the untreated timber comparison recorded 29 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "timber blocks",
+            "intervention": "wood ash coating",
+            "comparator": "untreated timber",
+            "outcome": "ignition delay",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V069",
+      "category": "timeframe_mismatch",
+      "claim": "Relative to untreated timber, wood ash coating produced a confirmed change in smoke density by day 14 in timber blocks.",
+      "proposed_verdict": "NEI",
+      "rationale": "The early observation does not establish the day-14 outcome.",
+      "claim_scope": {
+        "population": "timber blocks",
+        "intervention": "wood ash coating",
+        "comparator": "untreated timber",
+        "outcome": "smoke density",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "smoke density"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V069-1",
+          "text": "At day 2 in timber blocks, smoke density changed under wood ash coating relative to untreated timber. Testing ended at day 2.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "timber blocks",
+            "intervention": "wood ash coating",
+            "comparator": "untreated timber",
+            "outcome": "smoke density",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "smoke density"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V070",
+      "category": "direct_support",
+      "claim": "At day 14, vineyard plots using nocturnal drip irrigation had evaporation of 14, compared with 23 under daytime irrigation.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "vineyard plots",
+        "intervention": "nocturnal drip irrigation",
+        "comparator": "daytime irrigation",
+        "outcome": "evaporation",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "evaporation"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V070-1",
+          "text": "At day 14, vineyard plots receiving nocturnal drip irrigation recorded evaporation of 14; the daytime irrigation comparison recorded 23 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "vineyard plots",
+            "intervention": "nocturnal drip irrigation",
+            "comparator": "daytime irrigation",
+            "outcome": "evaporation",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V071",
+      "category": "direct_refutation",
+      "claim": "In vineyard plots, day-14 evaporation under nocturnal drip irrigation was reported as 28, compared with 23 under daytime irrigation.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "vineyard plots",
+        "intervention": "nocturnal drip irrigation",
+        "comparator": "daytime irrigation",
+        "outcome": "evaporation",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "evaporation"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V071-1",
+          "text": "At day 14, vineyard plots receiving nocturnal drip irrigation recorded evaporation of 14; the daytime irrigation comparison recorded 23 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "vineyard plots",
+            "intervention": "nocturnal drip irrigation",
+            "comparator": "daytime irrigation",
+            "outcome": "evaporation",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V072",
+      "category": "intervention_mismatch",
+      "claim": "Relative to daytime irrigation, nocturnal drip irrigation produced a confirmed change in berry acidity by day 14 in vineyard plots.",
+      "proposed_verdict": "NEI",
+      "rationale": "The evidence concerns another intervention.",
+      "claim_scope": {
+        "population": "vineyard plots",
+        "intervention": "nocturnal drip irrigation",
+        "comparator": "daytime irrigation",
+        "outcome": "berry acidity",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "berry acidity"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V072-1",
+          "text": "At day 14 in vineyard plots, thermal conditioning changed berry acidity versus daytime irrigation. nocturnal drip irrigation was not applied.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "vineyard plots",
+            "intervention": "thermal conditioning",
+            "comparator": "daytime irrigation",
+            "outcome": "berry acidity",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "berry acidity"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V073",
+      "category": "qualified_support",
+      "claim": "In glass wafers, the reported day-14 point estimate for residual particle count under ultrasonic cleaning was 37, compared with 59 under brush cleaning.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "glass wafers",
+        "intervention": "ultrasonic cleaning",
+        "comparator": "brush cleaning",
+        "outcome": "residual particle count",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "residual particle count"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V073-1",
+          "text": "The day-14 estimate for glass wafers was 37 with ultrasonic cleaning versus 59 with brush cleaning; the uncertainty interval was wide for residual particle count.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "glass wafers",
+            "intervention": "ultrasonic cleaning",
+            "comparator": "brush cleaning",
+            "outcome": "residual particle count",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V074",
+      "category": "qualified_refutation",
+      "claim": "In glass wafers, day-14 residual particle count under ultrasonic cleaning was reported as 72, compared with 59 under brush cleaning.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "glass wafers",
+        "intervention": "ultrasonic cleaning",
+        "comparator": "brush cleaning",
+        "outcome": "residual particle count",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "residual particle count"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V074-1",
+          "text": "At day 14, glass wafers receiving ultrasonic cleaning recorded residual particle count of 37; the brush cleaning comparison recorded 59 on the same scale. The estimate is imprecise, but 72 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "glass wafers",
+            "intervention": "ultrasonic cleaning",
+            "comparator": "brush cleaning",
+            "outcome": "residual particle count",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V075",
+      "category": "comparator_mismatch",
+      "claim": "Relative to brush cleaning, ultrasonic cleaning produced a confirmed change in surface roughness by day 14 in glass wafers.",
+      "proposed_verdict": "NEI",
+      "rationale": "Effect against a different comparator does not answer the stated comparison.",
+      "claim_scope": {
+        "population": "glass wafers",
+        "intervention": "ultrasonic cleaning",
+        "comparator": "brush cleaning",
+        "outcome": "surface roughness",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "surface roughness"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V075-1",
+          "text": "At day 14 in glass wafers, surface roughness differed between ultrasonic cleaning and a historical untreated group. There was no brush cleaning arm.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "glass wafers",
+            "intervention": "ultrasonic cleaning",
+            "comparator": "historical untreated group",
+            "outcome": "surface roughness",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "surface roughness"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V076",
+      "category": "negated_support",
+      "claim": "In extrusion dies, day-14 tool lifetime under zirconia inserts did not equal the value 37 under the comparison with steel inserts.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "extrusion dies",
+        "intervention": "zirconia inserts",
+        "comparator": "steel inserts",
+        "outcome": "tool lifetime",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "tool lifetime"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V076-1",
+          "text": "At day 14, extrusion dies receiving zirconia inserts recorded tool lifetime of 66; the steel inserts comparison recorded 48 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "extrusion dies",
+            "intervention": "zirconia inserts",
+            "comparator": "steel inserts",
+            "outcome": "tool lifetime",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V077",
+      "category": "negated_refutation",
+      "claim": "In extrusion dies, zirconia inserts did not produce a day-14 tool lifetime value of 66 relative to the steel inserts arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "extrusion dies",
+        "intervention": "zirconia inserts",
+        "comparator": "steel inserts",
+        "outcome": "tool lifetime",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "tool lifetime"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V077-1",
+          "text": "At day 14, extrusion dies receiving zirconia inserts recorded tool lifetime of 66; the steel inserts comparison recorded 48 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "extrusion dies",
+            "intervention": "zirconia inserts",
+            "comparator": "steel inserts",
+            "outcome": "tool lifetime",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V078",
+      "category": "uncertainty",
+      "claim": "Relative to steel inserts, zirconia inserts produced a confirmed change in dimensional drift by day 14 in extrusion dies.",
+      "proposed_verdict": "NEI",
+      "rationale": "The passage explicitly leaves the effect unresolved.",
+      "claim_scope": {
+        "population": "extrusion dies",
+        "intervention": "zirconia inserts",
+        "comparator": "steel inserts",
+        "outcome": "dimensional drift",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "dimensional drift"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V078-1",
+          "text": "For extrusion dies, day-14 dimensional drift estimates for zirconia inserts versus steel inserts were too imprecise to establish a change.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "extrusion dies",
+            "intervention": "zirconia inserts",
+            "comparator": "steel inserts",
+            "outcome": "dimensional drift",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "dimensional drift"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V079",
+      "category": "direct_support",
+      "claim": "At day 14, polymer welds using infrared preheating had joint strength of 11, compared with 7 under ambient joining.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "polymer welds",
+        "intervention": "infrared preheating",
+        "comparator": "ambient joining",
+        "outcome": "joint strength",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "joint strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V079-1",
+          "text": "At day 14, polymer welds receiving infrared preheating recorded joint strength of 11; the ambient joining comparison recorded 7 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "polymer welds",
+            "intervention": "infrared preheating",
+            "comparator": "ambient joining",
+            "outcome": "joint strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V080",
+      "category": "direct_refutation",
+      "claim": "In polymer welds, day-14 joint strength under infrared preheating was reported as 5, compared with 7 under ambient joining.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "polymer welds",
+        "intervention": "infrared preheating",
+        "comparator": "ambient joining",
+        "outcome": "joint strength",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "joint strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V080-1",
+          "text": "At day 14, polymer welds receiving infrared preheating recorded joint strength of 11; the ambient joining comparison recorded 7 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "polymer welds",
+            "intervention": "infrared preheating",
+            "comparator": "ambient joining",
+            "outcome": "joint strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V081",
+      "category": "compound",
+      "claim": "In polymer welds, infrared preheating increased joint strength and altered shrinkage compared with ambient joining at day 14.",
+      "proposed_verdict": "NEI",
+      "rationale": "The primary endpoint is covered, while the second required conjunct is unestablished.",
+      "claim_scope": {
+        "population": "polymer welds",
+        "intervention": "infrared preheating",
+        "comparator": "ambient joining",
+        "outcome": "joint strength",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "joint strength",
+          "shrinkage"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V081-1",
+          "text": "At day 14, polymer welds receiving infrared preheating recorded joint strength of 11; the ambient joining comparison recorded 7 on the same scale.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "polymer welds",
+            "intervention": "infrared preheating",
+            "comparator": "ambient joining",
+            "outcome": "joint strength",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V081-2",
+          "text": "Technicians recorded shrinkage before exposure in polymer welds; no day-14 values were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "polymer welds",
+            "outcome": "shrinkage",
+            "timeframe": "before exposure"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V081-1",
+            "V081-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V082",
+      "category": "direct_support",
+      "claim": "At day 14, river samplers using low-shear traps had retained larval count of 65, compared with 45 under standard traps.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "river samplers",
+        "intervention": "low-shear traps",
+        "comparator": "standard traps",
+        "outcome": "retained larval count",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "retained larval count"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V082-1",
+          "text": "At day 14, river samplers receiving low-shear traps recorded retained larval count of 65; the standard traps comparison recorded 45 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "river samplers",
+            "intervention": "low-shear traps",
+            "comparator": "standard traps",
+            "outcome": "retained larval count",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V083",
+      "category": "direct_refutation",
+      "claim": "In river samplers, day-14 retained larval count under low-shear traps was reported as 39, compared with 45 under standard traps.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "river samplers",
+        "intervention": "low-shear traps",
+        "comparator": "standard traps",
+        "outcome": "retained larval count",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "retained larval count"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V083-1",
+          "text": "At day 14, river samplers receiving low-shear traps recorded retained larval count of 65; the standard traps comparison recorded 45 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "river samplers",
+            "intervention": "low-shear traps",
+            "comparator": "standard traps",
+            "outcome": "retained larval count",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V084",
+      "category": "comparable_conflict",
+      "claim": "Under the matched day-14 protocol, low-shear traps consistently increased retained larval count in river samplers relative to standard traps.",
+      "proposed_verdict": "NEI",
+      "rationale": "Matched replicate directions disagree. Operational case rule treats unresolved opposing evidence as NEI.",
+      "claim_scope": {
+        "population": "river samplers",
+        "intervention": "low-shear traps",
+        "comparator": "standard traps",
+        "outcome": "retained larval count",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "retained larval count"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V084-1",
+          "text": "Matched protocol, first replicate: At day 14, river samplers receiving low-shear traps recorded retained larval count of 65; the standard traps comparison recorded 45 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "river samplers",
+            "intervention": "low-shear traps",
+            "comparator": "standard traps",
+            "outcome": "retained larval count",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V084-2",
+          "text": "Matched protocol, second replicate: At day 14, river samplers receiving low-shear traps recorded retained larval count of 39; the standard traps comparison recorded 45 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "river samplers",
+            "intervention": "low-shear traps",
+            "comparator": "standard traps",
+            "outcome": "retained larval count",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V084-1",
+            "V084-2"
+          ],
+          "proposed_relation": "comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V085",
+      "category": "qualified_support",
+      "claim": "In reservoir inlets, the reported day-14 point estimate for plastic capture under floating barriers was 81, compared with 57 under open inlets.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "reservoir inlets",
+        "intervention": "floating barriers",
+        "comparator": "open inlets",
+        "outcome": "plastic capture",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "plastic capture"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V085-1",
+          "text": "The day-14 estimate for reservoir inlets was 81 with floating barriers versus 57 with open inlets; the uncertainty interval was wide for plastic capture.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "reservoir inlets",
+            "intervention": "floating barriers",
+            "comparator": "open inlets",
+            "outcome": "plastic capture",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V086",
+      "category": "qualified_refutation",
+      "claim": "In reservoir inlets, day-14 plastic capture under floating barriers was reported as 48, compared with 57 under open inlets.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "reservoir inlets",
+        "intervention": "floating barriers",
+        "comparator": "open inlets",
+        "outcome": "plastic capture",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "plastic capture"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V086-1",
+          "text": "At day 14, reservoir inlets receiving floating barriers recorded plastic capture of 81; the open inlets comparison recorded 57 on the same scale. The estimate is imprecise, but 48 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "reservoir inlets",
+            "intervention": "floating barriers",
+            "comparator": "open inlets",
+            "outcome": "plastic capture",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V087",
+      "category": "non_comparable_opposition",
+      "claim": "Relative to open inlets, floating barriers produced a confirmed change in dissolved oxygen by day 14 in reservoir inlets.",
+      "proposed_verdict": "NEI",
+      "rationale": "The opposing trends describe different times and neither measures day 14.",
+      "claim_scope": {
+        "population": "reservoir inlets",
+        "intervention": "floating barriers",
+        "comparator": "open inlets",
+        "outcome": "dissolved oxygen",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "dissolved oxygen"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V087-1",
+          "text": "At day 2 in reservoir inlets, dissolved oxygen increased under floating barriers versus open inlets.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "reservoir inlets",
+            "intervention": "floating barriers",
+            "comparator": "open inlets",
+            "outcome": "dissolved oxygen",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "dissolved oxygen"
+            ]
+          }
+        },
+        {
+          "id": "V087-2",
+          "text": "At day 30 in reservoir inlets, dissolved oxygen decreased under floating barriers versus open inlets.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "reservoir inlets",
+            "intervention": "floating barriers",
+            "comparator": "open inlets",
+            "outcome": "dissolved oxygen",
+            "timeframe": "day 30",
+            "polarity": "positive",
+            "required_components": [
+              "dissolved oxygen"
+            ]
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V087-1",
+            "V087-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V088",
+      "category": "negated_support",
+      "claim": "In window frames, day-14 heat leakage under silica aerogel strips did not equal the value 34 under the comparison with foam strips.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "window frames",
+        "intervention": "silica aerogel strips",
+        "comparator": "foam strips",
+        "outcome": "heat leakage",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "heat leakage"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V088-1",
+          "text": "At day 14, window frames receiving silica aerogel strips recorded heat leakage of 19; the foam strips comparison recorded 28 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "window frames",
+            "intervention": "silica aerogel strips",
+            "comparator": "foam strips",
+            "outcome": "heat leakage",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V089",
+      "category": "negated_refutation",
+      "claim": "In window frames, silica aerogel strips did not produce a day-14 heat leakage value of 19 relative to the foam strips arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "window frames",
+        "intervention": "silica aerogel strips",
+        "comparator": "foam strips",
+        "outcome": "heat leakage",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "heat leakage"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V089-1",
+          "text": "At day 14, window frames receiving silica aerogel strips recorded heat leakage of 19; the foam strips comparison recorded 28 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "window frames",
+            "intervention": "silica aerogel strips",
+            "comparator": "foam strips",
+            "outcome": "heat leakage",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V090",
+      "category": "irrelevant",
+      "claim": "Relative to foam strips, silica aerogel strips produced a confirmed change in seal durability by day 14 in window frames.",
+      "proposed_verdict": "NEI",
+      "rationale": "The other study does not address any material part of the claim.",
+      "claim_scope": {
+        "population": "window frames",
+        "intervention": "silica aerogel strips",
+        "comparator": "foam strips",
+        "outcome": "seal durability",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "seal durability"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V090-1",
+          "text": "A separate field report counted 42 nesting birds along a river transect.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "nesting birds",
+            "outcome": "bird count"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V091",
+      "category": "direct_support",
+      "claim": "At day 14, nickel electrodes using pulse plating had surface roughness of 1.2, compared with 2.0 under continuous plating.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "nickel electrodes",
+        "intervention": "pulse plating",
+        "comparator": "continuous plating",
+        "outcome": "surface roughness",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "surface roughness"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V091-1",
+          "text": "At day 14, nickel electrodes receiving pulse plating recorded surface roughness of 1.2; the continuous plating comparison recorded 2.0 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "nickel electrodes",
+            "intervention": "pulse plating",
+            "comparator": "continuous plating",
+            "outcome": "surface roughness",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V092",
+      "category": "direct_refutation",
+      "claim": "In nickel electrodes, day-14 surface roughness under pulse plating was reported as 2.3, compared with 2.0 under continuous plating.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "nickel electrodes",
+        "intervention": "pulse plating",
+        "comparator": "continuous plating",
+        "outcome": "surface roughness",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "surface roughness"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V092-1",
+          "text": "At day 14, nickel electrodes receiving pulse plating recorded surface roughness of 1.2; the continuous plating comparison recorded 2.0 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "nickel electrodes",
+            "intervention": "pulse plating",
+            "comparator": "continuous plating",
+            "outcome": "surface roughness",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V093",
+      "category": "missing_outcome",
+      "claim": "Relative to continuous plating, pulse plating produced a confirmed change in corrosion current by day 14 in nickel electrodes.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed outcome differs. The claimed outcome is absent.",
+      "claim_scope": {
+        "population": "nickel electrodes",
+        "intervention": "pulse plating",
+        "comparator": "continuous plating",
+        "outcome": "corrosion current",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "corrosion current"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V093-1",
+          "text": "At day 14, nickel electrodes receiving pulse plating recorded surface roughness of 1.2; the continuous plating comparison recorded 2.0 on the same scale. No measurements for corrosion current were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "nickel electrodes",
+            "intervention": "pulse plating",
+            "comparator": "continuous plating",
+            "outcome": "surface roughness",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V094",
+      "category": "direct_support",
+      "claim": "At day 14, landfill leachate using granular activated carbon had organic carbon removal of 70, compared with 42 under sand filtration.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "landfill leachate",
+        "intervention": "granular activated carbon",
+        "comparator": "sand filtration",
+        "outcome": "organic carbon removal",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "organic carbon removal"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V094-1",
+          "text": "At day 14, landfill leachate receiving granular activated carbon recorded organic carbon removal of 70; the sand filtration comparison recorded 42 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "landfill leachate",
+            "intervention": "granular activated carbon",
+            "comparator": "sand filtration",
+            "outcome": "organic carbon removal",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V095",
+      "category": "direct_refutation",
+      "claim": "In landfill leachate, day-14 organic carbon removal under granular activated carbon was reported as 36, compared with 42 under sand filtration.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "landfill leachate",
+        "intervention": "granular activated carbon",
+        "comparator": "sand filtration",
+        "outcome": "organic carbon removal",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "organic carbon removal"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V095-1",
+          "text": "At day 14, landfill leachate receiving granular activated carbon recorded organic carbon removal of 70; the sand filtration comparison recorded 42 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "landfill leachate",
+            "intervention": "granular activated carbon",
+            "comparator": "sand filtration",
+            "outcome": "organic carbon removal",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V096",
+      "category": "population_mismatch",
+      "claim": "Relative to sand filtration, granular activated carbon produced a confirmed change in ammonium removal by day 14 in landfill leachate.",
+      "proposed_verdict": "NEI",
+      "rationale": "The observed sample does not match the target population.",
+      "claim_scope": {
+        "population": "landfill leachate",
+        "intervention": "granular activated carbon",
+        "comparator": "sand filtration",
+        "outcome": "ammonium removal",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "ammonium removal"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V096-1",
+          "text": "An analysis of laboratory proxy specimens found a change in ammonium removal at day 14 under granular activated carbon relative to sand filtration; landfill leachate were outside its sample.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "laboratory proxy specimens",
+            "intervention": "granular activated carbon",
+            "comparator": "sand filtration",
+            "outcome": "ammonium removal",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "ammonium removal"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V097",
+      "category": "qualified_support",
+      "claim": "In seed storage chambers, the reported day-14 point estimate for sprouting rate under temperature cycling was 38, compared with 52 under constant temperature.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "seed storage chambers",
+        "intervention": "temperature cycling",
+        "comparator": "constant temperature",
+        "outcome": "sprouting rate",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sprouting rate"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V097-1",
+          "text": "The day-14 estimate for seed storage chambers was 38 with temperature cycling versus 52 with constant temperature; the uncertainty interval was wide for sprouting rate.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "seed storage chambers",
+            "intervention": "temperature cycling",
+            "comparator": "constant temperature",
+            "outcome": "sprouting rate",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V098",
+      "category": "qualified_refutation",
+      "claim": "In seed storage chambers, day-14 sprouting rate under temperature cycling was reported as 61, compared with 52 under constant temperature.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "seed storage chambers",
+        "intervention": "temperature cycling",
+        "comparator": "constant temperature",
+        "outcome": "sprouting rate",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "sprouting rate"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V098-1",
+          "text": "At day 14, seed storage chambers receiving temperature cycling recorded sprouting rate of 38; the constant temperature comparison recorded 52 on the same scale. The estimate is imprecise, but 61 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "seed storage chambers",
+            "intervention": "temperature cycling",
+            "comparator": "constant temperature",
+            "outcome": "sprouting rate",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V099",
+      "category": "timeframe_mismatch",
+      "claim": "Relative to constant temperature, temperature cycling produced a confirmed change in seed moisture by day 14 in seed storage chambers.",
+      "proposed_verdict": "NEI",
+      "rationale": "The early observation does not establish the day-14 outcome.",
+      "claim_scope": {
+        "population": "seed storage chambers",
+        "intervention": "temperature cycling",
+        "comparator": "constant temperature",
+        "outcome": "seed moisture",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "seed moisture"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V099-1",
+          "text": "At day 2 in seed storage chambers, seed moisture changed under temperature cycling relative to constant temperature. Testing ended at day 2.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "seed storage chambers",
+            "intervention": "temperature cycling",
+            "comparator": "constant temperature",
+            "outcome": "seed moisture",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "seed moisture"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V100",
+      "category": "negated_support",
+      "claim": "In acid storage vessels, day-14 wall corrosion under borosilicate lining did not equal the value 19 under the comparison with bare steel.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "acid storage vessels",
+        "intervention": "borosilicate lining",
+        "comparator": "bare steel",
+        "outcome": "wall corrosion",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "wall corrosion"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V100-1",
+          "text": "At day 14, acid storage vessels receiving borosilicate lining recorded wall corrosion of 6; the bare steel comparison recorded 14 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "acid storage vessels",
+            "intervention": "borosilicate lining",
+            "comparator": "bare steel",
+            "outcome": "wall corrosion",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V101",
+      "category": "negated_refutation",
+      "claim": "In acid storage vessels, borosilicate lining did not produce a day-14 wall corrosion value of 6 relative to the bare steel arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "acid storage vessels",
+        "intervention": "borosilicate lining",
+        "comparator": "bare steel",
+        "outcome": "wall corrosion",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "wall corrosion"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V101-1",
+          "text": "At day 14, acid storage vessels receiving borosilicate lining recorded wall corrosion of 6; the bare steel comparison recorded 14 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "acid storage vessels",
+            "intervention": "borosilicate lining",
+            "comparator": "bare steel",
+            "outcome": "wall corrosion",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V102",
+      "category": "intervention_mismatch",
+      "claim": "Relative to bare steel, borosilicate lining produced a confirmed change in internal pressure by day 14 in acid storage vessels.",
+      "proposed_verdict": "NEI",
+      "rationale": "The evidence concerns another intervention.",
+      "claim_scope": {
+        "population": "acid storage vessels",
+        "intervention": "borosilicate lining",
+        "comparator": "bare steel",
+        "outcome": "internal pressure",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "internal pressure"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V102-1",
+          "text": "At day 14 in acid storage vessels, thermal conditioning changed internal pressure versus bare steel. borosilicate lining was not applied.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "acid storage vessels",
+            "intervention": "thermal conditioning",
+            "comparator": "bare steel",
+            "outcome": "internal pressure",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "internal pressure"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V103",
+      "category": "direct_support",
+      "claim": "At day 14, outdoor antennas using slotted backplates had received signal strength of 48, compared with 40 under solid backplates.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "outdoor antennas",
+        "intervention": "slotted backplates",
+        "comparator": "solid backplates",
+        "outcome": "received signal strength",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "received signal strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V103-1",
+          "text": "At day 14, outdoor antennas receiving slotted backplates recorded received signal strength of 48; the solid backplates comparison recorded 40 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "outdoor antennas",
+            "intervention": "slotted backplates",
+            "comparator": "solid backplates",
+            "outcome": "received signal strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V104",
+      "category": "direct_refutation",
+      "claim": "In outdoor antennas, day-14 received signal strength under slotted backplates was reported as 34, compared with 40 under solid backplates.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "outdoor antennas",
+        "intervention": "slotted backplates",
+        "comparator": "solid backplates",
+        "outcome": "received signal strength",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "received signal strength"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V104-1",
+          "text": "At day 14, outdoor antennas receiving slotted backplates recorded received signal strength of 48; the solid backplates comparison recorded 40 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "outdoor antennas",
+            "intervention": "slotted backplates",
+            "comparator": "solid backplates",
+            "outcome": "received signal strength",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V105",
+      "category": "comparator_mismatch",
+      "claim": "Relative to solid backplates, slotted backplates produced a confirmed change in side-lobe intensity by day 14 in outdoor antennas.",
+      "proposed_verdict": "NEI",
+      "rationale": "Effect against a different comparator does not answer the stated comparison.",
+      "claim_scope": {
+        "population": "outdoor antennas",
+        "intervention": "slotted backplates",
+        "comparator": "solid backplates",
+        "outcome": "side-lobe intensity",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "side-lobe intensity"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V105-1",
+          "text": "At day 14 in outdoor antennas, side-lobe intensity differed between slotted backplates and a historical untreated group. There was no solid backplates arm.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "outdoor antennas",
+            "intervention": "slotted backplates",
+            "comparator": "historical untreated group",
+            "outcome": "side-lobe intensity",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "side-lobe intensity"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V106",
+      "category": "direct_support",
+      "claim": "At day 14, test cabins using compressed earth bricks had daily heat gain of 32, compared with 44 under fired clay bricks.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "test cabins",
+        "intervention": "compressed earth bricks",
+        "comparator": "fired clay bricks",
+        "outcome": "daily heat gain",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "daily heat gain"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V106-1",
+          "text": "At day 14, test cabins receiving compressed earth bricks recorded daily heat gain of 32; the fired clay bricks comparison recorded 44 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "test cabins",
+            "intervention": "compressed earth bricks",
+            "comparator": "fired clay bricks",
+            "outcome": "daily heat gain",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V107",
+      "category": "direct_refutation",
+      "claim": "In test cabins, day-14 daily heat gain under compressed earth bricks was reported as 52, compared with 44 under fired clay bricks.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "test cabins",
+        "intervention": "compressed earth bricks",
+        "comparator": "fired clay bricks",
+        "outcome": "daily heat gain",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "daily heat gain"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V107-1",
+          "text": "At day 14, test cabins receiving compressed earth bricks recorded daily heat gain of 32; the fired clay bricks comparison recorded 44 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "test cabins",
+            "intervention": "compressed earth bricks",
+            "comparator": "fired clay bricks",
+            "outcome": "daily heat gain",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V108",
+      "category": "uncertainty",
+      "claim": "Relative to fired clay bricks, compressed earth bricks produced a confirmed change in indoor sound level by day 14 in test cabins.",
+      "proposed_verdict": "NEI",
+      "rationale": "The passage explicitly leaves the effect unresolved.",
+      "claim_scope": {
+        "population": "test cabins",
+        "intervention": "compressed earth bricks",
+        "comparator": "fired clay bricks",
+        "outcome": "indoor sound level",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "indoor sound level"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V108-1",
+          "text": "For test cabins, day-14 indoor sound level estimates for compressed earth bricks versus fired clay bricks were too imprecise to establish a change.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "test cabins",
+            "intervention": "compressed earth bricks",
+            "comparator": "fired clay bricks",
+            "outcome": "indoor sound level",
+            "timeframe": "day 14",
+            "polarity": "positive",
+            "required_components": [
+              "indoor sound level"
+            ]
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V109",
+      "category": "qualified_support",
+      "claim": "In aquaculture tanks, the reported day-14 point estimate for oxygen saturation under porous diffusers was 85, compared with 73 under open pipes.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "aquaculture tanks",
+        "intervention": "porous diffusers",
+        "comparator": "open pipes",
+        "outcome": "oxygen saturation",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "oxygen saturation"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V109-1",
+          "text": "The day-14 estimate for aquaculture tanks was 85 with porous diffusers versus 73 with open pipes; the uncertainty interval was wide for oxygen saturation.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "aquaculture tanks",
+            "intervention": "porous diffusers",
+            "comparator": "open pipes",
+            "outcome": "oxygen saturation",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V110",
+      "category": "qualified_refutation",
+      "claim": "In aquaculture tanks, day-14 oxygen saturation under porous diffusers was reported as 62, compared with 73 under open pipes.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "aquaculture tanks",
+        "intervention": "porous diffusers",
+        "comparator": "open pipes",
+        "outcome": "oxygen saturation",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "oxygen saturation"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V110-1",
+          "text": "At day 14, aquaculture tanks receiving porous diffusers recorded oxygen saturation of 85; the open pipes comparison recorded 73 on the same scale. The estimate is imprecise, but 62 was not the reported point estimate.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "aquaculture tanks",
+            "intervention": "porous diffusers",
+            "comparator": "open pipes",
+            "outcome": "oxygen saturation",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V111",
+      "category": "compound",
+      "claim": "In aquaculture tanks, porous diffusers increased oxygen saturation and altered water turbidity compared with open pipes at day 14.",
+      "proposed_verdict": "NEI",
+      "rationale": "The primary endpoint is covered, while the second required conjunct is unestablished.",
+      "claim_scope": {
+        "population": "aquaculture tanks",
+        "intervention": "porous diffusers",
+        "comparator": "open pipes",
+        "outcome": "oxygen saturation",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "oxygen saturation",
+          "water turbidity"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V111-1",
+          "text": "At day 14, aquaculture tanks receiving porous diffusers recorded oxygen saturation of 85; the open pipes comparison recorded 73 on the same scale.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "aquaculture tanks",
+            "intervention": "porous diffusers",
+            "comparator": "open pipes",
+            "outcome": "oxygen saturation",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V111-2",
+          "text": "Technicians recorded water turbidity before exposure in aquaculture tanks; no day-14 values were reported.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "aquaculture tanks",
+            "outcome": "water turbidity",
+            "timeframe": "before exposure"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V111-1",
+            "V111-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V112",
+      "category": "negated_support",
+      "claim": "In quarry faces, day-14 point coverage under photogrammetric survey did not equal the value 65 under the comparison with manual survey.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "quarry faces",
+        "intervention": "photogrammetric survey",
+        "comparator": "manual survey",
+        "outcome": "point coverage",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "point coverage"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V112-1",
+          "text": "At day 14, quarry faces receiving photogrammetric survey recorded point coverage of 94; the manual survey comparison recorded 76 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "quarry faces",
+            "intervention": "photogrammetric survey",
+            "comparator": "manual survey",
+            "outcome": "point coverage",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V113",
+      "category": "negated_refutation",
+      "claim": "In quarry faces, photogrammetric survey did not produce a day-14 point coverage value of 94 relative to the manual survey arm.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "quarry faces",
+        "intervention": "photogrammetric survey",
+        "comparator": "manual survey",
+        "outcome": "point coverage",
+        "timeframe": "day 14",
+        "polarity": "negative",
+        "required_components": [
+          "point coverage"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V113-1",
+          "text": "At day 14, quarry faces receiving photogrammetric survey recorded point coverage of 94; the manual survey comparison recorded 76 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "quarry faces",
+            "intervention": "photogrammetric survey",
+            "comparator": "manual survey",
+            "outcome": "point coverage",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V114",
+      "category": "comparable_conflict",
+      "claim": "Under the matched day-14 protocol, photogrammetric survey consistently increased point coverage in quarry faces relative to manual survey.",
+      "proposed_verdict": "NEI",
+      "rationale": "Matched replicate directions disagree. Operational case rule treats unresolved opposing evidence as NEI.",
+      "claim_scope": {
+        "population": "quarry faces",
+        "intervention": "photogrammetric survey",
+        "comparator": "manual survey",
+        "outcome": "point coverage",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "point coverage"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V114-1",
+          "text": "Matched protocol, first replicate: At day 14, quarry faces receiving photogrammetric survey recorded point coverage of 94; the manual survey comparison recorded 76 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "quarry faces",
+            "intervention": "photogrammetric survey",
+            "comparator": "manual survey",
+            "outcome": "point coverage",
+            "timeframe": "day 14"
+          }
+        },
+        {
+          "id": "V114-2",
+          "text": "Matched protocol, second replicate: At day 14, quarry faces receiving photogrammetric survey recorded point coverage of 65; the manual survey comparison recorded 76 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "quarry faces",
+            "intervention": "photogrammetric survey",
+            "comparator": "manual survey",
+            "outcome": "point coverage",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V114-1",
+            "V114-2"
+          ],
+          "proposed_relation": "comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V115",
+      "category": "direct_support",
+      "claim": "At day 14, industrial carts using spring suspension had vertical vibration of 8, compared with 15 under rigid axles.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "industrial carts",
+        "intervention": "spring suspension",
+        "comparator": "rigid axles",
+        "outcome": "vertical vibration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "vertical vibration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V115-1",
+          "text": "At day 14, industrial carts receiving spring suspension recorded vertical vibration of 8; the rigid axles comparison recorded 15 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "industrial carts",
+            "intervention": "spring suspension",
+            "comparator": "rigid axles",
+            "outcome": "vertical vibration",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V116",
+      "category": "direct_refutation",
+      "claim": "In industrial carts, day-14 vertical vibration under spring suspension was reported as 21, compared with 15 under rigid axles.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "industrial carts",
+        "intervention": "spring suspension",
+        "comparator": "rigid axles",
+        "outcome": "vertical vibration",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "vertical vibration"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V116-1",
+          "text": "At day 14, industrial carts receiving spring suspension recorded vertical vibration of 8; the rigid axles comparison recorded 15 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "industrial carts",
+            "intervention": "spring suspension",
+            "comparator": "rigid axles",
+            "outcome": "vertical vibration",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V117",
+      "category": "non_comparable_opposition",
+      "claim": "Relative to rigid axles, spring suspension produced a confirmed change in rolling resistance by day 14 in industrial carts.",
+      "proposed_verdict": "NEI",
+      "rationale": "The opposing trends describe different times and neither measures day 14.",
+      "claim_scope": {
+        "population": "industrial carts",
+        "intervention": "spring suspension",
+        "comparator": "rigid axles",
+        "outcome": "rolling resistance",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "rolling resistance"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V117-1",
+          "text": "At day 2 in industrial carts, rolling resistance increased under spring suspension versus rigid axles.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "industrial carts",
+            "intervention": "spring suspension",
+            "comparator": "rigid axles",
+            "outcome": "rolling resistance",
+            "timeframe": "day 2",
+            "polarity": "positive",
+            "required_components": [
+              "rolling resistance"
+            ]
+          }
+        },
+        {
+          "id": "V117-2",
+          "text": "At day 30 in industrial carts, rolling resistance decreased under spring suspension versus rigid axles.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "industrial carts",
+            "intervention": "spring suspension",
+            "comparator": "rigid axles",
+            "outcome": "rolling resistance",
+            "timeframe": "day 30",
+            "polarity": "positive",
+            "required_components": [
+              "rolling resistance"
+            ]
+          }
+        }
+      ],
+      "comparability": [
+        {
+          "evidence_ids": [
+            "V117-1",
+            "V117-2"
+          ],
+          "proposed_relation": "non_comparable"
+        }
+      ],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V118",
+      "category": "direct_support",
+      "claim": "At day 14, clay specimens using microwave drying had drying time of 27, compared with 44 under warm-air drying.",
+      "proposed_verdict": "SUPPORTED",
+      "rationale": "The measured value or point estimate directly supports the carefully scoped claim.",
+      "claim_scope": {
+        "population": "clay specimens",
+        "intervention": "microwave drying",
+        "comparator": "warm-air drying",
+        "outcome": "drying time",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "drying time"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V118-1",
+          "text": "At day 14, clay specimens receiving microwave drying recorded drying time of 27; the warm-air drying comparison recorded 44 on the same scale.",
+          "proposed": "SUPPORTED",
+          "scope": {
+            "population": "clay specimens",
+            "intervention": "microwave drying",
+            "comparator": "warm-air drying",
+            "outcome": "drying time",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V119",
+      "category": "direct_refutation",
+      "claim": "In clay specimens, day-14 drying time under microwave drying was reported as 53, compared with 44 under warm-air drying.",
+      "proposed_verdict": "REFUTED",
+      "rationale": "The same population, treatment, comparison, outcome and timepoint has an explicitly incompatible reported value.",
+      "claim_scope": {
+        "population": "clay specimens",
+        "intervention": "microwave drying",
+        "comparator": "warm-air drying",
+        "outcome": "drying time",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "drying time"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V119-1",
+          "text": "At day 14, clay specimens receiving microwave drying recorded drying time of 27; the warm-air drying comparison recorded 44 on the same scale.",
+          "proposed": "REFUTED",
+          "scope": {
+            "population": "clay specimens",
+            "intervention": "microwave drying",
+            "comparator": "warm-air drying",
+            "outcome": "drying time",
+            "timeframe": "day 14"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    },
+    {
+      "id": "V120",
+      "category": "irrelevant",
+      "claim": "Relative to warm-air drying, microwave drying produced a confirmed change in fracture toughness by day 14 in clay specimens.",
+      "proposed_verdict": "NEI",
+      "rationale": "The other study does not address any material part of the claim.",
+      "claim_scope": {
+        "population": "clay specimens",
+        "intervention": "microwave drying",
+        "comparator": "warm-air drying",
+        "outcome": "fracture toughness",
+        "timeframe": "day 14",
+        "polarity": "positive",
+        "required_components": [
+          "fracture toughness"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "V120-1",
+          "text": "A separate field report counted 52 nesting birds along a river transect.",
+          "proposed": "NEI",
+          "scope": {
+            "population": "nesting birds",
+            "outcome": "bird count"
+          }
+        }
+      ],
+      "comparability": [],
+      "provenance": "Synthetic controlled experiment, authored for Phase 3. No real findings claimed.",
+      "human_review_status": "awaiting_review"
+    }
+  ]
+}

@@ -1,0 +1,2438 @@
+{
+  "method": "Cached BGE-M3, normalized cosine, claim text only. 0.85 is a review trigger, not a duplicate label.",
+  "status": "nearest-neighbor screening only; human duplicate adjudication pending",
+  "sources": {
+    "phase2": {
+      "reference_count": 60,
+      "exact_matches": [],
+      "at_or_above_review_threshold": 0,
+      "max_cosine": 0.5914168357849121,
+      "nearest": [
+        {
+          "case_id": "V001",
+          "nearest_reference_id": "D046",
+          "cosine": 0.4290589392185211
+        },
+        {
+          "case_id": "V002",
+          "nearest_reference_id": "D046",
+          "cosine": 0.409513384103775
+        },
+        {
+          "case_id": "V003",
+          "nearest_reference_id": "D007",
+          "cosine": 0.47152987122535706
+        },
+        {
+          "case_id": "V004",
+          "nearest_reference_id": "D007",
+          "cosine": 0.45837220549583435
+        },
+        {
+          "case_id": "V005",
+          "nearest_reference_id": "D007",
+          "cosine": 0.4470282793045044
+        },
+        {
+          "case_id": "V006",
+          "nearest_reference_id": "D007",
+          "cosine": 0.5073940753936768
+        },
+        {
+          "case_id": "V007",
+          "nearest_reference_id": "D048",
+          "cosine": 0.5018553137779236
+        },
+        {
+          "case_id": "V008",
+          "nearest_reference_id": "D048",
+          "cosine": 0.47746798396110535
+        },
+        {
+          "case_id": "V009",
+          "nearest_reference_id": "D060",
+          "cosine": 0.5914168357849121
+        },
+        {
+          "case_id": "V010",
+          "nearest_reference_id": "D032",
+          "cosine": 0.48282063007354736
+        },
+        {
+          "case_id": "V011",
+          "nearest_reference_id": "D007",
+          "cosine": 0.4403524696826935
+        },
+        {
+          "case_id": "V012",
+          "nearest_reference_id": "D007",
+          "cosine": 0.5042828321456909
+        },
+        {
+          "case_id": "V013",
+          "nearest_reference_id": "D007",
+          "cosine": 0.43707728385925293
+        },
+        {
+          "case_id": "V014",
+          "nearest_reference_id": "D007",
+          "cosine": 0.4486798048019409
+        },
+        {
+          "case_id": "V015",
+          "nearest_reference_id": "D045",
+          "cosine": 0.514706552028656
+        },
+        {
+          "case_id": "V016",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4595799744129181
+        },
+        {
+          "case_id": "V017",
+          "nearest_reference_id": "D032",
+          "cosine": 0.47519823908805847
+        },
+        {
+          "case_id": "V018",
+          "nearest_reference_id": "D032",
+          "cosine": 0.508637547492981
+        },
+        {
+          "case_id": "V019",
+          "nearest_reference_id": "D006",
+          "cosine": 0.4740604758262634
+        },
+        {
+          "case_id": "V020",
+          "nearest_reference_id": "D032",
+          "cosine": 0.42962875962257385
+        },
+        {
+          "case_id": "V021",
+          "nearest_reference_id": "D048",
+          "cosine": 0.471182256937027
+        },
+        {
+          "case_id": "V022",
+          "nearest_reference_id": "D056",
+          "cosine": 0.484775573015213
+        },
+        {
+          "case_id": "V023",
+          "nearest_reference_id": "D056",
+          "cosine": 0.4661824107170105
+        },
+        {
+          "case_id": "V024",
+          "nearest_reference_id": "D046",
+          "cosine": 0.5351768732070923
+        },
+        {
+          "case_id": "V025",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4503610134124756
+        },
+        {
+          "case_id": "V026",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4692513346672058
+        },
+        {
+          "case_id": "V027",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5317182540893555
+        },
+        {
+          "case_id": "V028",
+          "nearest_reference_id": "D007",
+          "cosine": 0.4509429931640625
+        },
+        {
+          "case_id": "V029",
+          "nearest_reference_id": "D048",
+          "cosine": 0.49289798736572266
+        },
+        {
+          "case_id": "V030",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5453813076019287
+        },
+        {
+          "case_id": "V031",
+          "nearest_reference_id": "D007",
+          "cosine": 0.46075499057769775
+        },
+        {
+          "case_id": "V032",
+          "nearest_reference_id": "D007",
+          "cosine": 0.4451918601989746
+        },
+        {
+          "case_id": "V033",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5110960006713867
+        },
+        {
+          "case_id": "V034",
+          "nearest_reference_id": "D045",
+          "cosine": 0.5306188464164734
+        },
+        {
+          "case_id": "V035",
+          "nearest_reference_id": "D045",
+          "cosine": 0.4819740056991577
+        },
+        {
+          "case_id": "V036",
+          "nearest_reference_id": "D045",
+          "cosine": 0.5328567624092102
+        },
+        {
+          "case_id": "V037",
+          "nearest_reference_id": "D032",
+          "cosine": 0.44965142011642456
+        },
+        {
+          "case_id": "V038",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4632844030857086
+        },
+        {
+          "case_id": "V039",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5121319890022278
+        },
+        {
+          "case_id": "V040",
+          "nearest_reference_id": "D007",
+          "cosine": 0.475065678358078
+        },
+        {
+          "case_id": "V041",
+          "nearest_reference_id": "D027",
+          "cosine": 0.486770898103714
+        },
+        {
+          "case_id": "V042",
+          "nearest_reference_id": "D007",
+          "cosine": 0.536191463470459
+        },
+        {
+          "case_id": "V043",
+          "nearest_reference_id": "D060",
+          "cosine": 0.4867880344390869
+        },
+        {
+          "case_id": "V044",
+          "nearest_reference_id": "D048",
+          "cosine": 0.46655312180519104
+        },
+        {
+          "case_id": "V045",
+          "nearest_reference_id": "D060",
+          "cosine": 0.537502110004425
+        },
+        {
+          "case_id": "V046",
+          "nearest_reference_id": "D043",
+          "cosine": 0.5128225684165955
+        },
+        {
+          "case_id": "V047",
+          "nearest_reference_id": "D043",
+          "cosine": 0.4810364842414856
+        },
+        {
+          "case_id": "V048",
+          "nearest_reference_id": "D043",
+          "cosine": 0.5376201868057251
+        },
+        {
+          "case_id": "V049",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4299318790435791
+        },
+        {
+          "case_id": "V050",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4588961601257324
+        },
+        {
+          "case_id": "V051",
+          "nearest_reference_id": "D039",
+          "cosine": 0.4910874664783478
+        },
+        {
+          "case_id": "V052",
+          "nearest_reference_id": "D028",
+          "cosine": 0.3957892656326294
+        },
+        {
+          "case_id": "V053",
+          "nearest_reference_id": "D054",
+          "cosine": 0.4262184500694275
+        },
+        {
+          "case_id": "V054",
+          "nearest_reference_id": "D046",
+          "cosine": 0.5077119469642639
+        },
+        {
+          "case_id": "V055",
+          "nearest_reference_id": "D048",
+          "cosine": 0.49874740839004517
+        },
+        {
+          "case_id": "V056",
+          "nearest_reference_id": "D048",
+          "cosine": 0.4733666181564331
+        },
+        {
+          "case_id": "V057",
+          "nearest_reference_id": "D048",
+          "cosine": 0.5206045508384705
+        },
+        {
+          "case_id": "V058",
+          "nearest_reference_id": "D048",
+          "cosine": 0.4581989645957947
+        },
+        {
+          "case_id": "V059",
+          "nearest_reference_id": "D048",
+          "cosine": 0.43560361862182617
+        },
+        {
+          "case_id": "V060",
+          "nearest_reference_id": "D023",
+          "cosine": 0.511624276638031
+        },
+        {
+          "case_id": "V061",
+          "nearest_reference_id": "D032",
+          "cosine": 0.456062376499176
+        },
+        {
+          "case_id": "V062",
+          "nearest_reference_id": "D032",
+          "cosine": 0.46583572030067444
+        },
+        {
+          "case_id": "V063",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5424596667289734
+        },
+        {
+          "case_id": "V064",
+          "nearest_reference_id": "D048",
+          "cosine": 0.43905994296073914
+        },
+        {
+          "case_id": "V065",
+          "nearest_reference_id": "D050",
+          "cosine": 0.46803808212280273
+        },
+        {
+          "case_id": "V066",
+          "nearest_reference_id": "D034",
+          "cosine": 0.569351315498352
+        },
+        {
+          "case_id": "V067",
+          "nearest_reference_id": "D048",
+          "cosine": 0.46960222721099854
+        },
+        {
+          "case_id": "V068",
+          "nearest_reference_id": "D048",
+          "cosine": 0.4466172754764557
+        },
+        {
+          "case_id": "V069",
+          "nearest_reference_id": "D007",
+          "cosine": 0.5030308961868286
+        },
+        {
+          "case_id": "V070",
+          "nearest_reference_id": "D048",
+          "cosine": 0.47705623507499695
+        },
+        {
+          "case_id": "V071",
+          "nearest_reference_id": "D048",
+          "cosine": 0.44815847277641296
+        },
+        {
+          "case_id": "V072",
+          "nearest_reference_id": "D048",
+          "cosine": 0.5196000337600708
+        },
+        {
+          "case_id": "V073",
+          "nearest_reference_id": "D016",
+          "cosine": 0.4503541886806488
+        },
+        {
+          "case_id": "V074",
+          "nearest_reference_id": "D046",
+          "cosine": 0.443439781665802
+        },
+        {
+          "case_id": "V075",
+          "nearest_reference_id": "D060",
+          "cosine": 0.5208694934844971
+        },
+        {
+          "case_id": "V076",
+          "nearest_reference_id": "D048",
+          "cosine": 0.42733392119407654
+        },
+        {
+          "case_id": "V077",
+          "nearest_reference_id": "D030",
+          "cosine": 0.45817771553993225
+        },
+        {
+          "case_id": "V078",
+          "nearest_reference_id": "D045",
+          "cosine": 0.4937952756881714
+        },
+        {
+          "case_id": "V079",
+          "nearest_reference_id": "D007",
+          "cosine": 0.49422624707221985
+        },
+        {
+          "case_id": "V080",
+          "nearest_reference_id": "D007",
+          "cosine": 0.46752941608428955
+        },
+        {
+          "case_id": "V081",
+          "nearest_reference_id": "D007",
+          "cosine": 0.546013355255127
+        },
+        {
+          "case_id": "V082",
+          "nearest_reference_id": "D046",
+          "cosine": 0.5080788731575012
+        },
+        {
+          "case_id": "V083",
+          "nearest_reference_id": "D056",
+          "cosine": 0.47946444153785706
+        },
+        {
+          "case_id": "V084",
+          "nearest_reference_id": "D046",
+          "cosine": 0.5712286233901978
+        },
+        {
+          "case_id": "V085",
+          "nearest_reference_id": "D046",
+          "cosine": 0.4444904029369354
+        },
+        {
+          "case_id": "V086",
+          "nearest_reference_id": "D056",
+          "cosine": 0.4438965320587158
+        },
+        {
+          "case_id": "V087",
+          "nearest_reference_id": "D048",
+          "cosine": 0.5166563987731934
+        },
+        {
+          "case_id": "V088",
+          "nearest_reference_id": "D004",
+          "cosine": 0.4260454773902893
+        },
+        {
+          "case_id": "V089",
+          "nearest_reference_id": "D051",
+          "cosine": 0.4671975374221802
+        },
+        {
+          "case_id": "V090",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5060096383094788
+        },
+        {
+          "case_id": "V091",
+          "nearest_reference_id": "D047",
+          "cosine": 0.4594429135322571
+        },
+        {
+          "case_id": "V092",
+          "nearest_reference_id": "D039",
+          "cosine": 0.4438630938529968
+        },
+        {
+          "case_id": "V093",
+          "nearest_reference_id": "D045",
+          "cosine": 0.4822746813297272
+        },
+        {
+          "case_id": "V094",
+          "nearest_reference_id": "D032",
+          "cosine": 0.48941779136657715
+        },
+        {
+          "case_id": "V095",
+          "nearest_reference_id": "D032",
+          "cosine": 0.46663546562194824
+        },
+        {
+          "case_id": "V096",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5035361051559448
+        },
+        {
+          "case_id": "V097",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4407644271850586
+        },
+        {
+          "case_id": "V098",
+          "nearest_reference_id": "D032",
+          "cosine": 0.4329717457294464
+        },
+        {
+          "case_id": "V099",
+          "nearest_reference_id": "D032",
+          "cosine": 0.48436471819877625
+        },
+        {
+          "case_id": "V100",
+          "nearest_reference_id": "D050",
+          "cosine": 0.4185245931148529
+        },
+        {
+          "case_id": "V101",
+          "nearest_reference_id": "D051",
+          "cosine": 0.5175557732582092
+        },
+        {
+          "case_id": "V102",
+          "nearest_reference_id": "D007",
+          "cosine": 0.5250144004821777
+        },
+        {
+          "case_id": "V103",
+          "nearest_reference_id": "D032",
+          "cosine": 0.5068692564964294
+        },
+        {
+          "case_id": "V104",
+          "nearest_reference_id": "D032",
+          "cosine": 0.46283113956451416
+        },
+        {
+          "case_id": "V105",
+          "nearest_reference_id": "D032",
+          "cosine": 0.516513466835022
+        },
+        {
+          "case_id": "V106",
+          "nearest_reference_id": "D007",
+          "cosine": 0.530860424041748
+        },
+        {
+          "case_id": "V107",
+          "nearest_reference_id": "D007",
+          "cosine": 0.5165687203407288
+        },
+        {
+          "case_id": "V108",
+          "nearest_reference_id": "D032",
+          "cosine": 0.533236026763916
+        },
+        {
+          "case_id": "V109",
+          "nearest_reference_id": "D016",
+          "cosine": 0.43697500228881836
+        },
+        {
+          "case_id": "V110",
+          "nearest_reference_id": "D008",
+          "cosine": 0.43992090225219727
+        },
+        {
+          "case_id": "V111",
+          "nearest_reference_id": "D045",
+          "cosine": 0.488125205039978
+        },
+        {
+          "case_id": "V112",
+          "nearest_reference_id": "D016",
+          "cosine": 0.4391493797302246
+        },
+        {
+          "case_id": "V113",
+          "nearest_reference_id": "D016",
+          "cosine": 0.4562003016471863
+        },
+        {
+          "case_id": "V114",
+          "nearest_reference_id": "D046",
+          "cosine": 0.5304887294769287
+        },
+        {
+          "case_id": "V115",
+          "nearest_reference_id": "D037",
+          "cosine": 0.4698639214038849
+        },
+        {
+          "case_id": "V116",
+          "nearest_reference_id": "D008",
+          "cosine": 0.4333033859729767
+        },
+        {
+          "case_id": "V117",
+          "nearest_reference_id": "D034",
+          "cosine": 0.5585405826568604
+        },
+        {
+          "case_id": "V118",
+          "nearest_reference_id": "D048",
+          "cosine": 0.4612615406513214
+        },
+        {
+          "case_id": "V119",
+          "nearest_reference_id": "D048",
+          "cosine": 0.44315579533576965
+        },
+        {
+          "case_id": "V120",
+          "nearest_reference_id": "D031",
+          "cosine": 0.5506179332733154
+        }
+      ]
+    },
+    "scifact_train": {
+      "reference_count": 809,
+      "exact_matches": [],
+      "at_or_above_review_threshold": 0,
+      "max_cosine": 0.5376560091972351,
+      "nearest": [
+        {
+          "case_id": "V001",
+          "nearest_reference_id": "776",
+          "cosine": 0.45418766140937805
+        },
+        {
+          "case_id": "V002",
+          "nearest_reference_id": "774",
+          "cosine": 0.45351046323776245
+        },
+        {
+          "case_id": "V003",
+          "nearest_reference_id": "609",
+          "cosine": 0.4993430972099304
+        },
+        {
+          "case_id": "V004",
+          "nearest_reference_id": "717",
+          "cosine": 0.47604817152023315
+        },
+        {
+          "case_id": "V005",
+          "nearest_reference_id": "121",
+          "cosine": 0.4687460958957672
+        },
+        {
+          "case_id": "V006",
+          "nearest_reference_id": "504",
+          "cosine": 0.47179707884788513
+        },
+        {
+          "case_id": "V007",
+          "nearest_reference_id": "313",
+          "cosine": 0.4851231276988983
+        },
+        {
+          "case_id": "V008",
+          "nearest_reference_id": "1401",
+          "cosine": 0.46500855684280396
+        },
+        {
+          "case_id": "V009",
+          "nearest_reference_id": "175",
+          "cosine": 0.533033013343811
+        },
+        {
+          "case_id": "V010",
+          "nearest_reference_id": "357",
+          "cosine": 0.46246618032455444
+        },
+        {
+          "case_id": "V011",
+          "nearest_reference_id": "357",
+          "cosine": 0.4399343430995941
+        },
+        {
+          "case_id": "V012",
+          "nearest_reference_id": "632",
+          "cosine": 0.5006013512611389
+        },
+        {
+          "case_id": "V013",
+          "nearest_reference_id": "175",
+          "cosine": 0.4594995081424713
+        },
+        {
+          "case_id": "V014",
+          "nearest_reference_id": "175",
+          "cosine": 0.4688034653663635
+        },
+        {
+          "case_id": "V015",
+          "nearest_reference_id": "504",
+          "cosine": 0.49698659777641296
+        },
+        {
+          "case_id": "V016",
+          "nearest_reference_id": "313",
+          "cosine": 0.4989525079727173
+        },
+        {
+          "case_id": "V017",
+          "nearest_reference_id": "313",
+          "cosine": 0.4948440492153168
+        },
+        {
+          "case_id": "V018",
+          "nearest_reference_id": "1235",
+          "cosine": 0.4682875871658325
+        },
+        {
+          "case_id": "V019",
+          "nearest_reference_id": "1098",
+          "cosine": 0.47203370928764343
+        },
+        {
+          "case_id": "V020",
+          "nearest_reference_id": "1098",
+          "cosine": 0.4474118947982788
+        },
+        {
+          "case_id": "V021",
+          "nearest_reference_id": "204",
+          "cosine": 0.4887353777885437
+        },
+        {
+          "case_id": "V022",
+          "nearest_reference_id": "461",
+          "cosine": 0.46226099133491516
+        },
+        {
+          "case_id": "V023",
+          "nearest_reference_id": "461",
+          "cosine": 0.45597249269485474
+        },
+        {
+          "case_id": "V024",
+          "nearest_reference_id": "461",
+          "cosine": 0.4951097369194031
+        },
+        {
+          "case_id": "V025",
+          "nearest_reference_id": "942",
+          "cosine": 0.47781360149383545
+        },
+        {
+          "case_id": "V026",
+          "nearest_reference_id": "1391",
+          "cosine": 0.47252270579338074
+        },
+        {
+          "case_id": "V027",
+          "nearest_reference_id": "562",
+          "cosine": 0.48794275522232056
+        },
+        {
+          "case_id": "V028",
+          "nearest_reference_id": "121",
+          "cosine": 0.499653160572052
+        },
+        {
+          "case_id": "V029",
+          "nearest_reference_id": "1323",
+          "cosine": 0.5181698799133301
+        },
+        {
+          "case_id": "V030",
+          "nearest_reference_id": "620",
+          "cosine": 0.5179930925369263
+        },
+        {
+          "case_id": "V031",
+          "nearest_reference_id": "391",
+          "cosine": 0.44933009147644043
+        },
+        {
+          "case_id": "V032",
+          "nearest_reference_id": "337",
+          "cosine": 0.45386749505996704
+        },
+        {
+          "case_id": "V033",
+          "nearest_reference_id": "609",
+          "cosine": 0.4919154942035675
+        },
+        {
+          "case_id": "V034",
+          "nearest_reference_id": "562",
+          "cosine": 0.4853588342666626
+        },
+        {
+          "case_id": "V035",
+          "nearest_reference_id": "562",
+          "cosine": 0.4756457805633545
+        },
+        {
+          "case_id": "V036",
+          "nearest_reference_id": "562",
+          "cosine": 0.5376560091972351
+        },
+        {
+          "case_id": "V037",
+          "nearest_reference_id": "19",
+          "cosine": 0.42950236797332764
+        },
+        {
+          "case_id": "V038",
+          "nearest_reference_id": "20",
+          "cosine": 0.4396148920059204
+        },
+        {
+          "case_id": "V039",
+          "nearest_reference_id": "562",
+          "cosine": 0.4493018388748169
+        },
+        {
+          "case_id": "V040",
+          "nearest_reference_id": "174",
+          "cosine": 0.47519996762275696
+        },
+        {
+          "case_id": "V041",
+          "nearest_reference_id": "1323",
+          "cosine": 0.4936505854129791
+        },
+        {
+          "case_id": "V042",
+          "nearest_reference_id": "620",
+          "cosine": 0.5272567868232727
+        },
+        {
+          "case_id": "V043",
+          "nearest_reference_id": "313",
+          "cosine": 0.4417794346809387
+        },
+        {
+          "case_id": "V044",
+          "nearest_reference_id": "313",
+          "cosine": 0.44015562534332275
+        },
+        {
+          "case_id": "V045",
+          "nearest_reference_id": "167",
+          "cosine": 0.4875991940498352
+        },
+        {
+          "case_id": "V046",
+          "nearest_reference_id": "1288",
+          "cosine": 0.48178625106811523
+        },
+        {
+          "case_id": "V047",
+          "nearest_reference_id": "1098",
+          "cosine": 0.49171024560928345
+        },
+        {
+          "case_id": "V048",
+          "nearest_reference_id": "1098",
+          "cosine": 0.5224161744117737
+        },
+        {
+          "case_id": "V049",
+          "nearest_reference_id": "1315",
+          "cosine": 0.4698653221130371
+        },
+        {
+          "case_id": "V050",
+          "nearest_reference_id": "357",
+          "cosine": 0.4738052189350128
+        },
+        {
+          "case_id": "V051",
+          "nearest_reference_id": "357",
+          "cosine": 0.5186307430267334
+        },
+        {
+          "case_id": "V052",
+          "nearest_reference_id": "1372",
+          "cosine": 0.4671970009803772
+        },
+        {
+          "case_id": "V053",
+          "nearest_reference_id": "1372",
+          "cosine": 0.5018322467803955
+        },
+        {
+          "case_id": "V054",
+          "nearest_reference_id": "1053",
+          "cosine": 0.4814668893814087
+        },
+        {
+          "case_id": "V055",
+          "nearest_reference_id": "938",
+          "cosine": 0.5138611793518066
+        },
+        {
+          "case_id": "V056",
+          "nearest_reference_id": "938",
+          "cosine": 0.5048971772193909
+        },
+        {
+          "case_id": "V057",
+          "nearest_reference_id": "611",
+          "cosine": 0.4970332682132721
+        },
+        {
+          "case_id": "V058",
+          "nearest_reference_id": "313",
+          "cosine": 0.44654181599617004
+        },
+        {
+          "case_id": "V059",
+          "nearest_reference_id": "352",
+          "cosine": 0.4533693492412567
+        },
+        {
+          "case_id": "V060",
+          "nearest_reference_id": "1145",
+          "cosine": 0.4651179313659668
+        },
+        {
+          "case_id": "V061",
+          "nearest_reference_id": "337",
+          "cosine": 0.48544496297836304
+        },
+        {
+          "case_id": "V062",
+          "nearest_reference_id": "337",
+          "cosine": 0.4914677143096924
+        },
+        {
+          "case_id": "V063",
+          "nearest_reference_id": "337",
+          "cosine": 0.514029860496521
+        },
+        {
+          "case_id": "V064",
+          "nearest_reference_id": "104",
+          "cosine": 0.4892914295196533
+        },
+        {
+          "case_id": "V065",
+          "nearest_reference_id": "104",
+          "cosine": 0.5263696312904358
+        },
+        {
+          "case_id": "V066",
+          "nearest_reference_id": "221",
+          "cosine": 0.5038570761680603
+        },
+        {
+          "case_id": "V067",
+          "nearest_reference_id": "1360",
+          "cosine": 0.4559563994407654
+        },
+        {
+          "case_id": "V068",
+          "nearest_reference_id": "1360",
+          "cosine": 0.4774818420410156
+        },
+        {
+          "case_id": "V069",
+          "nearest_reference_id": "1360",
+          "cosine": 0.5019786357879639
+        },
+        {
+          "case_id": "V070",
+          "nearest_reference_id": "309",
+          "cosine": 0.48287156224250793
+        },
+        {
+          "case_id": "V071",
+          "nearest_reference_id": "272",
+          "cosine": 0.4552673101425171
+        },
+        {
+          "case_id": "V072",
+          "nearest_reference_id": "122",
+          "cosine": 0.4828076660633087
+        },
+        {
+          "case_id": "V073",
+          "nearest_reference_id": "1340",
+          "cosine": 0.468004047870636
+        },
+        {
+          "case_id": "V074",
+          "nearest_reference_id": "1340",
+          "cosine": 0.45715826749801636
+        },
+        {
+          "case_id": "V075",
+          "nearest_reference_id": "620",
+          "cosine": 0.5142191052436829
+        },
+        {
+          "case_id": "V076",
+          "nearest_reference_id": "682",
+          "cosine": 0.4630962014198303
+        },
+        {
+          "case_id": "V077",
+          "nearest_reference_id": "682",
+          "cosine": 0.468246728181839
+        },
+        {
+          "case_id": "V078",
+          "nearest_reference_id": "473",
+          "cosine": 0.497644305229187
+        },
+        {
+          "case_id": "V079",
+          "nearest_reference_id": "1407",
+          "cosine": 0.4510878920555115
+        },
+        {
+          "case_id": "V080",
+          "nearest_reference_id": "358",
+          "cosine": 0.46558424830436707
+        },
+        {
+          "case_id": "V081",
+          "nearest_reference_id": "175",
+          "cosine": 0.49954402446746826
+        },
+        {
+          "case_id": "V082",
+          "nearest_reference_id": "1315",
+          "cosine": 0.47747617959976196
+        },
+        {
+          "case_id": "V083",
+          "nearest_reference_id": "1315",
+          "cosine": 0.4967223107814789
+        },
+        {
+          "case_id": "V084",
+          "nearest_reference_id": "323",
+          "cosine": 0.5064384937286377
+        },
+        {
+          "case_id": "V085",
+          "nearest_reference_id": "916",
+          "cosine": 0.46927154064178467
+        },
+        {
+          "case_id": "V086",
+          "nearest_reference_id": "316",
+          "cosine": 0.48092883825302124
+        },
+        {
+          "case_id": "V087",
+          "nearest_reference_id": "562",
+          "cosine": 0.5154237747192383
+        },
+        {
+          "case_id": "V088",
+          "nearest_reference_id": "121",
+          "cosine": 0.45003896951675415
+        },
+        {
+          "case_id": "V089",
+          "nearest_reference_id": "121",
+          "cosine": 0.4345446825027466
+        },
+        {
+          "case_id": "V090",
+          "nearest_reference_id": "562",
+          "cosine": 0.5047290325164795
+        },
+        {
+          "case_id": "V091",
+          "nearest_reference_id": "357",
+          "cosine": 0.4720751643180847
+        },
+        {
+          "case_id": "V092",
+          "nearest_reference_id": "357",
+          "cosine": 0.4973706305027008
+        },
+        {
+          "case_id": "V093",
+          "nearest_reference_id": "562",
+          "cosine": 0.48655781149864197
+        },
+        {
+          "case_id": "V094",
+          "nearest_reference_id": "352",
+          "cosine": 0.45713555812835693
+        },
+        {
+          "case_id": "V095",
+          "nearest_reference_id": "352",
+          "cosine": 0.4532238841056824
+        },
+        {
+          "case_id": "V096",
+          "nearest_reference_id": "461",
+          "cosine": 0.46990907192230225
+        },
+        {
+          "case_id": "V097",
+          "nearest_reference_id": "1315",
+          "cosine": 0.5115224123001099
+        },
+        {
+          "case_id": "V098",
+          "nearest_reference_id": "1315",
+          "cosine": 0.506027102470398
+        },
+        {
+          "case_id": "V099",
+          "nearest_reference_id": "382",
+          "cosine": 0.49680593609809875
+        },
+        {
+          "case_id": "V100",
+          "nearest_reference_id": "34",
+          "cosine": 0.44671598076820374
+        },
+        {
+          "case_id": "V101",
+          "nearest_reference_id": "688",
+          "cosine": 0.4811990261077881
+        },
+        {
+          "case_id": "V102",
+          "nearest_reference_id": "620",
+          "cosine": 0.5150936841964722
+        },
+        {
+          "case_id": "V103",
+          "nearest_reference_id": "174",
+          "cosine": 0.47217634320259094
+        },
+        {
+          "case_id": "V104",
+          "nearest_reference_id": "174",
+          "cosine": 0.466364324092865
+        },
+        {
+          "case_id": "V105",
+          "nearest_reference_id": "175",
+          "cosine": 0.5068687200546265
+        },
+        {
+          "case_id": "V106",
+          "nearest_reference_id": "122",
+          "cosine": 0.4622499942779541
+        },
+        {
+          "case_id": "V107",
+          "nearest_reference_id": "562",
+          "cosine": 0.440071702003479
+        },
+        {
+          "case_id": "V108",
+          "nearest_reference_id": "562",
+          "cosine": 0.4814152717590332
+        },
+        {
+          "case_id": "V109",
+          "nearest_reference_id": "92",
+          "cosine": 0.483975350856781
+        },
+        {
+          "case_id": "V110",
+          "nearest_reference_id": "933",
+          "cosine": 0.47628021240234375
+        },
+        {
+          "case_id": "V111",
+          "nearest_reference_id": "609",
+          "cosine": 0.5159739851951599
+        },
+        {
+          "case_id": "V112",
+          "nearest_reference_id": "1205",
+          "cosine": 0.4711399972438812
+        },
+        {
+          "case_id": "V113",
+          "nearest_reference_id": "106",
+          "cosine": 0.5174000263214111
+        },
+        {
+          "case_id": "V114",
+          "nearest_reference_id": "620",
+          "cosine": 0.46786341071128845
+        },
+        {
+          "case_id": "V115",
+          "nearest_reference_id": "1098",
+          "cosine": 0.4829191565513611
+        },
+        {
+          "case_id": "V116",
+          "nearest_reference_id": "1098",
+          "cosine": 0.4717242121696472
+        },
+        {
+          "case_id": "V117",
+          "nearest_reference_id": "562",
+          "cosine": 0.512958824634552
+        },
+        {
+          "case_id": "V118",
+          "nearest_reference_id": "121",
+          "cosine": 0.4685281217098236
+        },
+        {
+          "case_id": "V119",
+          "nearest_reference_id": "352",
+          "cosine": 0.4510670304298401
+        },
+        {
+          "case_id": "V120",
+          "nearest_reference_id": "1249",
+          "cosine": 0.48974618315696716
+        }
+      ]
+    },
+    "scifact_dev": {
+      "reference_count": 300,
+      "exact_matches": [],
+      "at_or_above_review_threshold": 0,
+      "max_cosine": 0.5981951951980591,
+      "nearest": [
+        {
+          "case_id": "V001",
+          "nearest_reference_id": "212",
+          "cosine": 0.4757845401763916
+        },
+        {
+          "case_id": "V002",
+          "nearest_reference_id": "212",
+          "cosine": 0.48261430859565735
+        },
+        {
+          "case_id": "V003",
+          "nearest_reference_id": "212",
+          "cosine": 0.48105570673942566
+        },
+        {
+          "case_id": "V004",
+          "nearest_reference_id": "718",
+          "cosine": 0.4842938482761383
+        },
+        {
+          "case_id": "V005",
+          "nearest_reference_id": "718",
+          "cosine": 0.4688377380371094
+        },
+        {
+          "case_id": "V006",
+          "nearest_reference_id": "148",
+          "cosine": 0.47370320558547974
+        },
+        {
+          "case_id": "V007",
+          "nearest_reference_id": "141",
+          "cosine": 0.47005054354667664
+        },
+        {
+          "case_id": "V008",
+          "nearest_reference_id": "141",
+          "cosine": 0.4481271505355835
+        },
+        {
+          "case_id": "V009",
+          "nearest_reference_id": "141",
+          "cosine": 0.5981951951980591
+        },
+        {
+          "case_id": "V010",
+          "nearest_reference_id": "50",
+          "cosine": 0.45376062393188477
+        },
+        {
+          "case_id": "V011",
+          "nearest_reference_id": "212",
+          "cosine": 0.444694846868515
+        },
+        {
+          "case_id": "V012",
+          "nearest_reference_id": "239",
+          "cosine": 0.4765152037143707
+        },
+        {
+          "case_id": "V013",
+          "nearest_reference_id": "577",
+          "cosine": 0.42223891615867615
+        },
+        {
+          "case_id": "V014",
+          "nearest_reference_id": "577",
+          "cosine": 0.437954306602478
+        },
+        {
+          "case_id": "V015",
+          "nearest_reference_id": "239",
+          "cosine": 0.4706358313560486
+        },
+        {
+          "case_id": "V016",
+          "nearest_reference_id": "852",
+          "cosine": 0.4913583993911743
+        },
+        {
+          "case_id": "V017",
+          "nearest_reference_id": "852",
+          "cosine": 0.5175102949142456
+        },
+        {
+          "case_id": "V018",
+          "nearest_reference_id": "852",
+          "cosine": 0.49916303157806396
+        },
+        {
+          "case_id": "V019",
+          "nearest_reference_id": "1029",
+          "cosine": 0.4275582432746887
+        },
+        {
+          "case_id": "V020",
+          "nearest_reference_id": "1029",
+          "cosine": 0.43478286266326904
+        },
+        {
+          "case_id": "V021",
+          "nearest_reference_id": "821",
+          "cosine": 0.4314039349555969
+        },
+        {
+          "case_id": "V022",
+          "nearest_reference_id": "508",
+          "cosine": 0.440189003944397
+        },
+        {
+          "case_id": "V023",
+          "nearest_reference_id": "212",
+          "cosine": 0.4399699568748474
+        },
+        {
+          "case_id": "V024",
+          "nearest_reference_id": "212",
+          "cosine": 0.47730714082717896
+        },
+        {
+          "case_id": "V025",
+          "nearest_reference_id": "1196",
+          "cosine": 0.4329432249069214
+        },
+        {
+          "case_id": "V026",
+          "nearest_reference_id": "268",
+          "cosine": 0.43527162075042725
+        },
+        {
+          "case_id": "V027",
+          "nearest_reference_id": "1196",
+          "cosine": 0.50384920835495
+        },
+        {
+          "case_id": "V028",
+          "nearest_reference_id": "619",
+          "cosine": 0.47160854935646057
+        },
+        {
+          "case_id": "V029",
+          "nearest_reference_id": "619",
+          "cosine": 0.4914250373840332
+        },
+        {
+          "case_id": "V030",
+          "nearest_reference_id": "619",
+          "cosine": 0.4654921293258667
+        },
+        {
+          "case_id": "V031",
+          "nearest_reference_id": "1270",
+          "cosine": 0.43753302097320557
+        },
+        {
+          "case_id": "V032",
+          "nearest_reference_id": "1270",
+          "cosine": 0.43408358097076416
+        },
+        {
+          "case_id": "V033",
+          "nearest_reference_id": "212",
+          "cosine": 0.48335522413253784
+        },
+        {
+          "case_id": "V034",
+          "nearest_reference_id": "212",
+          "cosine": 0.49044162034988403
+        },
+        {
+          "case_id": "V035",
+          "nearest_reference_id": "212",
+          "cosine": 0.482321560382843
+        },
+        {
+          "case_id": "V036",
+          "nearest_reference_id": "212",
+          "cosine": 0.513248860836029
+        },
+        {
+          "case_id": "V037",
+          "nearest_reference_id": "212",
+          "cosine": 0.419470876455307
+        },
+        {
+          "case_id": "V038",
+          "nearest_reference_id": "212",
+          "cosine": 0.43712469935417175
+        },
+        {
+          "case_id": "V039",
+          "nearest_reference_id": "212",
+          "cosine": 0.4629404842853546
+        },
+        {
+          "case_id": "V040",
+          "nearest_reference_id": "619",
+          "cosine": 0.4783729910850525
+        },
+        {
+          "case_id": "V041",
+          "nearest_reference_id": "619",
+          "cosine": 0.50592440366745
+        },
+        {
+          "case_id": "V042",
+          "nearest_reference_id": "619",
+          "cosine": 0.5084267854690552
+        },
+        {
+          "case_id": "V043",
+          "nearest_reference_id": "508",
+          "cosine": 0.4426571726799011
+        },
+        {
+          "case_id": "V044",
+          "nearest_reference_id": "212",
+          "cosine": 0.44159001111984253
+        },
+        {
+          "case_id": "V045",
+          "nearest_reference_id": "163",
+          "cosine": 0.4836779236793518
+        },
+        {
+          "case_id": "V046",
+          "nearest_reference_id": "1290",
+          "cosine": 0.44516247510910034
+        },
+        {
+          "case_id": "V047",
+          "nearest_reference_id": "72",
+          "cosine": 0.4459104835987091
+        },
+        {
+          "case_id": "V048",
+          "nearest_reference_id": "72",
+          "cosine": 0.48159927129745483
+        },
+        {
+          "case_id": "V049",
+          "nearest_reference_id": "508",
+          "cosine": 0.42446789145469666
+        },
+        {
+          "case_id": "V050",
+          "nearest_reference_id": "1290",
+          "cosine": 0.45348721742630005
+        },
+        {
+          "case_id": "V051",
+          "nearest_reference_id": "1100",
+          "cosine": 0.49217623472213745
+        },
+        {
+          "case_id": "V052",
+          "nearest_reference_id": "269",
+          "cosine": 0.4537295401096344
+        },
+        {
+          "case_id": "V053",
+          "nearest_reference_id": "269",
+          "cosine": 0.4891902506351471
+        },
+        {
+          "case_id": "V054",
+          "nearest_reference_id": "268",
+          "cosine": 0.49223631620407104
+        },
+        {
+          "case_id": "V055",
+          "nearest_reference_id": "619",
+          "cosine": 0.4502122700214386
+        },
+        {
+          "case_id": "V056",
+          "nearest_reference_id": "1316",
+          "cosine": 0.44421660900115967
+        },
+        {
+          "case_id": "V057",
+          "nearest_reference_id": "1316",
+          "cosine": 0.4767846465110779
+        },
+        {
+          "case_id": "V058",
+          "nearest_reference_id": "212",
+          "cosine": 0.4495120644569397
+        },
+        {
+          "case_id": "V059",
+          "nearest_reference_id": "212",
+          "cosine": 0.4567432999610901
+        },
+        {
+          "case_id": "V060",
+          "nearest_reference_id": "212",
+          "cosine": 0.4526028335094452
+        },
+        {
+          "case_id": "V061",
+          "nearest_reference_id": "852",
+          "cosine": 0.4600050151348114
+        },
+        {
+          "case_id": "V062",
+          "nearest_reference_id": "50",
+          "cosine": 0.46000391244888306
+        },
+        {
+          "case_id": "V063",
+          "nearest_reference_id": "399",
+          "cosine": 0.5352861881256104
+        },
+        {
+          "case_id": "V064",
+          "nearest_reference_id": "269",
+          "cosine": 0.47659462690353394
+        },
+        {
+          "case_id": "V065",
+          "nearest_reference_id": "269",
+          "cosine": 0.5156367421150208
+        },
+        {
+          "case_id": "V066",
+          "nearest_reference_id": "212",
+          "cosine": 0.5059850811958313
+        },
+        {
+          "case_id": "V067",
+          "nearest_reference_id": "274",
+          "cosine": 0.45376163721084595
+        },
+        {
+          "case_id": "V068",
+          "nearest_reference_id": "1359",
+          "cosine": 0.4572811424732208
+        },
+        {
+          "case_id": "V069",
+          "nearest_reference_id": "1359",
+          "cosine": 0.49749672412872314
+        },
+        {
+          "case_id": "V070",
+          "nearest_reference_id": "212",
+          "cosine": 0.47644346952438354
+        },
+        {
+          "case_id": "V071",
+          "nearest_reference_id": "212",
+          "cosine": 0.47073304653167725
+        },
+        {
+          "case_id": "V072",
+          "nearest_reference_id": "1368",
+          "cosine": 0.4969409108161926
+        },
+        {
+          "case_id": "V073",
+          "nearest_reference_id": "1339",
+          "cosine": 0.44452598690986633
+        },
+        {
+          "case_id": "V074",
+          "nearest_reference_id": "1339",
+          "cosine": 0.42825981974601746
+        },
+        {
+          "case_id": "V075",
+          "nearest_reference_id": "239",
+          "cosine": 0.46240413188934326
+        },
+        {
+          "case_id": "V076",
+          "nearest_reference_id": "1339",
+          "cosine": 0.44379422068595886
+        },
+        {
+          "case_id": "V077",
+          "nearest_reference_id": "1339",
+          "cosine": 0.44297581911087036
+        },
+        {
+          "case_id": "V078",
+          "nearest_reference_id": "1368",
+          "cosine": 0.4685860872268677
+        },
+        {
+          "case_id": "V079",
+          "nearest_reference_id": "775",
+          "cosine": 0.4461270570755005
+        },
+        {
+          "case_id": "V080",
+          "nearest_reference_id": "775",
+          "cosine": 0.4432286024093628
+        },
+        {
+          "case_id": "V081",
+          "nearest_reference_id": "775",
+          "cosine": 0.4904274642467499
+        },
+        {
+          "case_id": "V082",
+          "nearest_reference_id": "324",
+          "cosine": 0.46191713213920593
+        },
+        {
+          "case_id": "V083",
+          "nearest_reference_id": "324",
+          "cosine": 0.4598758816719055
+        },
+        {
+          "case_id": "V084",
+          "nearest_reference_id": "324",
+          "cosine": 0.4879225194454193
+        },
+        {
+          "case_id": "V085",
+          "nearest_reference_id": "1270",
+          "cosine": 0.4693172574043274
+        },
+        {
+          "case_id": "V086",
+          "nearest_reference_id": "1270",
+          "cosine": 0.4748079776763916
+        },
+        {
+          "case_id": "V087",
+          "nearest_reference_id": "1395",
+          "cosine": 0.498884916305542
+        },
+        {
+          "case_id": "V088",
+          "nearest_reference_id": "1363",
+          "cosine": 0.44005924463272095
+        },
+        {
+          "case_id": "V089",
+          "nearest_reference_id": "1363",
+          "cosine": 0.43307459354400635
+        },
+        {
+          "case_id": "V090",
+          "nearest_reference_id": "261",
+          "cosine": 0.472993940114975
+        },
+        {
+          "case_id": "V091",
+          "nearest_reference_id": "1363",
+          "cosine": 0.45623984932899475
+        },
+        {
+          "case_id": "V092",
+          "nearest_reference_id": "1363",
+          "cosine": 0.4473702013492584
+        },
+        {
+          "case_id": "V093",
+          "nearest_reference_id": "239",
+          "cosine": 0.4657793641090393
+        },
+        {
+          "case_id": "V094",
+          "nearest_reference_id": "212",
+          "cosine": 0.4848218560218811
+        },
+        {
+          "case_id": "V095",
+          "nearest_reference_id": "212",
+          "cosine": 0.4833459258079529
+        },
+        {
+          "case_id": "V096",
+          "nearest_reference_id": "212",
+          "cosine": 0.48517388105392456
+        },
+        {
+          "case_id": "V097",
+          "nearest_reference_id": "508",
+          "cosine": 0.44596585631370544
+        },
+        {
+          "case_id": "V098",
+          "nearest_reference_id": "212",
+          "cosine": 0.4678766429424286
+        },
+        {
+          "case_id": "V099",
+          "nearest_reference_id": "1368",
+          "cosine": 0.4867483675479889
+        },
+        {
+          "case_id": "V100",
+          "nearest_reference_id": "619",
+          "cosine": 0.4687691926956177
+        },
+        {
+          "case_id": "V101",
+          "nearest_reference_id": "619",
+          "cosine": 0.4477762281894684
+        },
+        {
+          "case_id": "V102",
+          "nearest_reference_id": "619",
+          "cosine": 0.4801308512687683
+        },
+        {
+          "case_id": "V103",
+          "nearest_reference_id": "141",
+          "cosine": 0.4338628649711609
+        },
+        {
+          "case_id": "V104",
+          "nearest_reference_id": "141",
+          "cosine": 0.4252707064151764
+        },
+        {
+          "case_id": "V105",
+          "nearest_reference_id": "261",
+          "cosine": 0.46987172961235046
+        },
+        {
+          "case_id": "V106",
+          "nearest_reference_id": "212",
+          "cosine": 0.4854791760444641
+        },
+        {
+          "case_id": "V107",
+          "nearest_reference_id": "268",
+          "cosine": 0.49107688665390015
+        },
+        {
+          "case_id": "V108",
+          "nearest_reference_id": "141",
+          "cosine": 0.5092757940292358
+        },
+        {
+          "case_id": "V109",
+          "nearest_reference_id": "514",
+          "cosine": 0.4898046553134918
+        },
+        {
+          "case_id": "V110",
+          "nearest_reference_id": "514",
+          "cosine": 0.4758967161178589
+        },
+        {
+          "case_id": "V111",
+          "nearest_reference_id": "721",
+          "cosine": 0.5079352855682373
+        },
+        {
+          "case_id": "V112",
+          "nearest_reference_id": "821",
+          "cosine": 0.4316293001174927
+        },
+        {
+          "case_id": "V113",
+          "nearest_reference_id": "137",
+          "cosine": 0.4506508708000183
+        },
+        {
+          "case_id": "V114",
+          "nearest_reference_id": "820",
+          "cosine": 0.48233741521835327
+        },
+        {
+          "case_id": "V115",
+          "nearest_reference_id": "1290",
+          "cosine": 0.44705820083618164
+        },
+        {
+          "case_id": "V116",
+          "nearest_reference_id": "212",
+          "cosine": 0.43838369846343994
+        },
+        {
+          "case_id": "V117",
+          "nearest_reference_id": "268",
+          "cosine": 0.46481382846832275
+        },
+        {
+          "case_id": "V118",
+          "nearest_reference_id": "212",
+          "cosine": 0.4897121787071228
+        },
+        {
+          "case_id": "V119",
+          "nearest_reference_id": "212",
+          "cosine": 0.5036982893943787
+        },
+        {
+          "case_id": "V120",
+          "nearest_reference_id": "212",
+          "cosine": 0.48461011052131653
+        }
+      ]
+    },
+    "scifact_test": {
+      "reference_count": 300,
+      "exact_matches": [],
+      "at_or_above_review_threshold": 0,
+      "max_cosine": 0.5572936534881592,
+      "nearest": [
+        {
+          "case_id": "V001",
+          "nearest_reference_id": "763",
+          "cosine": 0.43729132413864136
+        },
+        {
+          "case_id": "V002",
+          "nearest_reference_id": "915",
+          "cosine": 0.4292187988758087
+        },
+        {
+          "case_id": "V003",
+          "nearest_reference_id": "915",
+          "cosine": 0.4490308165550232
+        },
+        {
+          "case_id": "V004",
+          "nearest_reference_id": "862",
+          "cosine": 0.4591587781906128
+        },
+        {
+          "case_id": "V005",
+          "nearest_reference_id": "754",
+          "cosine": 0.4890446066856384
+        },
+        {
+          "case_id": "V006",
+          "nearest_reference_id": "151",
+          "cosine": 0.48275527358055115
+        },
+        {
+          "case_id": "V007",
+          "nearest_reference_id": "311",
+          "cosine": 0.4940968453884125
+        },
+        {
+          "case_id": "V008",
+          "nearest_reference_id": "311",
+          "cosine": 0.47618958353996277
+        },
+        {
+          "case_id": "V009",
+          "nearest_reference_id": "1285",
+          "cosine": 0.4903944730758667
+        },
+        {
+          "case_id": "V010",
+          "nearest_reference_id": "843",
+          "cosine": 0.4563326835632324
+        },
+        {
+          "case_id": "V011",
+          "nearest_reference_id": "763",
+          "cosine": 0.45117273926734924
+        },
+        {
+          "case_id": "V012",
+          "nearest_reference_id": "282",
+          "cosine": 0.45103225111961365
+        },
+        {
+          "case_id": "V013",
+          "nearest_reference_id": "503",
+          "cosine": 0.4399586319923401
+        },
+        {
+          "case_id": "V014",
+          "nearest_reference_id": "503",
+          "cosine": 0.4486466646194458
+        },
+        {
+          "case_id": "V015",
+          "nearest_reference_id": "503",
+          "cosine": 0.4745599329471588
+        },
+        {
+          "case_id": "V016",
+          "nearest_reference_id": "311",
+          "cosine": 0.4704916775226593
+        },
+        {
+          "case_id": "V017",
+          "nearest_reference_id": "311",
+          "cosine": 0.4601181447505951
+        },
+        {
+          "case_id": "V018",
+          "nearest_reference_id": "1358",
+          "cosine": 0.4402664601802826
+        },
+        {
+          "case_id": "V019",
+          "nearest_reference_id": "311",
+          "cosine": 0.47647371888160706
+        },
+        {
+          "case_id": "V020",
+          "nearest_reference_id": "311",
+          "cosine": 0.45085209608078003
+        },
+        {
+          "case_id": "V021",
+          "nearest_reference_id": "842",
+          "cosine": 0.4412032961845398
+        },
+        {
+          "case_id": "V022",
+          "nearest_reference_id": "460",
+          "cosine": 0.44556692242622375
+        },
+        {
+          "case_id": "V023",
+          "nearest_reference_id": "460",
+          "cosine": 0.4596540629863739
+        },
+        {
+          "case_id": "V024",
+          "nearest_reference_id": "1160",
+          "cosine": 0.49535879492759705
+        },
+        {
+          "case_id": "V025",
+          "nearest_reference_id": "947",
+          "cosine": 0.43729454278945923
+        },
+        {
+          "case_id": "V026",
+          "nearest_reference_id": "947",
+          "cosine": 0.4541381001472473
+        },
+        {
+          "case_id": "V027",
+          "nearest_reference_id": "322",
+          "cosine": 0.47576484084129333
+        },
+        {
+          "case_id": "V028",
+          "nearest_reference_id": "1408",
+          "cosine": 0.4649069309234619
+        },
+        {
+          "case_id": "V029",
+          "nearest_reference_id": "754",
+          "cosine": 0.4853226840496063
+        },
+        {
+          "case_id": "V030",
+          "nearest_reference_id": "87",
+          "cosine": 0.47605252265930176
+        },
+        {
+          "case_id": "V031",
+          "nearest_reference_id": "311",
+          "cosine": 0.4576416611671448
+        },
+        {
+          "case_id": "V032",
+          "nearest_reference_id": "311",
+          "cosine": 0.44171854853630066
+        },
+        {
+          "case_id": "V033",
+          "nearest_reference_id": "706",
+          "cosine": 0.45423221588134766
+        },
+        {
+          "case_id": "V034",
+          "nearest_reference_id": "231",
+          "cosine": 0.4777293801307678
+        },
+        {
+          "case_id": "V035",
+          "nearest_reference_id": "231",
+          "cosine": 0.479503870010376
+        },
+        {
+          "case_id": "V036",
+          "nearest_reference_id": "151",
+          "cosine": 0.4567364454269409
+        },
+        {
+          "case_id": "V037",
+          "nearest_reference_id": "842",
+          "cosine": 0.44471514225006104
+        },
+        {
+          "case_id": "V038",
+          "nearest_reference_id": "842",
+          "cosine": 0.4604536294937134
+        },
+        {
+          "case_id": "V039",
+          "nearest_reference_id": "191",
+          "cosine": 0.4524945616722107
+        },
+        {
+          "case_id": "V040",
+          "nearest_reference_id": "311",
+          "cosine": 0.47787803411483765
+        },
+        {
+          "case_id": "V041",
+          "nearest_reference_id": "1071",
+          "cosine": 0.48631948232650757
+        },
+        {
+          "case_id": "V042",
+          "nearest_reference_id": "843",
+          "cosine": 0.5148364901542664
+        },
+        {
+          "case_id": "V043",
+          "nearest_reference_id": "311",
+          "cosine": 0.4349377751350403
+        },
+        {
+          "case_id": "V044",
+          "nearest_reference_id": "311",
+          "cosine": 0.4497801661491394
+        },
+        {
+          "case_id": "V045",
+          "nearest_reference_id": "374",
+          "cosine": 0.4598730802536011
+        },
+        {
+          "case_id": "V046",
+          "nearest_reference_id": "915",
+          "cosine": 0.42903733253479004
+        },
+        {
+          "case_id": "V047",
+          "nearest_reference_id": "947",
+          "cosine": 0.4297194480895996
+        },
+        {
+          "case_id": "V048",
+          "nearest_reference_id": "1155",
+          "cosine": 0.4817672669887543
+        },
+        {
+          "case_id": "V049",
+          "nearest_reference_id": "763",
+          "cosine": 0.4179685711860657
+        },
+        {
+          "case_id": "V050",
+          "nearest_reference_id": "543",
+          "cosine": 0.4301879405975342
+        },
+        {
+          "case_id": "V051",
+          "nearest_reference_id": "543",
+          "cosine": 0.46982839703559875
+        },
+        {
+          "case_id": "V052",
+          "nearest_reference_id": "191",
+          "cosine": 0.4387407898902893
+        },
+        {
+          "case_id": "V053",
+          "nearest_reference_id": "1071",
+          "cosine": 0.467972993850708
+        },
+        {
+          "case_id": "V054",
+          "nearest_reference_id": "191",
+          "cosine": 0.4911220669746399
+        },
+        {
+          "case_id": "V055",
+          "nearest_reference_id": "240",
+          "cosine": 0.4778689444065094
+        },
+        {
+          "case_id": "V056",
+          "nearest_reference_id": "311",
+          "cosine": 0.45163992047309875
+        },
+        {
+          "case_id": "V057",
+          "nearest_reference_id": "59",
+          "cosine": 0.4815301299095154
+        },
+        {
+          "case_id": "V058",
+          "nearest_reference_id": "353",
+          "cosine": 0.4558071792125702
+        },
+        {
+          "case_id": "V059",
+          "nearest_reference_id": "353",
+          "cosine": 0.45478469133377075
+        },
+        {
+          "case_id": "V060",
+          "nearest_reference_id": "1160",
+          "cosine": 0.46541720628738403
+        },
+        {
+          "case_id": "V061",
+          "nearest_reference_id": "947",
+          "cosine": 0.4374243915081024
+        },
+        {
+          "case_id": "V062",
+          "nearest_reference_id": "191",
+          "cosine": 0.4634523391723633
+        },
+        {
+          "case_id": "V063",
+          "nearest_reference_id": "402",
+          "cosine": 0.4606950581073761
+        },
+        {
+          "case_id": "V064",
+          "nearest_reference_id": "291",
+          "cosine": 0.4415142834186554
+        },
+        {
+          "case_id": "V065",
+          "nearest_reference_id": "754",
+          "cosine": 0.47065725922584534
+        },
+        {
+          "case_id": "V066",
+          "nearest_reference_id": "374",
+          "cosine": 0.4968273639678955
+        },
+        {
+          "case_id": "V067",
+          "nearest_reference_id": "763",
+          "cosine": 0.5395264625549316
+        },
+        {
+          "case_id": "V068",
+          "nearest_reference_id": "763",
+          "cosine": 0.5572936534881592
+        },
+        {
+          "case_id": "V069",
+          "nearest_reference_id": "763",
+          "cosine": 0.4934592545032501
+        },
+        {
+          "case_id": "V070",
+          "nearest_reference_id": "842",
+          "cosine": 0.4434019923210144
+        },
+        {
+          "case_id": "V071",
+          "nearest_reference_id": "947",
+          "cosine": 0.44173863530158997
+        },
+        {
+          "case_id": "V072",
+          "nearest_reference_id": "1013",
+          "cosine": 0.46585333347320557
+        },
+        {
+          "case_id": "V073",
+          "nearest_reference_id": "842",
+          "cosine": 0.43498486280441284
+        },
+        {
+          "case_id": "V074",
+          "nearest_reference_id": "843",
+          "cosine": 0.43232592940330505
+        },
+        {
+          "case_id": "V075",
+          "nearest_reference_id": "843",
+          "cosine": 0.5004708170890808
+        },
+        {
+          "case_id": "V076",
+          "nearest_reference_id": "522",
+          "cosine": 0.43169698119163513
+        },
+        {
+          "case_id": "V077",
+          "nearest_reference_id": "291",
+          "cosine": 0.43791449069976807
+        },
+        {
+          "case_id": "V078",
+          "nearest_reference_id": "402",
+          "cosine": 0.48177361488342285
+        },
+        {
+          "case_id": "V079",
+          "nearest_reference_id": "843",
+          "cosine": 0.47408807277679443
+        },
+        {
+          "case_id": "V080",
+          "nearest_reference_id": "843",
+          "cosine": 0.44628918170928955
+        },
+        {
+          "case_id": "V081",
+          "nearest_reference_id": "843",
+          "cosine": 0.5373919606208801
+        },
+        {
+          "case_id": "V082",
+          "nearest_reference_id": "353",
+          "cosine": 0.49667423963546753
+        },
+        {
+          "case_id": "V083",
+          "nearest_reference_id": "353",
+          "cosine": 0.4881592392921448
+        },
+        {
+          "case_id": "V084",
+          "nearest_reference_id": "353",
+          "cosine": 0.5125804543495178
+        },
+        {
+          "case_id": "V085",
+          "nearest_reference_id": "915",
+          "cosine": 0.4535280466079712
+        },
+        {
+          "case_id": "V086",
+          "nearest_reference_id": "915",
+          "cosine": 0.46106579899787903
+        },
+        {
+          "case_id": "V087",
+          "nearest_reference_id": "260",
+          "cosine": 0.48889005184173584
+        },
+        {
+          "case_id": "V088",
+          "nearest_reference_id": "842",
+          "cosine": 0.4399588108062744
+        },
+        {
+          "case_id": "V089",
+          "nearest_reference_id": "842",
+          "cosine": 0.41706836223602295
+        },
+        {
+          "case_id": "V090",
+          "nearest_reference_id": "819",
+          "cosine": 0.4533199965953827
+        },
+        {
+          "case_id": "V091",
+          "nearest_reference_id": "842",
+          "cosine": 0.4598352313041687
+        },
+        {
+          "case_id": "V092",
+          "nearest_reference_id": "270",
+          "cosine": 0.44270962476730347
+        },
+        {
+          "case_id": "V093",
+          "nearest_reference_id": "270",
+          "cosine": 0.4710952341556549
+        },
+        {
+          "case_id": "V094",
+          "nearest_reference_id": "353",
+          "cosine": 0.4373418390750885
+        },
+        {
+          "case_id": "V095",
+          "nearest_reference_id": "763",
+          "cosine": 0.43189001083374023
+        },
+        {
+          "case_id": "V096",
+          "nearest_reference_id": "117",
+          "cosine": 0.4570506811141968
+        },
+        {
+          "case_id": "V097",
+          "nearest_reference_id": "1242",
+          "cosine": 0.4770994484424591
+        },
+        {
+          "case_id": "V098",
+          "nearest_reference_id": "1242",
+          "cosine": 0.477094829082489
+        },
+        {
+          "case_id": "V099",
+          "nearest_reference_id": "1242",
+          "cosine": 0.4695800840854645
+        },
+        {
+          "case_id": "V100",
+          "nearest_reference_id": "33",
+          "cosine": 0.45710432529449463
+        },
+        {
+          "case_id": "V101",
+          "nearest_reference_id": "271",
+          "cosine": 0.5040860772132874
+        },
+        {
+          "case_id": "V102",
+          "nearest_reference_id": "117",
+          "cosine": 0.46687182784080505
+        },
+        {
+          "case_id": "V103",
+          "nearest_reference_id": "191",
+          "cosine": 0.4757661819458008
+        },
+        {
+          "case_id": "V104",
+          "nearest_reference_id": "191",
+          "cosine": 0.4856305420398712
+        },
+        {
+          "case_id": "V105",
+          "nearest_reference_id": "374",
+          "cosine": 0.5117901563644409
+        },
+        {
+          "case_id": "V106",
+          "nearest_reference_id": "191",
+          "cosine": 0.47594380378723145
+        },
+        {
+          "case_id": "V107",
+          "nearest_reference_id": "191",
+          "cosine": 0.4850862920284271
+        },
+        {
+          "case_id": "V108",
+          "nearest_reference_id": "117",
+          "cosine": 0.4648064374923706
+        },
+        {
+          "case_id": "V109",
+          "nearest_reference_id": "722",
+          "cosine": 0.47119730710983276
+        },
+        {
+          "case_id": "V110",
+          "nearest_reference_id": "722",
+          "cosine": 0.4832253158092499
+        },
+        {
+          "case_id": "V111",
+          "nearest_reference_id": "722",
+          "cosine": 0.49432897567749023
+        },
+        {
+          "case_id": "V112",
+          "nearest_reference_id": "842",
+          "cosine": 0.4345146715641022
+        },
+        {
+          "case_id": "V113",
+          "nearest_reference_id": "842",
+          "cosine": 0.46735987067222595
+        },
+        {
+          "case_id": "V114",
+          "nearest_reference_id": "843",
+          "cosine": 0.49718180298805237
+        },
+        {
+          "case_id": "V115",
+          "nearest_reference_id": "1365",
+          "cosine": 0.4490981101989746
+        },
+        {
+          "case_id": "V116",
+          "nearest_reference_id": "1365",
+          "cosine": 0.42617690563201904
+        },
+        {
+          "case_id": "V117",
+          "nearest_reference_id": "374",
+          "cosine": 0.48248112201690674
+        },
+        {
+          "case_id": "V118",
+          "nearest_reference_id": "311",
+          "cosine": 0.4746814966201782
+        },
+        {
+          "case_id": "V119",
+          "nearest_reference_id": "311",
+          "cosine": 0.4618169665336609
+        },
+        {
+          "case_id": "V120",
+          "nearest_reference_id": "843",
+          "cosine": 0.48290789127349854
+        }
+      ]
+    }
+  }
+}

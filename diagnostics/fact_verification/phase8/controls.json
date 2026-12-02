@@ -1,0 +1,338 @@
+{
+  "provenance": "Author-constructed synthetic controls, without independent review.",
+  "cases": [
+    {
+      "id": "H01",
+      "category": "equivalent_dose",
+      "gold": "SUPPORTED",
+      "claim": "At 3 years 0.005 g per day of drug A reduced hip fractures by 30%.",
+      "rationale": "The same daily dose, outcome and time.",
+      "doc_id": 910000,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H01-0",
+          "indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "H01-1",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H02",
+      "category": "numerical_mismatch",
+      "gold": "REFUTED",
+      "claim": "At 3 years 5 mg/day of drug A reduced hip fractures by 90%.",
+      "rationale": "The matching arm reports 30%.",
+      "doc_id": 910001,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H02-0",
+          "indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "H02-1",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H03",
+      "category": "competing_arms",
+      "gold": "REFUTED",
+      "claim": "At 3 years the 2 mg/day arm of drug A reduced hip fractures.",
+      "rationale": "The 2 mg/day arm had no reduction. The benefit belongs to a different dose.",
+      "doc_id": 910002,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H03-0",
+          "indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "H03-1",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": false
+    },
+    {
+      "id": "H04",
+      "category": "missing_comparator",
+      "gold": "NEI",
+      "claim": "Drug A beat drug B at three years.",
+      "rationale": "Only placebo is described.",
+      "doc_id": 910003,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H04-0",
+          "indices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H05",
+      "category": "missing_population",
+      "gold": "NEI",
+      "claim": "Drug A reduced hip fractures by 30% among adolescents.",
+      "rationale": "Only adults are described.",
+      "doc_id": 910004,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H05-0",
+          "indices": [
+            1
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H06",
+      "category": "different_frequency",
+      "gold": "REFUTED",
+      "claim": "The reported 30% benefit was for 5 mg of drug A once weekly.",
+      "rationale": "The result is for daily dosing.",
+      "doc_id": 910005,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H06-0",
+          "indices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H07",
+      "category": "partial_evidence",
+      "gold": "NEI",
+      "claim": "Drug A reduced hip fractures and mortality at three years.",
+      "rationale": "Mortality was not measured.",
+      "doc_id": 910006,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H07-0",
+          "indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "H07-1",
+          "indices": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H08",
+      "category": "overlapping_duplicate",
+      "gold": "SUPPORTED",
+      "claim": "Drug A at 5 mg/day reduced hip fractures by 30% at 3 years.",
+      "rationale": "Both passages contain the same canonical result.",
+      "doc_id": 910007,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H08-0",
+          "indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "H08-1",
+          "indices": [
+            1
+          ]
+        }
+      ],
+      "reference_conflict": false
+    },
+    {
+      "id": "H09",
+      "category": "same_document_conflict",
+      "gold": "NEI",
+      "claim": "In adults, 5 mg/day of drug B reduced hip fractures at 3 years versus placebo.",
+      "rationale": "Distinct comparable trials in the same summary give opposing results.",
+      "doc_id": 910008,
+      "sentences": [
+        "In adults, comparable trial A found that 5 mg/day of drug B reduced hip fractures at 3 years versus placebo.",
+        "In adults, comparable trial B found that 5 mg/day of drug B increased hip fractures at 3 years versus placebo.",
+        "In adults, equally applicable trial C reported no difference for 5 mg/day of drug B at 3 years versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "H09-0",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "id": "H09-1",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "id": "H09-2",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": true
+    },
+    {
+      "id": "H10",
+      "category": "topically_similar",
+      "gold": "NEI",
+      "claim": "Drug C reduced hip fractures by 30% at 3 years.",
+      "rationale": "The statements only concern drug A.",
+      "doc_id": 910009,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H10-0",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H11",
+      "category": "missing_duration",
+      "gold": "NEI",
+      "claim": "At one year, drug A reduced hip fractures by 30%.",
+      "rationale": "The given percentage is reported only for three years.",
+      "doc_id": 910010,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H11-0",
+          "indices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "H12",
+      "category": "different_outcome",
+      "gold": "NEI",
+      "claim": "Drug A reduced vertebral fractures by 30% at 3 years.",
+      "rationale": "Hip fractures are the only fracture outcome reported.",
+      "doc_id": 910011,
+      "sentences": [
+        "Adults received drug A or placebo.",
+        "At 3 years, 5 mg/d of drug A reduced hip fractures by 30%.",
+        "At 3 years, 2 mg/d of drug A did not reduce hip fractures.",
+        "Mortality was not measured."
+      ],
+      "passages": [
+        {
+          "id": "H12-0",
+          "indices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reference_conflict": null
+    }
+  ]
+}

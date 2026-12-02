@@ -1,0 +1,11 @@
+{
+  "provenance": "Text-only analyst scope judgments for synthetic development passages. No human independent review. Comparable within the vignette, conditional on the scenario's stated comparability; omitted clinical details cannot be verified.",
+  "pairs": [
+    {"case_id":"D043","evidence_ids":["D043-0","D043-1"],"relation":"comparable","rationale":"Same program and gait-speed outcome. Second trial is explicitly equally applicable."},
+    {"case_id":"D044","evidence_ids":["D044-0","D044-1"],"relation":"comparable","rationale":"Same medication and weekly migraine endpoint. Second trial is explicitly described as comparable."},
+    {"case_id":"D045","evidence_ids":["D045-0","D045-1"],"relation":"comparable","rationale":"Same diet and circulating iron endpoint. Second trial is explicitly described as comparable."},
+    {"case_id":"D046","evidence_ids":["D046-0","D046-1"],"relation":"comparable","rationale":"Same screening protocol and false-positive outcome. Second evaluation is explicitly equally applicable."},
+    {"case_id":"D047","evidence_ids":["D047-0","D047-1"],"relation":"comparable","rationale":"Same therapy and short-term pain intensity. Second trial is explicitly described as comparable."},
+    {"case_id":"D048","evidence_ids":["D048-0","D048-1"],"relation":"comparable","rationale":"Same drug and recovery-time outcome. Second trial is explicitly described as comparable."}
+  ]
+}

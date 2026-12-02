@@ -1,0 +1,6 @@
+-r requirements-evaluation.txt
+
+# Tests and legacy environment smoke checks
+pytest>=8,<10
+fastapi>=0.115,<1
+uvicorn>=0.30,<1

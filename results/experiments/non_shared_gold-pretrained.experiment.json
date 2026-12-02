@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "name": "Non-shared documents / Pretrained",
+  "model": "Pretrained",
+  "dataset": "SciFact",
+  "split": "External development pairs",
+  "condition": "non_shared_gold",
+  "retrieval": "None / supplied evidence",
+  "aggregation": "Pair classification",
+  "source_files": [
+    "external_evaluation/pretrained_predictions.json",
+    "external_evaluation/external_model_comparison.csv"
+  ],
+  "n": 139,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.4172661870503597,
+  "macro_f1": 0.5917721518987342,
+  "macro_labels": [
+    "SUPPORTED",
+    "REFUTED"
+  ],
+  "matrix": [
+    [
+      31,
+      56,
+      5
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      19,
+      27
+    ]
+  ],
+  "predictions": "normalized/non_shared_gold-pretrained.csv",
+  "epochs": [],
+  "hit_at_5": null,
+  "mrr_at_5": null
+}

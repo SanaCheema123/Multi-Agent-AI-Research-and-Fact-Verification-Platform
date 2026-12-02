@@ -1,0 +1,15 @@
+{
+  "checkpoint": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "seed": 42,
+  "max_length": 448,
+  "train_batch_size": 2,
+  "eval_batch_size": 2,
+  "gradient_accumulation": 8,
+  "epochs": 4,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "early_stopping_patience": 2,
+  "save_total_limit": 2
+}

@@ -1,0 +1,4 @@
+-r requirements.txt
+
+# Evaluation metrics
+scikit-learn>=1.5,<2

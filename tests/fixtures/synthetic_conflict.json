@@ -1,0 +1,15 @@
+{
+  "label": "synthetic test",
+  "claims": [
+    {
+      "claim": "Compound X increases survival compared with placebo in adults with condition Y.",
+      "doc_id": -1,
+      "chunk_id": 0
+    },
+    {
+      "claim": "Compound X does not increase survival compared with placebo in adults with condition Y.",
+      "doc_id": -2,
+      "chunk_id": 1
+    }
+  ]
+}

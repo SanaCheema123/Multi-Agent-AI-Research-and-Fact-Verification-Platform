@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "name": "Retrieved evidence / Pretrained",
+  "model": "Pretrained",
+  "dataset": "SciFact",
+  "split": "External development claims",
+  "condition": "retrieved",
+  "retrieval": "TF-IDF",
+  "aggregation": "maximum_probability",
+  "source_files": [
+    "external_evaluation/pretrained_claim_verdicts.json",
+    "external_evaluation/three_class_model_comparison.csv",
+    "external_evaluation/retrieval_results_top5.json",
+    "external_evaluation/aggregation_config.json"
+  ],
+  "n": 298,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.5738255033557047,
+  "macro_f1": 0.5609725354751147,
+  "macro_labels": null,
+  "matrix": [
+    [
+      70,
+      43,
+      11
+    ],
+    [
+      24,
+      72,
+      14
+    ],
+    [
+      7,
+      28,
+      29
+    ]
+  ],
+  "predictions": "normalized/retrieved-pretrained.csv",
+  "epochs": [],
+  "hit_at_5": 0.8031914893617021,
+  "mrr_at_5": 0.6476063829787233
+}

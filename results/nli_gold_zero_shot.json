@@ -1,0 +1,69 @@
+{
+  "evaluation": "gold_evidence_pairs",
+  "backend": "zero_shot",
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "available_pairs": 100,
+  "evaluated_pairs": 100,
+  "gold_counts": {
+    "SUPPORTED": 50,
+    "REFUTED": 50
+  },
+  "support_threshold": 0.75,
+  "refute_threshold": 0.75,
+  "thresholded": {
+    "correct": 41,
+    "accuracy": 0.41,
+    "accuracy_wilson_95_ci": [
+      0.3186731302113651,
+      0.5079856994658921
+    ],
+    "macro_f1_support_contradict": 0.543273013375295,
+    "confusion_matrix_labels": [
+      "SUPPORTED",
+      "REFUTED",
+      "NEI"
+    ],
+    "confusion_matrix": [
+      [
+        11,
+        2,
+        37
+      ],
+      [
+        1,
+        30,
+        19
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nei_predictions": 56
+  },
+  "binary_logit_argmax": {
+    "correct": 86,
+    "accuracy": 0.86,
+    "accuracy_wilson_95_ci": [
+      0.7786281178903616,
+      0.9147365634006086
+    ],
+    "macro_f1_support_contradict": 0.8594941790445605,
+    "confusion_matrix_labels": [
+      "SUPPORTED",
+      "REFUTED"
+    ],
+    "confusion_matrix": [
+      [
+        40,
+        10
+      ],
+      [
+        4,
+        46
+      ]
+    ],
+    "nei_predictions": 0
+  }
+}

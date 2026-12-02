@@ -1,0 +1,3 @@
+Model,Claims,Accuracy (%),Macro-F1 (%),Balanced Accuracy (%),Support Recall (%),Neutral Recall (%),Contradiction Recall (%),False Support,False Refute,Conflicts
+Pretrained,298,57.38,56.1,55.74,56.45,65.45,45.31,24,14,8
+Fine-tuned,298,61.07,59.51,61.59,74.19,41.82,68.75,39,25,45

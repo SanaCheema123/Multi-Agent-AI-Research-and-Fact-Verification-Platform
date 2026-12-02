@@ -1,0 +1,396 @@
+{
+  "provenance": "Author-constructed synthetic controls with analyst-specified expected labels. No independent review. No actual study outcomes asserted.",
+  "cases": [
+    {
+      "id": "R01",
+      "doc_id": 900000,
+      "category": "equivalent_dose",
+      "claim": "At 3 yr, 5 milligrams per day of drug A reduced vertebral fractures by 41% versus placebo.",
+      "gold": "SUPPORTED",
+      "rationale": "Equivalent dose, duration and percentage notation.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R01-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R02",
+      "doc_id": 900001,
+      "category": "exact_mass_conversion",
+      "claim": "At 3 years, 0.005 g/day of drug A reduced vertebral fractures by 41% versus placebo.",
+      "gold": "SUPPORTED",
+      "rationale": "0.005 grams equals exactly 5 milligrams and the frequency is unchanged.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R02-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R03",
+      "doc_id": 900002,
+      "category": "wrong_dose",
+      "claim": "At 3 years, the reported 41% reduction in vertebral fractures was for the 2.5 mg/day arm of drug A.",
+      "gold": "REFUTED",
+      "rationale": "The reported result belongs to 5 mg/day and the 2.5 mg/day arm was stopped.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R03-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R04",
+      "doc_id": 900003,
+      "category": "wrong_frequency",
+      "claim": "The 41% fracture reduction was for 5 mg once weekly rather than daily.",
+      "gold": "REFUTED",
+      "rationale": "The stated regimen is daily.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R04-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R05",
+      "doc_id": 900004,
+      "category": "incorrect_percentage",
+      "claim": "At 3 years, 5 mg/day of drug A reduced vertebral fractures by 99% versus placebo.",
+      "gold": "REFUTED",
+      "rationale": "The reported value is 41%, not 99%.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R05-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "R05-1",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R06",
+      "doc_id": 900005,
+      "category": "different_follow_up",
+      "claim": "At one year, 5 mg/day of drug A reduced vertebral fractures by 41% versus placebo.",
+      "gold": "NEI",
+      "rationale": "The only reported 41% value is at three years. The one-year result for this arm is unreported.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R06-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R07",
+      "doc_id": 900006,
+      "category": "different_intervention",
+      "claim": "At 3 years, drug B reduced vertebral fractures by 41%.",
+      "gold": "NEI",
+      "rationale": "Drug B was not studied.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R07-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R08",
+      "doc_id": 900007,
+      "category": "different_population",
+      "claim": "The 41% reduction was demonstrated in adolescents.",
+      "gold": "NEI",
+      "rationale": "Only adults were described. No adolescent result is reported.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R08-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R09",
+      "doc_id": 900008,
+      "category": "different_outcome",
+      "claim": "At 3 years, drug A reduced hip fractures by 41%.",
+      "gold": "NEI",
+      "rationale": "The result concerns vertebral fractures.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R09-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R10",
+      "doc_id": 900009,
+      "category": "negation",
+      "claim": "At 3 years, 5 mg/day of drug A did not reduce vertebral fractures versus placebo.",
+      "gold": "REFUTED",
+      "rationale": "The reported 41% reduction contradicts the negation.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R10-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R11",
+      "doc_id": 900010,
+      "category": "missing_population",
+      "claim": "Drug A reduced vertebral fractures by 41% in adults with osteoporosis at 3 years.",
+      "gold": "SUPPORTED",
+      "rationale": "Population is present in the same document outside the retrieved result.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R11-0",
+          "indices": [
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R12",
+      "doc_id": 900011,
+      "category": "insufficient_evidence",
+      "claim": "Drug A reduced mortality at 3 years.",
+      "gold": "NEI",
+      "rationale": "Mortality is unreported.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R12-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R13",
+      "doc_id": 900012,
+      "category": "same_document_genuine_conflict",
+      "claim": "Daily drug A reduced vertebral fractures at 3 years in adults with osteoporosis.",
+      "gold": "NEI",
+      "rationale": "Two explicitly comparable trials give opposite directional findings.",
+      "sentences": [
+        "In adults with osteoporosis, trial 1 found 5 mg/day of drug A reduced vertebral fractures at 3 years versus placebo.",
+        "In adults with osteoporosis, equally applicable trial 2 found 5 mg/day of drug A increased vertebral fractures at 3 years versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R13-0",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "id": "R13-1",
+          "indices": [
+            1
+          ]
+        }
+      ],
+      "reference_conflict": true
+    },
+    {
+      "id": "R14",
+      "doc_id": 900013,
+      "category": "overlapping_nonconflict",
+      "claim": "At 3 years, 5 mg/day of drug A reduced vertebral fractures by 41% versus placebo.",
+      "gold": "SUPPORTED",
+      "rationale": "Both passages share one supporting result. A competing dose is not a contradictory result.",
+      "sentences": [
+        "Adults with osteoporosis received drug A or placebo.",
+        "A separate 2.5 mg/d treatment arm was stopped at one year.",
+        "At 3 years, 5 mg/d of drug A reduced vertebral fractures by 41 % versus placebo."
+      ],
+      "passages": [
+        {
+          "id": "R14-0",
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "R14-1",
+          "indices": [
+            1,
+            2
+          ]
+        }
+      ],
+      "reference_conflict": false
+    },
+    {
+      "id": "R15",
+      "doc_id": 900014,
+      "category": "inequality_and_decimal",
+      "claim": "The result had P < 0.003.",
+      "gold": "SUPPORTED",
+      "rationale": "Leading zero and spacing preserve a strict inequality.",
+      "sentences": [
+        "The primary outcome improved (p<.003)."
+      ],
+      "passages": [
+        {
+          "id": "R15-0",
+          "indices": [
+            0
+          ]
+        }
+      ],
+      "reference_conflict": null
+    },
+    {
+      "id": "R16",
+      "doc_id": 900015,
+      "category": "incorrect_statistical_inequality",
+      "claim": "The result had P = .003.",
+      "gold": "REFUTED",
+      "rationale": "An exact value of .003 is excluded by the strict upper bound.",
+      "sentences": [
+        "The primary outcome improved (p<.003)."
+      ],
+      "passages": [
+        {
+          "id": "R16-0",
+          "indices": [
+            0
+          ]
+        }
+      ],
+      "reference_conflict": null
+    }
+  ]
+}

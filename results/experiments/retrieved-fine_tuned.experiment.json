@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "name": "Retrieved evidence / Fine-tuned",
+  "model": "Fine-tuned",
+  "dataset": "SciFact",
+  "split": "External development claims",
+  "condition": "retrieved",
+  "retrieval": "TF-IDF",
+  "aggregation": "maximum_probability",
+  "source_files": [
+    "external_evaluation/fine_tuned_claim_verdicts.json",
+    "external_evaluation/three_class_model_comparison.csv",
+    "external_evaluation/retrieval_results_top5.json",
+    "external_evaluation/aggregation_config.json"
+  ],
+  "n": 298,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.610738255033557,
+  "macro_f1": 0.5950618481688091,
+  "macro_labels": null,
+  "matrix": [
+    [
+      92,
+      10,
+      22
+    ],
+    [
+      39,
+      46,
+      25
+    ],
+    [
+      11,
+      9,
+      44
+    ]
+  ],
+  "predictions": "normalized/retrieved-fine_tuned.csv",
+  "epochs": [],
+  "hit_at_5": 0.8031914893617021,
+  "mrr_at_5": 0.6476063829787233
+}

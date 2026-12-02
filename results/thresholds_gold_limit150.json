@@ -1,0 +1,30 @@
+{
+  "split": "train",
+  "mode": "gold_evidence",
+  "nli_model_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "seed": 42,
+  "available_train_claims": 809,
+  "excluded_gold_eval_ids": 100,
+  "excluded_train_claims": 0,
+  "tuned_claims": 150,
+  "class_counts": {
+    "SUPPORTED": 50,
+    "REFUTED": 50,
+    "NEI": 50
+  },
+  "grid": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "support_threshold": 0.3,
+  "refute_threshold": 0.3,
+  "training_macro_f1": 0.8284308284308284,
+  "retrieval_pool_size": null,
+  "evidence_limit": null,
+  "reranker_model_name": null
+}

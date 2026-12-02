@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "name": "Strict subset / Fine-tuned",
+  "model": "Fine-tuned",
+  "dataset": "SciFact",
+  "split": "External development pairs",
+  "condition": "strict_gold",
+  "retrieval": "None / supplied evidence",
+  "aggregation": "Pair classification",
+  "source_files": [
+    "external_evaluation/fine_tuned_predictions.json",
+    "external_evaluation/external_model_comparison.csv"
+  ],
+  "n": 138,
+  "labels": [
+    "SUPPORTED",
+    "NEI",
+    "REFUTED"
+  ],
+  "accuracy": 0.927536231884058,
+  "macro_f1": 0.9276637341153471,
+  "macro_labels": [
+    "SUPPORTED",
+    "REFUTED"
+  ],
+  "matrix": [
+    [
+      88,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      40
+    ]
+  ],
+  "predictions": "normalized/strict_gold-fine_tuned.csv",
+  "epochs": [],
+  "hit_at_5": null,
+  "mrr_at_5": null
+}
