@@ -1,5 +1,9 @@
 # Multi-Agent AI Research and Fact-Verification Platform
 
+
+https://github.com/user-attachments/assets/68a6fee0-abee-4bbb-bbc8-fb1532c21421
+
+
 This project is a supervised academic prototype for research question support and direct claim verification against a local SciFact corpus. Research mode plans searchable questions, retrieves and reranks passages, extracts passage-level facets, assesses source eligibility, drafts from compatible evidence, extracts and filters claims, verifies claims with natural language inference (NLI), analyzes possible contradictions, independently assesses question answerability, checks citations, and produces a Markdown report. Direct claim mode follows a shorter retrieval and verification path without research drafting, claim extraction, independent research-question assessment, or citation checks. The Streamlit Evaluation page reads saved evaluation artifacts.
 
 ## Architecture
